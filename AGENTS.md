@@ -21,6 +21,7 @@
 - Keep Agra POI source attributes and coordinate strings intact in the typed asset module; use geo_status to exclude unlocated points from maps and adapt only safe fields into shared asset counts so source precision and missing ownership remain honest.
 - Keep Agra transport source sets separate with source-specific application IDs; name links are candidates only, never identity joins, and missing DMS or master-plan geometry must not be reconstructed or borrowed.
 - Keep Agra land-use raw attributes and explicit unconfirmed operative-column status together; compute exact decimal area summaries at ingestion and never reconcile them with a boundary field of unknown units.
+- Group land-use fills through an explicit source-class-to-parent catalogue with semantic token colors; retain source classes in area-ranked legends, tooltips and record sheets, and never fabricate missing polygon geometry.
 - Keep Agra road ROW and Remarks unchanged beside derived width bands and plan vintages; disclose interpreted source spellings and never assign an unstated length unit.
 - Derive Agra signals in its own evidence module and resolve every supporting ID against Agra source records; distinguish executed checks from supplied claims whose source metadata is unavailable.
 - Evaluate Agra integrity against a source-preserving evidence catalogue, including source conflicts, with uncapped finding IDs and explicit untestable scope; redact privacy candidates before displaying evidence so checks cannot leak their own findings.

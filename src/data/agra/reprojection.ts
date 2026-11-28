@@ -13,7 +13,7 @@ const definitions: Readonly<Record<string, string>> = {
 export interface SourceMapLayer {
   layer: string;
   crs: string | null;
-  features: readonly Feature[];
+  features: readonly Feature<Geometry | null>[];
   geometry_pending?: boolean;
 }
 export type PreparedMapLayer =

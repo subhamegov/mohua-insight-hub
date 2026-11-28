@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add ten token-based parent-class land-use styles, area-ranked full-class legend and source record access; 23 tests and all 41 browser filter journeys passed at tablet/mobile sizes.
+- [ ] Render and verify the real 7,437-polygon choropleth (blocked on source polygon geometry, not supplied).
+
 - [x] Add Agra-only official Master Plan controls, road-width bands, land-use/municipal defaults and OSM reference layers.
 - [x] Verify toggling, official/OSM layer isolation, attribution, city separation and honest geometry-pending notices; 16 tests passed and 400 live OSM elements rendered.
 

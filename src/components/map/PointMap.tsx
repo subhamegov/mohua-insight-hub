@@ -13,6 +13,7 @@ import "leaflet/dist/leaflet.css";
 import { OSM_ATTRIBUTION } from "@/data/mapLayers";
 import { prepareMapLayer, type SourceMapLayer } from "@/data/agra/reprojection";
 import type { OsmFeature } from "@/lib/overpass";
+import {LAND_USE_STYLES,type LandUseParent} from "@/data/agra/landUseChoropleth";
 
 const NO_SOURCE_LAYERS: readonly SourceMapLayer[] = [];
 const NO_REFERENCE_FEATURES: readonly OsmFeature[] = [];
@@ -175,7 +176,25 @@ export default function PointMap({
     group.clearLayers();
     for (const result of prepared) {
       if (result.status !== "ready") continue;
-      L.geoJSON(result.data, { style: { color: ux4g.green900, weight: 2, fillOpacity: 0.15 } }).addTo(group);
+      if(result.layer!=="Proposed_Land_Use_2031_V9"){
+        L.geoJSON(result.data, { style: { color: ux4g.green900, weight: 2, fillOpacity: 0.15 } }).addTo(group);
+        continue;
+      }
+      const css=getComputedStyle(containerRef.current??document.documentElement);
+      L.geoJSON(result.data,{
+        style:feature=>{
+          const parent=String(feature?.properties?.["parent_class"]??"Undefined") as LandUseParent;
+          const style=LAND_USE_STYLES[parent]??LAND_USE_STYLES.Undefined;
+          return {color:css.getPropertyValue("--foreground").trim(),weight:1,fillColor:css.getPropertyValue(style.token).trim(),fillOpacity:0.8,dashArray:style.dash};
+        },
+        onEachFeature:(feature,shape)=>{
+          const props=feature.properties;
+          const tooltip=document.createElement("div");
+          tooltip.textContent=`${String(props?.["source_class"]??"Not available")} · Parent: ${String(props?.["parent_class"]??"Undefined")} · ${String(props?.["area_ha"]??"Not available")} hectares`;
+          shape.bindTooltip(tooltip,{sticky:true});
+          shape.on("click",()=>{const id=props?.["record_id"];if(typeof id==="string")selectRef.current?.(id);});
+        },
+      }).addTo(group);
     }
   }, [prepared]);
 

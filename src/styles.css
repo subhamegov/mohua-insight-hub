@@ -65,6 +65,16 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-land-residential: var(--land-residential);
+  --color-land-commercial: var(--land-commercial);
+  --color-land-industrial: var(--land-industrial);
+  --color-land-public: var(--land-public);
+  --color-land-open: var(--land-open);
+  --color-land-water: var(--land-water);
+  --color-land-agricultural: var(--land-agricultural);
+  --color-land-transport: var(--land-transport);
+  --color-land-restricted: var(--land-restricted);
+  --color-land-undefined: var(--land-undefined);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -81,6 +91,18 @@
  * these tokens, so most of the mapping flips automatically under .dark.
  */
 :root {
+  /* Blue/orange/cyan/neutral categorical families avoid red–green discrimination.
+     Paired luminance steps, boundary dashes and text retain meaning without hue. */
+  --land-residential: var(--ux4g-color-blue-300);
+  --land-commercial: var(--ux4g-color-orange-300);
+  --land-industrial: var(--ux4g-color-primary-700);
+  --land-public: var(--ux4g-color-primary-300);
+  --land-open: var(--ux4g-color-cyan-300);
+  --land-water: var(--ux4g-color-blue-700);
+  --land-agricultural: var(--ux4g-color-gold-300);
+  --land-transport: var(--ux4g-color-neutral-700);
+  --land-restricted: var(--ux4g-color-orange-800);
+  --land-undefined: var(--ux4g-color-neutral-300);
   --radius: var(--ux4g-radius-sm);
   --background: var(--ux4g-bg-neutral);
   --foreground: var(--ux4g-text-neutral-primary);
