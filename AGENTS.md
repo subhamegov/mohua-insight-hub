@@ -21,3 +21,4 @@
 - Keep Agra POI source attributes and coordinate strings intact in the typed asset module; use geo_status to exclude unlocated points from maps and adapt only safe fields into shared asset counts so source precision and missing ownership remain honest.
 - Keep Agra transport source sets separate with source-specific application IDs; name links are candidates only, never identity joins, and missing DMS or master-plan geometry must not be reconstructed or borrowed.
 - Keep Agra land-use raw attributes and explicit unconfirmed operative-column status together; compute exact decimal area summaries at ingestion and never reconcile them with a boundary field of unknown units.
+- Keep Agra road ROW and Remarks unchanged beside derived width bands and plan vintages; disclose interpreted source spellings and never assign an unstated length unit.

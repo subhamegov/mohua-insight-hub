@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/app/Breadcrumbs";
 import { PropertyShowcaseEntry } from "@/components/app/PropertyShowcaseEntry";
 import { AgraReferenceGeography } from "@/components/app/AgraReferenceGeography";
 import { AgraLandUse } from "@/components/app/AgraLandUse";
+import { AgraRoads } from "@/components/app/AgraRoads";
 import { ClientOnly } from "@/components/map/ClientOnly";
 import type { MapPoint } from "@/components/map/PointMap";
 import { fourCityBundle, localityRecords } from "@/data/four-city/dataset";
@@ -39,7 +40,7 @@ export const Route = createFileRoute("/localities/")({
 function LocalitiesIndex() {
   const { city } = useCity();
   if (city.city_id === "CITY-AGRA") {
-    return <div className="space-y-8"><AgraReferenceGeography /><AgraLandUse /></div>;
+    return <div className="space-y-8"><AgraReferenceGeography /><AgraLandUse /><AgraRoads /></div>;
   }
   return <FourCityLocalities />;
 }

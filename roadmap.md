@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Load 487 road records preserving raw ROW and unknown length units, with width-band and plan-vintage filters.
+- [x] Validate source counts, length sum, vintage derivation and road navigation.
+
 - [x] Load 7,437 land-use attribute records and 41 class totals with explicit unconfirmed operative-column status.
 - [x] Display exact land-use and boundary area figures separately and verify source preservation and navigation.
 
