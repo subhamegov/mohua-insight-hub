@@ -13,6 +13,7 @@ import { fourCityBundle, localityRecords } from "@/data/four-city/dataset";
 import { useCity } from "@/lib/cityContext";
 import { useGeo } from "@/lib/geoContext";
 import { count } from "@/lib/format";
+import {geographyLabel} from "@/data/cities/geography";
 
 const PointMap = lazy(() => import("@/components/map/PointMap"));
 
@@ -88,7 +89,7 @@ function FourCityLocalities() {
             No locality anchors are shown rather than borrowing another city's geography.
           </p>
           <Link to="/wards" className="mt-2 inline-block text-sm underline underline-offset-2">
-            Ward View for {city.name}
+            {geographyLabel(city).view} for {city.name}
           </Link>
         </Panel>
       </div>

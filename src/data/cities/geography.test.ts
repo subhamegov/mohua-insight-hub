@@ -1,0 +1,8 @@
+/// <reference types="bun" />
+import {test,expect} from "bun:test";
+import {CITIES,cityProfile} from "./registry";
+import {geographyRecords,geographyRecord,geographyLabel} from "./geography";
+test("Agra uses village geography and exactly 160 village boundary records",()=>{expect(cityProfile("CITY-AGRA").geography_unit).toBe("village");const rows=geographyRecords("CITY-AGRA");expect(rows).toHaveLength(160);for(const row of rows){expect(row.city_id).toBe("CITY-AGRA");expect(row.basis).toBe("Master-plan village boundary");}});
+test("both unnamed villages remain separately identifiable with null source names",()=>{const rows=geographyRecords("CITY-AGRA").filter(r=>r.name===null);expect(rows).toHaveLength(2);expect(new Set(rows.map(r=>r.id)).size).toBe(2);for(const row of rows)expect(row.label).toBe("Unnamed");});
+test("all cities configure a supported geography unit and load only their own records",()=>{for(const city of CITIES){expect(["ward","village","locality"]).toContain(city.geography_unit);for(const row of geographyRecords(city.city_id))expect(row.city_id).toBe(city.city_id);}expect(geographyLabel(cityProfile("CITY-AGRA")).view).toBe("Village View");expect(geographyLabel(cityProfile("CITY-JALANDHAR")).view).toBe("Ward View");expect(geographyLabel(cityProfile("CITY-SURAT")).view).toBe("Locality View");});
+test("a foreign record identifier never resolves in another city",()=>{const row=geographyRecords("CITY-AGRA")[0];if(!row)throw new Error("No village");expect(geographyRecord("CITY-SURAT",row.id)).toBeUndefined();expect(geographyRecord("CITY-JALANDHAR",row.id)).toBeUndefined();const surat=geographyRecords("CITY-SURAT")[0];if(!surat)throw new Error("No Surat locality");expect(geographyRecord("CITY-AGRA",surat.id)).toBeUndefined();});

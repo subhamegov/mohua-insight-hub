@@ -1,5 +1,5 @@
 import { lazy, Suspense } from "react";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { EmptyNote, Field, MetricCard, PageHeader, Panel } from "@/components/app/Primitives";
 import { StatusBadge } from "@/components/app/StatusBadge";
 import { ClientOnly } from "@/components/map/ClientOnly";
@@ -8,26 +8,38 @@ import { areaInvestment, serviceGaps, wardArea } from "@/data/wards";
 import type { CitySystem } from "@/data/types";
 import { crore, dateText, text } from "@/lib/format";
 import { Unavailable } from "@/components/app/Unavailable";
+import {useCity} from "@/lib/cityContext";
+import {CityGeographyDetail} from "@/components/app/CityGeography";
+import {cityProfile,isCityId} from "@/data/cities/registry";
+import {geographyRecord,geographyLabel} from "@/data/cities/geography";
 
 const MapCanvas = lazy(() => import("@/components/map/MapCanvas"));
 
 export const Route = createFileRoute("/wards/$wardId")({
-  loader: ({ params }) => {
-    const area = wardArea(params.wardId);
-    if (!area) throw notFound();
-    return { label: area.label };
+  validateSearch:(search:Record<string,unknown>):{city?:string}=>typeof search["city"]==="string"?{city:search["city"]}:{},
+  loaderDeps:({search})=>({city:search.city}),
+  loader: ({ params,deps }) => {
+    if(!isCityId(deps.city))return {label:"Geography record",cityName:"MoHUA Urban Intelligence",view:"City Geography"};
+    const area = geographyRecord(deps.city,params.wardId);
+    const profile=cityProfile(deps.city);
+    return {label:area?.label??`${geographyLabel(profile).singular} not found`,cityName:profile.name,view:geographyLabel(profile).view};
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
         meta: [
-          { title: "Area not found | Jalandhar City Intelligence" },
+          { title: "Geography record not found | MoHUA Urban Intelligence" },
+          { name: "description", content: "The requested city geography record is unavailable." },
+          { property: "og:title", content: "Geography record not found | MoHUA Urban Intelligence" },
+          { property: "og:description", content: "The requested city geography record is unavailable." },
+          { property: "og:type", content: "website" },
+          { name: "twitter:card", content: "summary" },
           { name: "robots", content: "noindex" },
         ],
       };
     }
-    const title = `${loaderData.label} | Ward View | Jalandhar City Intelligence`;
-    const description = `Projects, investment, municipal assets and service gaps recorded for ${loaderData.label}, Jalandhar.`;
+    const title = `${loaderData.label} | ${loaderData.view} | ${loaderData.cityName}`;
+    const description = `Loaded geography and source records for ${loaderData.label}, ${loaderData.cityName}.`;
     return {
       meta: [
         { title },
@@ -62,6 +74,13 @@ const SECTION_SECTORS: { title: string; sectors: CitySystem[] }[] = [
 ];
 
 function WardDetail() {
+  const {city}=useCity();
+  const {wardId}=Route.useParams();
+  if(city.geography_unit!=="ward"||city.city_id!=="CITY-JALANDHAR")return <CityGeographyDetail id={wardId}/>;
+  return <CuratedWardDetail/>;
+}
+
+function CuratedWardDetail() {
   const { wardId } = Route.useParams();
   const area = wardArea(wardId);
   if (!area) return <AreaNotFound />;

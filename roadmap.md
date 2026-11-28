@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Configure ward/village/locality units per city and use active-city geography in list/detail/navigation.
+- [x] Verify Agra’s 160 villages, two unnamed records, city switching and foreign-record rejection; four tests and tablet/mobile browser journeys passed.
+
 - [x] Add aggregate-only 500-metre beneficiary density controls, strict privacy/resolution validation and missing-file disablement; 24 tests passed and Agra’s disabled real-data state verified on tablet/mobile.
 - [ ] Verify real density cells (blocked on disclosure-controlled 500-metre aggregate; supplied prompt-9 file is 250 metres).
 

@@ -20,7 +20,7 @@ import type { ReactNode } from "react";
  */
 
 /** Pages whose analysis is built on Jalandhar-specific reference work. */
-const JALANDHAR_ONLY = ["/outcomes", "/attention", "/wards"];
+const JALANDHAR_ONLY = ["/outcomes", "/attention"];
 
 /** Pages that sit above the city level and always render. */
 const CITY_INDEPENDENT = ["/national", "/compare", "/states"];
@@ -38,6 +38,7 @@ export function CityGate({ children }: { children: ReactNode }) {
   // Explicit All Cities context: city pages do not silently fall back to one
   // city's records, and no city's figures are added together.
   if (portfolio) return <PortfolioContext />;
+  if(pathname==="/wards"||pathname.startsWith("/wards/"))return <>{children}</>;
 
   // Agra's loaded families are explicitly allowed. Other
   // record families stay gated rather than inheriting curated/synthetic views.

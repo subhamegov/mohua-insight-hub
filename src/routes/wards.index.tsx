@@ -2,29 +2,44 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { EmptyNote, MetricCard, PageHeader, Panel } from "@/components/app/Primitives";
 import { areaInvestment, serviceGaps, WARD_BOUNDARIES_LOADED, wardAreas } from "@/data/wards";
 import { crore } from "@/lib/format";
+import {useCity} from "@/lib/cityContext";
+import {CityGeographyIndex} from "@/components/app/CityGeography";
+import {cityProfile,isCityId} from "@/data/cities/registry";
+import {geographyLabel} from "@/data/cities/geography";
 
 export const Route = createFileRoute("/wards/")({
-  head: () => ({
+  validateSearch:(search:Record<string,unknown>):{city?:string}=>typeof search["city"]==="string"?{city:search["city"]}:{},
+  head: ({match}) => {
+    const city=match.search.city;
+    const profile=isCityId(city)?cityProfile(city):null;
+    const title=`${profile?geographyLabel(profile).view:"City Geography"} | ${profile?.name??"MoHUA Urban Intelligence"}`;
+    const description=profile?`Explore ${profile.name}'s loaded ${geographyLabel(profile).plural.toLowerCase()} and their source records.`:"Explore ward, village and locality records for the active city.";
+    return ({
     meta: [
-      { title: "Ward View | Jalandhar City Intelligence" },
+      { title },
       {
         name: "description",
-        content:
-          "Ward level view of Jalandhar projects, investment, municipal assets and unresolved service gaps.",
+        content: description,
       },
-      { property: "og:title", content: "Ward View: Jalandhar City Intelligence" },
+      { property: "og:title", content: title },
       {
         property: "og:description",
-        content: "Projects, assets and service gaps grouped by ward or recorded locality.",
+        content: description,
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
-  }),
+  });},
   component: WardsPage,
 });
 
 function WardsPage() {
+  const {city}=useCity();
+  if(city.geography_unit!=="ward"||city.city_id!=="CITY-JALANDHAR")return <CityGeographyIndex key={city.city_id}/>;
+  return <CuratedWardsPage/>;
+}
+
+function CuratedWardsPage() {
   const areas = wardAreas();
   return (
     <>
@@ -78,6 +93,7 @@ function WardsPage() {
                     <Link
                       to="/wards/$wardId"
                       params={{ wardId: a.id }}
+                      search={{city:"CITY-JALANDHAR"}}
                       className="text-primary hover:underline"
                     >
                       {a.label}

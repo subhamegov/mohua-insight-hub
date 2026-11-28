@@ -33,6 +33,7 @@ import { EvidenceDrawerProvider } from "@/components/app/EvidenceDrawer";
 import { CityProvider, useCity } from "@/lib/cityContext";
 import { GeoProvider } from "@/lib/geoContext";
 import { CityGate } from "@/components/app/CityGate";
+import {geographyLabel} from "@/data/cities/geography";
 
 // Navigation is contextual to the active scope. Both trees reuse the exact
 // existing routes; only the grouping and labels differ.
@@ -275,7 +276,7 @@ function SyntheticNotice() {
 function CityShell({ children }: { children: ReactNode }) {
   const { city, scope } = useCity();
   const national = scope.type === "NATIONAL";
-  const tree = national ? NATIONAL_NAV : CITY_NAV;
+  const tree = national ? NATIONAL_NAV : {...CITY_NAV,groups:CITY_NAV.groups.map(g=>({...g,items:g.items.map(i=>i.to==="/wards"?{...i,label:geographyLabel(city).view}:i)}))};
   const scopeLine = national ? "India · National" : `${city.name}, ${city.state}`;
   const [open, setOpen] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
@@ -293,7 +294,7 @@ function CityShell({ children }: { children: ReactNode }) {
     return () => document.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = ALL_DESTINATIONS.find((n) => matches(n.to, pathname))?.label;
+  const current = pathname==="/wards"||pathname.startsWith("/wards/")?geographyLabel(city).view:ALL_DESTINATIONS.find((n) => matches(n.to, pathname))?.label;
 
   return (
     <EvidenceDrawerProvider>

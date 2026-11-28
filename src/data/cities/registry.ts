@@ -34,6 +34,8 @@ export interface AdditionalLocalBody {
 
 export interface CityProfile {
   city_id: CityId;
+  /** Geography unit actually represented by the loaded city records. */
+  geography_unit: "ward" | "village" | "locality";
   /** Short name used in navigation and headings. */
   name: string;
   state: string;
@@ -66,6 +68,7 @@ export interface CityProfile {
 export const CITIES: CityProfile[] = [
   {
     city_id: "CITY-JALANDHAR",
+    geography_unit: "ward",
     name: "Jalandhar",
     state: "Punjab",
     urban_local_body: "Municipal Corporation Jalandhar",
@@ -78,6 +81,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-THANE",
+    geography_unit: "locality",
     name: "Thane",
     state: "Maharashtra",
     urban_local_body: "Thane Municipal Corporation",
@@ -90,6 +94,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-SURAT",
+    geography_unit: "locality",
     name: "Surat",
     state: "Gujarat",
     urban_local_body: "Surat Municipal Corporation",
@@ -102,6 +107,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-AHMEDABAD",
+    geography_unit: "locality",
     name: "Ahmedabad",
     state: "Gujarat",
     urban_local_body: "Ahmedabad Municipal Corporation",
@@ -114,6 +120,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-GUWAHATI",
+    geography_unit: "locality",
     name: "Guwahati",
     state: "Assam",
     urban_local_body: "Guwahati Municipal Corporation",
@@ -126,6 +133,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-KARNAL",
+    geography_unit: "locality",
     name: "Karnal",
     state: "Haryana",
     urban_local_body: "Municipal Corporation Karnal",
@@ -138,6 +146,7 @@ export const CITIES: CityProfile[] = [
   },
   {
     city_id: "CITY-AGRA",
+    geography_unit: "village",
     name: "Agra",
     state: "Uttar Pradesh",
     urban_local_body: "Agra Municipal Corporation",
