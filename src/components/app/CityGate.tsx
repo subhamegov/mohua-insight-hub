@@ -142,7 +142,7 @@ function NoRecords() {
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
           {isAgra
-            ? "Agra has 27 PMAY-U project records, six PM-SVANidhi loan records, 417 asset points, reference geography and privacy-safe housing aggregates loaded. Scheme, individual household, service, finance, grievance and other mission tables are not yet loaded."
+            ? "Agra has 27 PMAY-U project records, six PM-SVANidhi loan records, 417 asset points, two separate transport station lists, reference geography and privacy-safe housing aggregates loaded. Scheme, individual household, service, finance, grievance and other mission tables are not yet loaded."
             : `${city.name}, ${city.state}, has no record tables loaded yet.`}
           {" "}No figures are borrowed from other cities. Missing counts are not shown as zero.
         </p>
@@ -173,7 +173,7 @@ function NoRecords() {
               {missionsWithRecords.map((m) => (
                 <li key={m.mission_id}>
                   <p className="font-medium text-foreground">{m.name}</p>
-                  <p className="text-xs text-muted-foreground">{m.mission_id === "MISSION-AGRA-PMAYU" ? "27 project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : "Record tables not yet loaded"}</p>
+                  <p className="text-xs text-muted-foreground">{m.mission_id === "MISSION-AGRA-PMAYU" ? "27 project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : m.mission_id === "MISSION-AGRA-URBAN-TRANSPORT" ? "28 MRTS and 30 master-plan records loaded separately" : "Record tables not yet loaded"}</p>
                   <p className="text-xs text-muted-foreground">{m.note}</p>
                 </li>
               ))}

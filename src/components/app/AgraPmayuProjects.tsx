@@ -27,10 +27,11 @@ function SourceContext() {
 export function AgraRecordsOverview() {
   return (
     <div className="space-y-4">
-      <PageHeader title="Agra" subtitle="PMAY-U projects, PM-SVANidhi loans, asset points, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
+      <PageHeader title="Agra" subtitle="PMAY-U projects, PM-SVANidhi loans, transport source lists, asset points, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
       <SourceContext />
       <AgraLoanFunnel />
       <Button asChild variant="outline" size="sm"><Link to="/livelihoods" search={agraSearch}>Street-vendor loan records and source conflicts</Link></Button>
+      <Button asChild variant="outline" size="sm"><Link to="/livelihoods" search={agraSearch} hash="agra-transport">Transport sources and station links</Link></Button>
       <Panel title="Local bodies in scope" description={`${AGRA_PMAYU_PROJECTS.length} source rows. This is not a count of distinct physical housing sites.`}>
         <ul className="divide-y divide-border text-sm">
           {agraPmayuBodySummary().map((b) => (
@@ -55,7 +56,7 @@ export function AgraRecordsOverview() {
             <li key={m.mission_id} className="min-w-0 text-sm">
               <h3 className="font-medium">{m.name}</h3>
               <p className="mt-1 text-xs font-medium">
-                {m.mission_id === "MISSION-AGRA-PMAYU" ? "Project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : m.has_records ? "Source records held, tables not yet loaded" : "No Agra records in this pull"}
+                {m.mission_id === "MISSION-AGRA-PMAYU" ? "Project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : m.mission_id === "MISSION-AGRA-URBAN-TRANSPORT" ? "28 MRTS and 30 master-plan source records loaded separately" : m.has_records ? "Source records held, tables not yet loaded" : "No Agra records in this pull"}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">{m.note}</p>
             </li>

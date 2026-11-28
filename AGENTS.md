@@ -19,3 +19,4 @@
 - Store only threshold-safe externally aggregated beneficiary rows in the Agra aggregate module, retain withheld-row and reconciliation status, and apply the Vite PERSONAL import guard to every client/server build so dwelling-level data cannot enter the application graph.
 - Keep Agra loan records in a separate typed module, validate numeric strings at load, and attach state conflicts by LGD and term to the selected-state record so duplicate source faults never contaminate funnels or totals.
 - Keep Agra POI source attributes and coordinate strings intact in the typed asset module; use geo_status to exclude unlocated points from maps and adapt only safe fields into shared asset counts so source precision and missing ownership remain honest.
+- Keep Agra transport source sets separate with source-specific application IDs; name links are candidates only, never identity joins, and missing DMS or master-plan geometry must not be reconstructed or borrowed.

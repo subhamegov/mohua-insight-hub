@@ -78,7 +78,7 @@ export function AgraSvanidhi() {
           <summary className="cursor-pointer text-sm">All selected source rows and record metadata</summary>
           <pre className="mt-2 max-w-full overflow-x-auto bg-muted p-3 text-xs">{JSON.stringify(AGRA_SVANIDHI_RECORDS, null, 2)}</pre>
         </details>
-        <p className="mt-3 text-xs text-muted-foreground">No individual vendor, household, market, transport or DAY-NULM records are loaded for Agra. Loan disbursement is not evidence of employment or higher income.</p>
+        <p className="mt-3 text-xs text-muted-foreground">No individual vendor, household or DAY-NULM records are loaded for Agra. Transport source lists are shown separately below, with no vendor linkage. Loan disbursement is not evidence of employment or higher income.</p>
       </Panel>
     </div>
   );

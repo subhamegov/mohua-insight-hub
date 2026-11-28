@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Load 28 MRTS rows and 30 separate master-plan station rows with non-identity name links.
+- [x] Verify transport registers, map and source discrepancies without cross-city data.
+- [ ] Preserve original MRTS DMS strings (blocked on original station file, not supplied).
+
 - [x] Load all 417 Agra POIs with exact source strings and 69 unlocated records.
 - [x] Connect asset register and map, validate all layer counts and Hindi names.
 

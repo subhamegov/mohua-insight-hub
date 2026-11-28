@@ -1,0 +1,198 @@
+[
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Taj East Gate",
+    "structure": "Elevated",
+    "lat": "27.15835833",
+    "lon": "78.05785833"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Captain Subham Gupta",
+    "structure": "Elevated",
+    "lat": "27.15786111",
+    "lon": "78.05060278"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Fatehabad Road",
+    "structure": "Elevated",
+    "lat": "27.16016944",
+    "lon": "78.04266389"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Agra Metro PAC Depot",
+    "structure": "At Grade",
+    "lat": "27.16283889",
+    "lon": "78.03138056"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Taj Mahal",
+    "structure": "UG",
+    "lat": "27.16810000",
+    "lon": "78.03597778"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Dr. Ambedakar Chowk",
+    "structure": "UG",
+    "lat": "27.17503611",
+    "lon": "78.02222222"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Mankameshwar",
+    "structure": "UG",
+    "lat": "27.17830833",
+    "lon": "78.01724444"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "S.N. Medical college",
+    "structure": "UG",
+    "lat": "27.18801944",
+    "lon": "78.00714444"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Agra college",
+    "structure": "UG",
+    "lat": "27.19067778",
+    "lon": "78.00165833"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Raja ki Mandi",
+    "structure": "UG",
+    "lat": "27.19478056",
+    "lon": "77.99730833"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "RBS college",
+    "structure": "UG",
+    "lat": "27.20121667",
+    "lon": "77.99507500"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "ISBT",
+    "structure": "Elevated",
+    "lat": "27.20958333",
+    "lon": "77.97940278"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Guru Ka Taal",
+    "structure": "Elevated",
+    "lat": "27.21024722",
+    "lon": "77.96727500"
+  },
+  {
+    "corridor": "Taj East Gate to Sikandara",
+    "station": "Sikandara",
+    "structure": "Elevated",
+    "lat": "27.21398889",
+    "lon": "77.95596944"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Agra Cantt",
+    "structure": "Elevated",
+    "lat": "27.15906944",
+    "lon": "77.99205833"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Sadar Bazar",
+    "structure": "Elevated",
+    "lat": "27.16002778",
+    "lon": "78.00835278"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Pratap Pura",
+    "structure": "Elevated",
+    "lat": "27.16964444",
+    "lon": "78.00934167"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Collectorate",
+    "structure": "Elevated",
+    "lat": "27.17844167",
+    "lon": "78.00615000"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Agra College",
+    "structure": "Elevated",
+    "lat": "27.18978056",
+    "lon": "78.00119167"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Hariparvat Chauraha",
+    "structure": "Elevated",
+    "lat": "27.19724167",
+    "lon": "78.00216389"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Sanjay Place",
+    "structure": "Elevated",
+    "lat": "27.20345000",
+    "lon": "78.00480278"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "M.G. Road",
+    "structure": "Elevated",
+    "lat": "27.20883611",
+    "lon": "78.00396667"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Sultanganj crossing",
+    "structure": "Elevated",
+    "lat": "27.20893056",
+    "lon": "78.01626389"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Kamla Nagar",
+    "structure": "Elevated",
+    "lat": "27.20762500",
+    "lon": "78.02528056"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Ram Bagh",
+    "structure": "Elevated",
+    "lat": "27.20318889",
+    "lon": "78.03883889"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Foundary Nagar",
+    "structure": "Elevated",
+    "lat": "27.20470000",
+    "lon": "78.04779444"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Agra Mandi",
+    "structure": "Elevated",
+    "lat": "27.20936111",
+    "lon": "78.05759722"
+  },
+  {
+    "corridor": "Agra Cantt to Kalindi Vihar",
+    "station": "Kalindi Vihar",
+    "structure": "Elevated",
+    "lat": "27.21151389",
+    "lon": "78.06896944"
+  }
+]
