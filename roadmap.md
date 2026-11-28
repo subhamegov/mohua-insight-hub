@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add reusable one-interaction Agra figure disclosures with source columns, dates, classification and plain-language derivations.
+- [x] Wire housing project counts, safe aggregate rows, loan funnel and land-use totals/classes; verify seven disclosure journeys and 29 source/regression tests.
+
 - [x] Build Agra cross-mission relationships with two grouped LGD assertions, 25 explicit name candidates, confidence, basis and resolving evidence.
 - [x] Connect the Agra Data Layer view and verify filtering, evidence inspection, mobile layout and city isolation; 13 focused tests passed.
 

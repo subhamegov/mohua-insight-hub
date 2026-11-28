@@ -1,3 +1,5 @@
+import { AgraFigure } from "./AgraFigure";
+import { housingFigure } from "@/data/agra/figureProvenance";
 import { Link } from "@tanstack/react-router";
 import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -78,16 +80,17 @@ const columns: Column<AgraPmayuProject>[] = [
   { key: "mission", header: "Mission", value: (p) => p.mission },
   { key: "vertical", header: "Vertical", value: (p) => p.vertical },
   { key: "approved", header: "Approved date", value: (p) => p.approved_date },
-  { key: "sanctioned", header: "Houses sanctioned", align: "right", value: (p) => p.sanctioned },
-  { key: "completed", header: "Houses completed", align: "right", value: (p) => p.completed },
-  { key: "occupied", header: "Houses occupied", align: "right", value: (p) => p.occupied },
-  { key: "cost", header: "Project cost (source units, unconfirmed)", value: (p) => p.project_cost, render: (p) => <span className="num">{p.project_cost_text}</span> },
+  { key: "sanctioned", header: "Houses sanctioned", align: "right", value: (p) => p.sanctioned, render: (p) => <AgraFigure label={`Houses sanctioned · row ${p.source_row}`} provenance={()=>housingFigure("sanctioned",p)}>{p.sanctioned}</AgraFigure> },
+  { key: "completed", header: "Houses completed", align: "right", value: (p) => p.completed, render: (p) => <AgraFigure label={`Houses completed · row ${p.source_row}`} provenance={()=>housingFigure("completed",p)}>{p.completed}</AgraFigure> },
+  { key: "occupied", header: "Houses occupied", align: "right", value: (p) => p.occupied, render: (p) => <AgraFigure label={`Houses occupied · row ${p.source_row}`} provenance={()=>housingFigure("occupied",p)}>{p.occupied}</AgraFigure> },
+  { key: "cost", header: "Project cost (source units, unconfirmed)", value: (p) => p.project_cost, render: (p) => <AgraFigure label={`Project cost · row ${p.source_row}`} provenance={()=>housingFigure("project_cost",p)}>{p.project_cost_text}</AgraFigure> },
   { key: "physical_progress", header: "Physical progress", value: (p) => p.physical_progress_percentage, render: (p) => text(p.physical_progress_percentage) },
   { key: "financial_progress", header: "Financial progress", value: (p) => p.financial_progress_percentage, render: (p) => text(p.financial_progress_percentage) },
   { key: "issues", header: "Source checks", value: (p) => p.data_issues.join(" "), render: (p) => p.data_issues.length ? <span className="block min-w-48 text-destructive">{p.data_issues.join(" ")} Values retained.</span> : "No housing count contradiction detected" },
 ];
 
 export function AgraProjectRegister() {
+  const municipalRows=AGRA_PMAYU_PROJECTS.filter(p=>p.lgd_code==="249062");
   return (
     <div className="space-y-4">
       <Breadcrumbs trail={[{ label: "Projects" }]} />
@@ -100,6 +103,7 @@ export function AgraProjectRegister() {
       } />
       <SourceContext />
       <p className="text-sm text-muted-foreground">Zero housing counts are carried as reported. Completion is not service readiness. Costs are not converted to rupees, lakh or crore. Row references are application identifiers, not government project IDs.</p>
+      <section className="border-y border-border py-3" aria-label="Municipal housing totals"><h2 className="text-sm font-semibold">Agra Municipal Corporation · LGD 249062 · 21 source rows</h2><div className="mt-3 grid gap-3 sm:grid-cols-3">{(["sanctioned","completed","occupied"] as const).map(column=><Field key={column} label={`Houses ${column}`} value={<AgraFigure label={`Municipal houses ${column}`} provenance={()=>housingFigure(column)}>{municipalRows.reduce((sum,p)=>sum+p[column],0).toLocaleString("en-IN")}</AgraFigure>} mono/>)}</div></section>
       <DataTable rows={AGRA_PMAYU_PROJECTS} columns={columns} getRowKey={(p) => p.project_id} searchPlaceholder="Search Agra source row, local body, mission or vertical" searchValues={(p) => [p.project_id, p.lgd_code, p.source_body_name]} filters={[
         { key: "lgd", label: "LGD code", options: agraPmayuBodySummary().map((b) => String(b.lgd_code)), match: (p, v) => p.lgd_code === v },
         { key: "vertical", label: "Vertical", options: [...new Set(AGRA_PMAYU_PROJECTS.map((p) => p.vertical))], match: (p, v) => p.vertical === v },
@@ -118,10 +122,10 @@ export function AgraProjectDetail({ project: p }: { project: AgraPmayuProject })
       <Panel title="Housing and approval">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <Field label="Approved date" value={p.approved_date} mono />
-          <Field label="Houses sanctioned" value={p.sanctioned} mono />
-          <Field label="Houses completed" value={p.completed} mono />
-          <Field label="Houses occupied (source reported)" value={p.occupied} mono />
-          <Field label="Project cost (source units, unconfirmed)" value={p.project_cost_text} mono />
+          <Field label="Houses sanctioned" value={<AgraFigure label="Houses sanctioned" provenance={()=>housingFigure("sanctioned",p)}>{p.sanctioned}</AgraFigure>} mono />
+          <Field label="Houses completed" value={<AgraFigure label="Houses completed" provenance={()=>housingFigure("completed",p)}>{p.completed}</AgraFigure>} mono />
+          <Field label="Houses occupied (source reported)" value={<AgraFigure label="Houses occupied (source reported)" provenance={()=>housingFigure("occupied",p)}>{p.occupied}</AgraFigure>} mono />
+          <Field label="Project cost (source units, unconfirmed)" value={<AgraFigure label="Project cost (source units, unconfirmed)" provenance={()=>housingFigure("project_cost",p)}>{p.project_cost_text}</AgraFigure>} mono />
           <Field label="Physical progress" value={p.physical_progress_percentage} />
           <Field label="Financial progress" value={p.financial_progress_percentage} />
           <Field label="Service readiness" value={p.service_readiness} />

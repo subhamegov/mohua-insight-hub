@@ -1,3 +1,5 @@
+import { AgraFigure } from "./AgraFigure";
+import { landUseFigure, boundaryAreaFigure } from "@/data/agra/figureProvenance";
 import {useState} from "react";
 import {AGRA_LAND_USE,AGRA_LAND_USE_SUMMARY,AGRA_PLAN_BOUNDARY_AREA,agraLandUseColumnCoverage,type AgraLandUseRecord} from "@/data/agra/landUse";
 import {Button} from "@/components/ui/button";
@@ -29,12 +31,12 @@ export function AgraLandUse(){
     </Panel>
     <Panel title="Area figures: different units, no reconciliation">
       <dl className="grid min-w-0 gap-4 sm:grid-cols-2">
-        <div><dt className="field-label">Sum of land-use Area_Ha</dt><dd className="num mt-1 break-words text-base font-semibold">{AGRA_LAND_USE_SUMMARY.total_area_ha} hectares</dd><dd className="mt-1 text-xs text-muted-foreground">Derived by exact decimal summation of source rows. Supplied summary describes this as 59,291.5 hectares.</dd></div>
-        <div><dt className="field-label">Master plan boundary Area</dt><dd className="num mt-1 break-words text-base font-semibold">{text(AGRA_PLAN_BOUNDARY_AREA)} source units</dd><dd className="mt-1 text-xs text-muted-foreground">Source units unconfirmed. The prompt describes this as 675.67. No conversion, correction or reconciliation is applied.</dd></div>
+        <div><dt className="field-label">Sum of land-use Area_Ha</dt><dd className="num mt-1 break-words text-base font-semibold"><AgraFigure label="Sum of land-use Area_Ha" provenance={()=>landUseFigure("area")}>{AGRA_LAND_USE_SUMMARY.total_area_ha} hectares</AgraFigure></dd><dd className="mt-1 text-xs text-muted-foreground">Derived by exact decimal summation of source rows. Supplied summary describes this as 59,291.5 hectares.</dd></div>
+        <div><dt className="field-label">Master plan boundary Area</dt><dd className="num mt-1 break-words text-base font-semibold"><AgraFigure label="Master plan boundary Area" provenance={boundaryAreaFigure}>{text(AGRA_PLAN_BOUNDARY_AREA)} source units</AgraFigure></dd><dd className="mt-1 text-xs text-muted-foreground">Source units unconfirmed. The prompt describes this as 675.67. No conversion, correction or reconciliation is applied.</dd></div>
       </dl>
     </Panel>
     <Panel title="Land-use classes" description="Exact sums from operative column PLU_2031_9, pending authority confirmation.">
-      <DataTable rows={AGRA_LAND_USE_SUMMARY.classes} columns={[{key:"class",header:"Class",value:c=>c.class},{key:"count",header:"Polygons",value:c=>c.polygons},{key:"area",header:"Area in hectares (exact sum)",value:c=>c.area_ha}]} getRowKey={c=>c.class} searchPlaceholder="Search land-use class"/>
+      <DataTable rows={AGRA_LAND_USE_SUMMARY.classes} columns={[{key:"class",header:"Class",value:c=>c.class},{key:"count",header:"Polygons",value:c=>c.polygons,render:c=><AgraFigure label={`${c.class} polygons`} provenance={()=>landUseFigure("count",c.class)}>{c.polygons}</AgraFigure>},{key:"area",header:"Area in hectares (exact sum)",value:c=>c.area_ha,render:c=><AgraFigure label={`${c.class} area`} provenance={()=>landUseFigure("area",c.class)}>{c.area_ha}</AgraFigure>}]} getRowKey={c=>c.class} searchPlaceholder="Search land-use class"/>
     </Panel>
     <Panel title="Land-use feature register" description="Village and authority labels are source attributes, not identity joins or inferred ownership.">
       <DataTable rows={AGRA_LAND_USE.records} columns={columns} getRowKey={r=>r.id} searchPlaceholder="Search feature, class, village, sajra or authority" filters={[{key:"class",label:"Operative class",options:AGRA_LAND_USE_SUMMARY.classes.map(c=>c.class),match:(r,s)=>r.operative_class===s}]}/>

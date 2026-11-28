@@ -1,3 +1,5 @@
+import { AgraFigure } from "./AgraFigure";
+import { loanFigure, type LoanMeasure } from "@/data/agra/figureProvenance";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { AGRA_SVANIDHI_RECORDS, loanAttrition, type VendorLoanRecord } from "@/data/agra/svanidhi";
@@ -10,10 +12,10 @@ import { PageHeader, Panel } from "./Primitives";
 const columns: Column<VendorLoanRecord>[] = [
   { key: "body", header: "Local body / LGD", value: (r) => r.body_name, render: (r) => <div>{r.body_name}<span className="num block text-xs text-muted-foreground">LGD {r.lgd_code}</span></div> },
   { key: "term", header: "Loan term", value: (r) => r.term },
-  { key: "eligible", header: "Eligible", value: (r) => r.eligible, align: "right", render: (r) => count(r.eligible) },
-  { key: "sanctioned", header: "Sanctioned", value: (r) => r.sanctioned, align: "right", render: (r) => count(r.sanctioned) },
-  { key: "disbursed", header: "Disbursed", value: (r) => r.disbursed, align: "right", render: (r) => count(r.disbursed) },
-  { key: "amount", header: "Disbursed amount (source units unconfirmed)", value: (r) => r.disbursed_amount, align: "right", render: (r) => count(r.disbursed_amount) },
+  { key: "eligible", header: "Eligible", value: (r) => r.eligible, align: "right", render: (r) => <AgraFigure label={`eligible · ${r.id}`} provenance={()=>loanFigure(r,"eligible")}>{count(r.eligible)}</AgraFigure> },
+  { key: "sanctioned", header: "Sanctioned", value: (r) => r.sanctioned, align: "right", render: (r) => <AgraFigure label={`sanctioned · ${r.id}`} provenance={()=>loanFigure(r,"sanctioned")}>{count(r.sanctioned)}</AgraFigure> },
+  { key: "disbursed", header: "Disbursed", value: (r) => r.disbursed, align: "right", render: (r) => <AgraFigure label={`disbursed · ${r.id}`} provenance={()=>loanFigure(r,"disbursed")}>{count(r.disbursed)}</AgraFigure> },
+  { key: "amount", header: "Disbursed amount (source units unconfirmed)", value: (r) => r.disbursed_amount, align: "right", render: (r) => <AgraFigure label={`disbursed_amount · ${r.id}`} provenance={()=>loanFigure(r,"disbursed_amount")}>{count(r.disbursed_amount)}</AgraFigure> },
   { key: "conflicts", header: "Source checks", value: (r) => r.conflicts.length, render: (r) => r.conflicts.length ? <a href={`#conflict-${r.id}`} className="text-destructive underline underline-offset-2">Delhi state conflict</a> : "No duplicate in supplied rows" },
 ];
 
@@ -29,17 +31,17 @@ export function AgraLoanFunnel() {
         <p className="mt-1 break-words text-xs text-muted-foreground">Government records · Source: PM-SVANidhi ULB loan funnel ({first.source_id}) · Accessed {first.accessed_date} · Reporting period: Not available</p>
       </div>
       <ol className="grid gap-3 sm:grid-cols-3">
-        {[["Eligible applications", first.eligible], ["Sanctioned", first.sanctioned], ["Disbursed", first.disbursed]].map(([label, value]) => (
+        {([{label:"Eligible applications",value:first.eligible,column:"eligible"},{label:"Sanctioned",value:first.sanctioned,column:"sanctioned"},{label:"Disbursed",value:first.disbursed,column:"disbursed"}] satisfies {label:string;value:number;column:LoanMeasure}[]).map(({label, value,column}) => (
           <li key={label} className="min-w-0 border-l-4 border-primary pl-3">
             <p className="field-label">{label}</p>
-            <p className="num mt-1 text-3xl font-semibold">{count(typeof value === "number" ? value : null)}</p>
+            <p className="num mt-1 text-3xl font-semibold"><AgraFigure label={label} provenance={()=>loanFigure(first,column)} className="text-3xl">{count(value)}</AgraFigure></p>
           </li>
         ))}
       </ol>
       <div className="border-l-4 border-destructive pl-3">
-        <p className="font-semibold text-destructive">{count(drop.sanctionedToDisbursedDrop)} fewer disbursements than sanctions</p>
-        <p className="mt-1 text-sm">Only {drop.sanctionedDisbursedPercent?.toFixed(2)}% of sanctioned applications appear as disbursed ({count(first.disbursed)} of {count(first.sanctioned)}).</p>
-        <p className="mt-1 text-xs text-muted-foreground">Derived from the supplied first-term counts. Eligible-to-sanctioned drop: {count(drop.eligibleToSanctionedDrop)}. The source does not explain the gap or give a reporting period. This is not proof of rejection, delay or income change.</p>
+        <p className="font-semibold text-destructive"><AgraFigure label="Sanctioned-to-disbursed drop" provenance={()=>loanFigure(first,"sanctioned_drop")}>{count(drop.sanctionedToDisbursedDrop)}</AgraFigure> fewer disbursements than sanctions</p>
+        <p className="mt-1 text-sm">Only <AgraFigure label="Sanctioned applications disbursed percentage" provenance={()=>loanFigure(first,"disbursed_percent")}>{drop.sanctionedDisbursedPercent?.toFixed(2)}%</AgraFigure> of sanctioned applications appear as disbursed ({count(first.disbursed)} of {count(first.sanctioned)}).</p>
+        <p className="mt-1 text-xs text-muted-foreground">Derived from the supplied first-term counts. Eligible-to-sanctioned drop: <AgraFigure label="Eligible-to-sanctioned drop" provenance={()=>loanFigure(first,"eligible_drop")}>{count(drop.eligibleToSanctionedDrop)}</AgraFigure>. The source does not explain the gap or give a reporting period. This is not proof of rejection, delay or income change.</p>
       </div>
     </section>
   );

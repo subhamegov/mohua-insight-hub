@@ -4,6 +4,8 @@ import { DataTable, type Column } from "./DataTable";
 import { Field, PageHeader, Panel } from "./Primitives";
 import { AGRA_AGGREGATE_ISSUES, AGRA_AGGREGATE_NOTICE, AGRA_AGGREGATE_TABLES, AGRA_AGGREGATES, AGRA_SUPPRESSION_NOTICE, aggregateHouses, aggregateLabel, aggregateReconciliation, type AggregateRow } from "@/data/agra/pmayuAggregates";
 import { agraSourceById } from "@/data/agra/sourceRegistry";
+import { aggregateFigure } from "@/data/agra/figureProvenance";
+import { AgraFigure } from "./AgraFigure";
 
 export function AgraAggregateNotice() {
   return <div className="space-y-2 text-xs text-muted-foreground"><p>{AGRA_AGGREGATE_NOTICE}</p><p>{AGRA_SUPPRESSION_NOTICE}</p></div>;
@@ -17,7 +19,7 @@ export function AgraHousingAggregates() {
   const source = agraSourceById(AGRA_AGGREGATES.source_id);
   const columns: Column<AggregateRow>[] = [
     { key: "label", header: table.id === "placement-250m" ? "Aggregate cell" : "Area or band", value: aggregateLabel },
-    { key: "houses", header: "Houses", align: "right", value: aggregateHouses },
+    { key: "houses", header: "Houses", align: "right", value: aggregateHouses, render:row=><AgraFigure label={`Houses · ${aggregateLabel(row)}`} provenance={()=>aggregateFigure(table,row)}>{aggregateHouses(row)}</AgraFigure> },
   ];
   const fields = Object.keys(table.rows[0] ?? {}).filter((key) => !["houses", "cell_id", "village", "band_km", "proposed_land_use_2031"].includes(key));
   for (const key of fields) columns.push({ key, header: key.replaceAll("_", " "), value: (row) => row[key] ?? null });
@@ -40,7 +42,7 @@ export function AgraHousingAggregates() {
       </nav>
       <Panel title={table.title}>
         <div className="grid gap-4 sm:grid-cols-3">
-          <Field label="Houses in published rows" value={reconciliation.published} mono />
+          <Field label="Houses in published rows" value={<AgraFigure label="Houses in published rows" provenance={()=>aggregateFigure(table)}>{reconciliation.published}</AgraFigure>} mono />
           <Field label="Houses in supplied table" value={reconciliation.sourceTotal} mono />
           <Field label="Below-threshold rows withheld" value={table.withheld_row_count} mono />
         </div>
