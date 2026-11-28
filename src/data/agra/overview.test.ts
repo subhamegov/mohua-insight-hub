@@ -1,0 +1,11 @@
+/// <reference types="bun" />
+import {test,expect} from "bun:test";
+import {AGRA_OVERVIEW as data,overviewFigure,type OverviewMeasure} from "./overview";
+import {AGRA_MISSION_REGISTRY} from "./missionRegistry";
+test("three Agra local bodies retain their supplied LGD codes",()=>{expect(data.bodies.map(b=>b.lgd_code).sort()).toEqual(["249062","277255","770109"]);expect(data.bodies.reduce((s,b)=>s+b.projects,0)).toBe(27);});
+test("27 source project rows span six verticals including legacy rows",()=>{expect(data.projects).toBe(27);expect([...data.verticals].sort()).toEqual(["AHP","BLC","CLSS","ISS","JnNURM","RAY"]);});
+test("municipal housing retains the actual arithmetic conflict",()=>{expect(data.housing).toEqual({sanctioned:38279,completed:38471,occupied:39055});expect(data.housing.completed-data.housing.sanctioned).toBe(192);expect(data.housing.occupied-data.housing.completed).toBe(584);});
+test("first-term Uttar Pradesh funnel retains the 1229 disbursement collapse",()=>{expect([data.loan.eligible,data.loan.sanctioned,data.loan.disbursed]).toEqual([3162,1255,26]);expect(data.loanDrop).toBe(1229);expect(data.loan.state).toBe("UTTAR PRADESH");expect(data.loan.lgd_code).toBe("249062");});
+test("POI, transport and land-use counts come from loaded records",()=>{expect([data.poi,data.mappable,data.stations,data.corridors.length,data.polygons,data.classes]).toEqual([417,348,28,2,7437,41]);});
+test("all overview count disclosures resolve source titles and concrete input rows",()=>{for(const m of ["bodies","projects","verticals","poi","mappable","stations","corridors","classes"] as OverviewMeasure[]){const p=overviewFigure(m);expect(p.source_title).not.toBeNull();expect(p.accessed_date).toBe("2026-11-24");expect(p.record_type).toBe("DERIVED");expect(p.record_ids.length).toBeGreaterThan(0);expect(p.source_columns.length).toBeGreaterThan(0);expect(p.derivation).not.toBeNull();}});
+test("all four absent missions remain explicitly without Agra records",()=>{expect(AGRA_MISSION_REGISTRY.filter(m=>!m.has_records).map(m=>m.mission_id)).toEqual(["MISSION-AGRA-AMRUT","MISSION-AGRA-SBMU","MISSION-AGRA-DAYNULM","MISSION-AGRA-SMART-CITIES"]);});

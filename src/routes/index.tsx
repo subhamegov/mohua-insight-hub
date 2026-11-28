@@ -34,26 +34,28 @@ import { useCity } from "@/lib/cityContext";
 const MapCanvas = lazy(() => import("@/components/map/MapCanvas"));
 
 export const Route = createFileRoute("/")({
-  head: () => ({
+  head: ({match}) => {
+    const agra=(match.search as Record<string,unknown>)["city"]==="CITY-AGRA";
+    const title=agra?"Agra City Overview | MoHUA Urban Intelligence":"City at a glance | MoHUA Urban Intelligence Prototype";
+    const description=agra?"Agra government records: local bodies, housing arithmetic conflicts, PM-SVANidhi disbursement collapse, POIs, MRTS stations and land use, with source provenance and absent missions.":"City geography, delivery records, service observations and evidence for senior review.";
+    return ({
     meta: [
-      { title: "City at a glance | MoHUA Urban Intelligence Prototype" },
+      { title },
       {
         name: "description",
-        content:
-          "City geography, delivery records, service observations and evidence for senior review.",
+        content: description,
       },
-      { property: "og:title", content: "City at a glance: MoHUA Urban Intelligence Prototype" },
+      { property: "og:title", content: title },
       {
         property: "og:description",
-        content:
-          "Explore city geography, projects, assets, services and decision signals.",
+        content: description,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary" },
     ],
     links: [{ rel: "canonical", href: "/" }],
-  }),
+  });},
   component: Overview,
 });
 

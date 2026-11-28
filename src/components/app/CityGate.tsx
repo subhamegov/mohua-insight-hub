@@ -5,7 +5,7 @@ import { Unavailable } from "@/components/app/Unavailable";
 import { isCurated } from "@/data/cities/datasets";
 import { AGRA_MISSION_REGISTRY } from "@/data/agra/missionRegistry";
 import { agraGeographySummary } from "@/data/agra/referenceGeography";
-import { AgraRecordsOverview } from "./AgraPmayuProjects";
+import { AgraCityOverview } from "./AgraCityOverview";
 import type { ReactNode } from "react";
 
 /**
@@ -43,7 +43,7 @@ export function CityGate({ children }: { children: ReactNode }) {
   // Agra's loaded families are explicitly allowed. Other
   // record families stay gated rather than inheriting curated/synthetic views.
   if (city.city_id === "CITY-AGRA") {
-    if (pathname === "/") return <AgraRecordsOverview />;
+    if (pathname === "/") return <AgraCityOverview />;
     if (["/localities", "/housing", "/livelihoods", "/assets", "/map", "/signals", "/data-integrity", "/data-layer"].includes(pathname.replace(/\/$/, "")) || pathname.startsWith("/integrity-checks/") || pathname.startsWith("/signals/") || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
     return <NoRecords />;
   }

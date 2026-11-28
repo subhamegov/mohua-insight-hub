@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Build Agra loaded-record overview with prominent loan collapse, housing conflict, linked figures and provenance.
+- [x] Verify overview counts, 19 disclosures, nine record links, four absent missions and mobile/city isolation; 26 focused tests passed.
+
 - [x] Configure ward/village/locality units per city and use active-city geography in list/detail/navigation.
 - [x] Verify Agra’s 160 villages, two unnamed records, city switching and foreign-record rejection; four tests and tablet/mobile browser journeys passed.
 
