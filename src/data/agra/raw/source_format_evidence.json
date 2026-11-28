@@ -1,0 +1,110 @@
+[
+  {
+    "id": "FILE-AGRA-agra-pmayu-placement-250m.tsv",
+    "filename": "agra-pmayu-placement-250m.tsv",
+    "extension": "tsv",
+    "bytes": 39439,
+    "signature": "cell_id\tcentre_lat\tcentre_lon\tcell_size_m\thouses\tmerged_from_sparse\tsanction_years\r\nAGR-CELL-0001\t27.12950\t78.01325\t250\t441\tno\t2017:15; 2018:194; 2019:208; 2020:24\r\nAGR-CELL-0002\t27.12725\t78.01325\t250\t322\tno\t2017:7; 2018:141; 2019:140; 2020:34\r\nAGR-CELL-0003\t27.12950\t78.01578\t250\t313\tno\t2017:5; 2018:104; 2019:166; 2020:38\r\nAGR-CELL-0004\t27.12500\t78.01325\t250\t298\tno\t2017:3; 2018:144; 2019:98; 2020:53\r\nAGR-CELL-0005\t27.13176\t78.01831\t250\t259\tno\t2017:6; 2018:135; 2019:92; 2020:26\r\nAGR-CELL-0006\t27.12725\t78.015",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-agra-pmayu-distance-bands.tsv",
+    "filename": "agra-pmayu-distance-bands.tsv",
+    "extension": "tsv",
+    "bytes": 128,
+    "signature": "band_km\thouses\tshare_pct\r\n0-2\t1025\t4.0\r\n2-4\t5125\t20.1\r\n4-6\t12938\t50.7\r\n6-8\t5434\t21.3\r\n8-10\t717\t2.8\r\n10-15\t271\t1.1\r\n15-25\t2\t0.0\r\n",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-agra-pmayu-by-village.tsv",
+    "filename": "agra-pmayu-by-village.tsv",
+    "extension": "tsv",
+    "bytes": 1214,
+    "signature": "village\thouses\tpct_of_located\r\nNarayach Mustkil\t5758\t22.57\r\nChak Soyam\t3460\t13.56\r\n(no name in source: 3059 ha, centroid 27.179N 78.011E)\t1956\t7.67\r\nBhogipura\t1435\t5.62\r\nChak Pancham\t1336\t5.24\r\nBodla\t1267\t4.97\r\nSewala Jat\t1168\t4.58\r\nKachhipura\t1018\t3.99\r\nBasai Mustkil\t993\t3.89\r\nChak Haftam\t983\t3.85\r\nNaripura\t629\t2.47\r\nDhadhupura\t463\t1.81\r\nMau Mustkil\t439\t1.72\r\nKaulakha\t426\t1.67\r\nBholai Mohamadpur\t415\t1.63\r\nDehtora\t411\t1.61\r\nUkharra\t277\t1.09\r\nGailana Mustkil\t274\t1.07\r\nSohalla\t265\t1.04\r\nSikandra Bahistabad\t22",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-agra-pmayu-by-land-use.tsv",
+    "filename": "agra-pmayu-by-land-use.tsv",
+    "extension": "tsv",
+    "bytes": 1738,
+    "signature": "proposed_land_use_2031\tgrouping\thouses\tpct_of_located\r\nResidential\tProposed for housing\t18595\t72.89\r\nPublic Semi-public\tOther urban use\t885\t3.47\r\nBuiltup Residential\tProposed for housing\t861\t3.37\r\nIndustrial\tInfrastructure or reserved land\t471\t1.85\r\nNational Park\tOpen or protected land\t465\t1.82\r\nForest\tOpen or protected land\t431\t1.69\r\nRestricted Area\tInfrastructure or reserved land\t409\t1.6\r\nSector Park\tOpen or protected land\t394\t1.54\r\nSewage Farm\tInfrastructure or reserved land\t345\t1.35\r\nGreen Belt\tOpen or ",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-agra-pmayu-village-by-grouping.tsv",
+    "filename": "agra-pmayu-village-by-grouping.tsv",
+    "extension": "tsv",
+    "bytes": 3708,
+    "signature": "village\tgrouping\thouses\r\nNarayach Mustkil\tProposed for housing\t4343\r\nChak Soyam\tProposed for housing\t3358\r\n(no name in source: 3059 ha, centroid 27.179N 78.011E)\tProposed for housing\t1763\r\nBhogipura\tProposed for housing\t1243\r\nSewala Jat\tProposed for housing\t1131\r\nBodla\tProposed for housing\t1005\r\nKachhipura\tProposed for housing\t958\r\nChak Pancham\tProposed for housing\t901\r\nNarayach Mustkil\tOpen or protected land\t776\r\nBasai Mustkil\tProposed for housing\t710\r\nNarayach Mustkil\tInfrastructure or reserved land\t538\r\n",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-agra-poi-master.tsv",
+    "filename": "agra-poi-master.tsv",
+    "extension": "tsv",
+    "bytes": 96110,
+    "signature": "source_file\tsource_row\tlayer\tname_en\tname_hi\taddress\tzone\tward\tlatitude\tlongitude\tgeo_status\twebsite\tphone\temail\r\n4. Government Hospital.csv\t2\tGovernment Hospital\tGovernment Hospital\t\u0938\u0930\u0915\u093e\u0930\u0940 \u0905\u0938\u094d\u092a\u0924\u093e\u0932\tRaghuvir Puram, Sulahkul Nagar, Agra, Uttar Pradesh 282002\t\t\t27.189473860858\t77.97221868494\tok\t\t\t\r\n4. Government Hospital.csv\t3\tGovernment Hospital\tAgra Hospital\t\u0906\u0917\u0930\u093e \u0905\u0938\u094d\u092a\u0924\u093e\u0932\t22/80, Motilal Nehru Rd, Old Vijayanagar Colony, Vijayanagar Colony, Civil Lines, Agra, Uttar Pradesh 282002\t\t\t27.200651878183\t78.019984254",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-villages.tsv",
+    "filename": "masterplan-villages.tsv",
+    "extension": "tsv",
+    "bytes": 4188,
+    "signature": "feature_id\tNAME\tName_1\r\n1\t\t\r\n2\tGamri\tGamri\r\n3\tDigner\tDigner\r\n4\tUjrai\tUjrai\r\n5\tTora\tTora\r\n6\tTapra\tTapra\r\n7\tSunari\tSunari\r\n8\tSohalla\tSohalla\r\n9\tSucheta\tSucheta\r\n10\tSiroli\tSiroli\r\n11\tShyamo\tShyamo\r\n12\tSewala Jat\tSewala Jat\r\n13\tSadarban\tSadarban\r\n14\tSahara\tSahara\r\n15\tSarai Dairupa\tSarai Dairupa\r\n16\tSaimari\tSaimari\r\n17\tPawawali\tPawawali\r\n18\tRajrai\tRajrai\r\n19\tRampura\tRampura\r\n20\tRahan Khurd\tRahan Khurd\r\n21\tRohta\tRohta\r\n22\tMalpura\tMalpura\r\n23\tMidhakur\tMidhakur\r\n24\tMohammadpur\tMohammadpur\r\n25\tNadau\tNadau\r\n26\tNagla ",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-other-layers.tsv",
+    "filename": "masterplan-other-layers.tsv",
+    "extension": "tsv",
+    "bytes": 39502,
+    "signature": "layer\tgeometry\tfeature_id\tfield\tvalue\r\nAgra_Metro\tPolyLine\t1\tOBJECTID\t0\r\nAgra_Metro\tPolyLine\t1\tId\t0\r\nAgra_Metro\tPolyLine\t1\tLayer\t\r\nAgra_Metro\tPolyLine\t1\tLength\t0.00000000000e+00\r\nAgra_Metro\tPolyLine\t1\tVill_Name\t\r\nAgra_Metro\tPolyLine\t1\tSajra_No\t\r\nAgra_Metro\tPolyLine\t1\tSajra\t\r\nAgra_Metro\tPolyLine\t1\tRoad_Width\t0.00000000000e+00\r\nAgra_Metro\tPolyLine\t1\tRemark\t\r\nAgra_Metro\tPolyLine\t1\tRoad_Type\t\r\nAgra_Metro\tPolyLine\t1\tBuffer\t0.00000000000e+00\r\nAgra_Metro\tPolyLine\t1\tShape_Leng\t1.50607879047e+01\r\nAgra_Metro\tPolyLine",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-land-use-2031.tsv",
+    "filename": "masterplan-land-use-2031.tsv",
+    "extension": "tsv",
+    "bytes": 698075,
+    "signature": "feature_id\tPLU_2031_9\tPLU_2031_2\tPLU_2031_1\tMP_Time\tArea_Ha\tVillage\tSajra_No\tWaterbody\tAuthority1\tAuthority2\tAuthority3\tRemarks\r\n1\tWaterbody\tAgricultural Land\t\tMaster Plan 2021 Proposal\t1.40221e-02\tSahara\t161\tPokhar\tADA\tADA\tADA\t\r\n2\tWaterbody\tAgricultural Land\t\tMaster Plan 2021 Proposal\t9.39864e-01\tPwawali Parcel\t188\tPokhar\tADA\tADA\tADA\t\r\n3\tWaterbody\tAgricultural Land\t\tMaster Plan 2021 Proposal\t4.06989e-01\tBain Khera\t189\tPokhar\tADA\tADA\tADA\t\r\n4\tWaterbody\tAgricultural Land\t\tMaster Plan 2021 Proposal\t4.08176e-01",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-land-use-summary.tsv",
+    "filename": "masterplan-land-use-summary.tsv",
+    "extension": "tsv",
+    "bytes": 1397,
+    "signature": "land_use_class_PLU_2031_9\tpolygons\tsum_Area_Ha_field\tpct_of_sum\r\nAgricultural Land\t899\t15216.3\t25.66\r\nResidential\t560\t15166.7\t25.58\r\nPublic Semi-public\t136\t3245.33\t5.47\r\nForest\t35\t3151.34\t5.32\r\nUndefined Area (Existing)\t17\t2490.8\t4.20\r\nRestricted Area\t153\t2168.44\t3.66\r\nIndustrial\t77\t2163.41\t3.65\r\nWaterbody\t755\t2145.6\t3.62\r\nGreen Belt\t3456\t1878.1\t3.17\r\nExisting Road\t35\t1560.14\t2.63\r\nRural Abadi\t452\t1026.35\t1.73\r\nProposed Road\t421\t905.354\t1.53\r\nSector Park\t62\t827.64\t1.40\r\nUPSIDC\t11\t676.467\t1.14\r\nBuiltup Resid",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-metro-stations.tsv",
+    "filename": "masterplan-metro-stations.tsv",
+    "extension": "tsv",
+    "bytes": 489,
+    "signature": "feature_id\tName\r\n1\tSikandra\r\n2\tGuru Ka Taal\r\n3\tISBT\r\n4\tShastri Nagar\r\n5\tRBS College\r\n6\tRaja Ki Mandi\r\n7\tMedical College\r\n8\tMankameshwer\r\n9\tTaj Mahal\r\n10\tFatehbad Road\r\n11\tBasai\r\n12\tTaj East Gate\r\n13\tMG Road\r\n14\tSultan Ganj\r\n15\tKamla Nagar\r\n16\tRam Bagh\r\n17\tFoundary Nagar\r\n18\tAgra Mandi\r\n19\tKalindi Vihar\r\n20\tMetro Yard\r\n21\tHariparwat Chauraha\r\n22\tAgra College\r\n23\tSubhash Park\r\n24\tCollectorate\r\n25\tPratap Pura\r\n26\tSadar Bazar\r\n27\tSultanpura\r\n28\tAgra Cantt.\r\n29\tSanjay Place\r\n30\tAgra Fort\r\n",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  },
+  {
+    "id": "FILE-AGRA-masterplan-roads.tsv",
+    "filename": "masterplan-roads.tsv",
+    "extension": "tsv",
+    "bytes": 44657,
+    "signature": "feature_id\tType\tROW\tWidth\tHalf\tLength\tLebel\tRemarks\tAdd_Rem\r\n1\tExisting Road\t75 M\t75\t3.75000e+01\t1.48153e+03\tR/W 75 M\tMaster Plan 2021 Existing Road\t\r\n2\tProposed Road\t100 M\t100\t5.00000e+01\t8.09005e+02\tR/W 100 M\tMaster Plan 2031 Prposed Road\t\r\n3\tExisting Road\t75 M\t75\t3.75000e+01\t2.97095e+02\tR/W 75 M\tMaster Plan 2021 Existing Road\t\r\n4\tProposed Road\t45 M\t45\t2.25000e+01\t2.03453e+03\tR/W 45 M\tMaster Plan 2031 Prposed Road\t\r\n5\tExisting Road\t60 M\t60\t3.00000e+01\t1.66839e+03\tR/W 60 M\tMaster Plan 2021 Existing Road\t\r\n",
+    "supplied_format": "TSV",
+    "scope": "Supplied extract only; original ministry workbook/package not available for inspection"
+  }
+]

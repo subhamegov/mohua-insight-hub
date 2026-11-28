@@ -23,3 +23,4 @@
 - Keep Agra land-use raw attributes and explicit unconfirmed operative-column status together; compute exact decimal area summaries at ingestion and never reconcile them with a boundary field of unknown units.
 - Keep Agra road ROW and Remarks unchanged beside derived width bands and plan vintages; disclose interpreted source spellings and never assign an unstated length unit.
 - Derive Agra signals in its own evidence module and resolve every supporting ID against Agra source records; distinguish executed checks from supplied claims whose source metadata is unavailable.
+- Evaluate Agra integrity against a source-preserving evidence catalogue, including source conflicts, with uncapped finding IDs and explicit untestable scope; redact privacy candidates before displaying evidence so checks cannot leak their own findings.

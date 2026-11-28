@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add twelve Agra integrity checks with complete offending-record counts, evidence links and explicit untestable scope.
+- [x] Verify all check rules, linked evidence, existing-city isolation and mobile presentation.
+
 - [x] Create exactly six derived Agra signals with resolving affected-record IDs and explicit evidence limits.
 - [x] Connect existing signal list/detail routes and validate evidence, counts and city isolation.
 

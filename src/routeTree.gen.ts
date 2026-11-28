@@ -28,6 +28,7 @@ import { Route as AgenciesIndexRouteImport } from './routes/agencies.index'
 import { Route as AgenciesAgencyNameRouteImport } from './routes/agencies.$agencyName'
 import { Route as HousingIndexRouteImport } from './routes/housing.index'
 import { Route as HousingHousingIdRouteImport } from './routes/housing.$housingId'
+import { Route as IntegrityChecksCheckIdRouteImport } from './routes/integrity-checks.$checkId'
 import { Route as InterventionsIndexRouteImport } from './routes/interventions.index'
 import { Route as InterventionsInterventionIdRouteImport } from './routes/interventions.$interventionId'
 import { Route as InvestmentIndexRouteImport } from './routes/investment.index'
@@ -139,6 +140,11 @@ const HousingHousingIdRoute = HousingHousingIdRouteImport.update({
   path: '/housing/$housingId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IntegrityChecksCheckIdRoute = IntegrityChecksCheckIdRouteImport.update({
+  id: '/integrity-checks/$checkId',
+  path: '/integrity-checks/$checkId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InterventionsIndexRoute = InterventionsIndexRouteImport.update({
   id: '/interventions/',
   path: '/interventions/',
@@ -234,6 +240,7 @@ export interface FileRoutesByFullPath {
   '/states': typeof StatesRoute
   '/agencies/$agencyName': typeof AgenciesAgencyNameRoute
   '/housing/$housingId': typeof HousingHousingIdRoute
+  '/integrity-checks/$checkId': typeof IntegrityChecksCheckIdRoute
   '/interventions/$interventionId': typeof InterventionsInterventionIdRoute
   '/investment/$projectId': typeof InvestmentProjectIdRoute
   '/localities/$localityId': typeof LocalitiesLocalityIdRoute
@@ -270,6 +277,7 @@ export interface FileRoutesByTo {
   '/states': typeof StatesRoute
   '/agencies/$agencyName': typeof AgenciesAgencyNameRoute
   '/housing/$housingId': typeof HousingHousingIdRoute
+  '/integrity-checks/$checkId': typeof IntegrityChecksCheckIdRoute
   '/interventions/$interventionId': typeof InterventionsInterventionIdRoute
   '/investment/$projectId': typeof InvestmentProjectIdRoute
   '/localities/$localityId': typeof LocalitiesLocalityIdRoute
@@ -307,6 +315,7 @@ export interface FileRoutesById {
   '/states': typeof StatesRoute
   '/agencies/$agencyName': typeof AgenciesAgencyNameRoute
   '/housing/$housingId': typeof HousingHousingIdRoute
+  '/integrity-checks/$checkId': typeof IntegrityChecksCheckIdRoute
   '/interventions/$interventionId': typeof InterventionsInterventionIdRoute
   '/investment/$projectId': typeof InvestmentProjectIdRoute
   '/localities/$localityId': typeof LocalitiesLocalityIdRoute
@@ -345,6 +354,7 @@ export interface FileRouteTypes {
     | '/states'
     | '/agencies/$agencyName'
     | '/housing/$housingId'
+    | '/integrity-checks/$checkId'
     | '/interventions/$interventionId'
     | '/investment/$projectId'
     | '/localities/$localityId'
@@ -381,6 +391,7 @@ export interface FileRouteTypes {
     | '/states'
     | '/agencies/$agencyName'
     | '/housing/$housingId'
+    | '/integrity-checks/$checkId'
     | '/interventions/$interventionId'
     | '/investment/$projectId'
     | '/localities/$localityId'
@@ -417,6 +428,7 @@ export interface FileRouteTypes {
     | '/states'
     | '/agencies/$agencyName'
     | '/housing/$housingId'
+    | '/integrity-checks/$checkId'
     | '/interventions/$interventionId'
     | '/investment/$projectId'
     | '/localities/$localityId'
@@ -454,6 +466,7 @@ export interface RootRouteChildren {
   StatesRoute: typeof StatesRoute
   AgenciesAgencyNameRoute: typeof AgenciesAgencyNameRoute
   HousingHousingIdRoute: typeof HousingHousingIdRoute
+  IntegrityChecksCheckIdRoute: typeof IntegrityChecksCheckIdRoute
   InterventionsInterventionIdRoute: typeof InterventionsInterventionIdRoute
   InvestmentProjectIdRoute: typeof InvestmentProjectIdRoute
   LocalitiesLocalityIdRoute: typeof LocalitiesLocalityIdRoute
@@ -608,6 +621,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HousingHousingIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/integrity-checks/$checkId': {
+      id: '/integrity-checks/$checkId'
+      path: '/integrity-checks/$checkId'
+      fullPath: '/integrity-checks/$checkId'
+      preLoaderRoute: typeof IntegrityChecksCheckIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/interventions/': {
       id: '/interventions/'
       path: '/interventions'
@@ -734,6 +754,7 @@ const rootRouteChildren: RootRouteChildren = {
   StatesRoute: StatesRoute,
   AgenciesAgencyNameRoute: AgenciesAgencyNameRoute,
   HousingHousingIdRoute: HousingHousingIdRoute,
+  IntegrityChecksCheckIdRoute: IntegrityChecksCheckIdRoute,
   InterventionsInterventionIdRoute: InterventionsInterventionIdRoute,
   InvestmentProjectIdRoute: InvestmentProjectIdRoute,
   LocalitiesLocalityIdRoute: LocalitiesLocalityIdRoute,

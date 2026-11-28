@@ -10,6 +10,7 @@ import {
 } from "@/data/four-city/integrity";
 import { indicatorContracts, type IndicatorContract } from "@/data/four-city/indicators";
 import { text } from "@/lib/format";
+import { AgraIntegrityIndex } from "@/components/app/AgraIntegrity";
 
 export const Route = createFileRoute("/data-integrity")({
   head: () => ({
@@ -18,7 +19,7 @@ export const Route = createFileRoute("/data-integrity")({
       {
         name: "description",
         content:
-          "Indicator definitions, source records and the integrity checks behind every figure in the four-city prototype.",
+          "Indicator definitions, source records and integrity checks for Agra government records and the synthetic city prototypes.",
       },
       { property: "og:title", content: "Data Integrity: MoHUA Urban Intelligence" },
       {
@@ -186,6 +187,8 @@ function DataIntegrityPage() {
   const contracts = useMemo(() => indicatorContracts(city.city_id), [city.city_id]);
   const [onlyFailed, setOnlyFailed] = useState(false);
   const [scope, setScope] = useState<"city" | "all">("city");
+
+  if (city.city_id === "CITY-AGRA") return <AgraIntegrityIndex />;
 
   const checks = summary.checks.filter((c) => {
     if (scope === "city" && c.cityId && c.cityId !== city.city_id) return false;
