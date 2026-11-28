@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add Agra-only official Master Plan controls, road-width bands, land-use/municipal defaults and OSM reference layers.
+- [x] Verify toggling, official/OSM layer isolation, attribution, city separation and honest geometry-pending notices; 16 tests passed and 400 live OSM elements rendered.
+
 - [x] Add reusable one-interaction Agra figure disclosures with source columns, dates, classification and plain-language derivations.
 - [x] Wire housing project counts, safe aggregate rows, loan funnel and land-use totals/classes; verify seven disclosure journeys and 29 source/regression tests.
 

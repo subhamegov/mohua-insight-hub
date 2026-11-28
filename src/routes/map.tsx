@@ -38,7 +38,7 @@ export const Route = createFileRoute("/map")({
       {
         name: "description",
         content:
-          "City government records on an OpenStreetMap base, with Agra’s unmapped assets and source-location limitations explicitly listed.",
+          "City government records on an OpenStreetMap base, with Agra-only Development Authority master-plan layer controls and explicit geometry and location limitations.",
       },
       { property: "og:title", content: "City Map: MoHUA Urban Intelligence" },
       {

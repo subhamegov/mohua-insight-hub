@@ -12,8 +12,10 @@ import { ux4g } from "@/lib/ux4gPalette";
 import "leaflet/dist/leaflet.css";
 import { OSM_ATTRIBUTION } from "@/data/mapLayers";
 import { prepareMapLayer, type SourceMapLayer } from "@/data/agra/reprojection";
+import type { OsmFeature } from "@/lib/overpass";
 
 const NO_SOURCE_LAYERS: readonly SourceMapLayer[] = [];
+const NO_REFERENCE_FEATURES: readonly OsmFeature[] = [];
 
 export interface MapPoint {
   id: string;
@@ -35,6 +37,7 @@ export interface PointMapProps {
   onSelect?: (id: string) => void;
   fitToPoints?: boolean;
   sourceLayers?: readonly SourceMapLayer[];
+  referenceFeatures?: readonly OsmFeature[];
 }
 
 export default function PointMap({
@@ -45,11 +48,13 @@ export default function PointMap({
   onSelect,
   fitToPoints = false,
   sourceLayers = NO_SOURCE_LAYERS,
+  referenceFeatures = NO_REFERENCE_FEATURES,
 }: PointMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const layerRef = useRef<L.LayerGroup | null>(null);
   const overlayRef = useRef<L.LayerGroup | null>(null);
+  const referenceRef = useRef<L.LayerGroup | null>(null);
   const prepared = useMemo(() => sourceLayers.map(prepareMapLayer), [sourceLayers]);
   const selectRef = useRef(onSelect);
   selectRef.current = onSelect;
@@ -73,11 +78,16 @@ export default function PointMap({
     }).addTo(map);
     layerRef.current = L.layerGroup().addTo(map);
     overlayRef.current = L.layerGroup().addTo(map);
+    map.createPane("referenceGeography");
+    const referencePane = map.getPane("referenceGeography");
+    if (referencePane) referencePane.style.zIndex = "350";
+    referenceRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
     return () => {
       mapRef.current = null;
       layerRef.current = null;
       overlayRef.current = null;
+      referenceRef.current = null;
       try {
         map.remove();
       } catch {
@@ -168,6 +178,22 @@ export default function PointMap({
       L.geoJSON(result.data, { style: { color: ux4g.green900, weight: 2, fillOpacity: 0.15 } }).addTo(group);
     }
   }, [prepared]);
+
+  useEffect(() => {
+    const group=referenceRef.current;
+    if(!group)return;
+    group.clearLayers();
+    for(const feature of referenceFeatures){
+      const options={pane:"referenceGeography",color:ux4g.neutral500,weight:2,fillOpacity:0.15};
+      const shape=feature.path&&feature.path.length>1
+        ? feature.isArea?L.polygon(feature.path,options):L.polyline(feature.path,options)
+        : feature.center?L.circleMarker(feature.center,{...options,radius:4}):null;
+      if(!shape)continue;
+      const tooltip=document.createElement("span");
+      tooltip.textContent=`${feature.name??feature.id} · OpenStreetMap reference geography`;
+      shape.bindTooltip(tooltip).addTo(group);
+    }
+  },[referenceFeatures]);
 
   const blocked = prepared.filter(result => result.status === "blocked");
   return <div className="flex h-full w-full flex-col">
