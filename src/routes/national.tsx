@@ -132,7 +132,7 @@ function NationalView() {
               />
               <Stat
                 label="Asset records"
-                value={c.profile.data_loaded && c.profile.city_id !== "CITY-AGRA" ? count(c.assets) : "Not available"}
+                value={c.profile.data_loaded ? count(c.assets) : "Not available"}
               />
               <Stat
                 label={c.agraGeoCount > 0 ? "Reference geography" : "Localities"}
@@ -154,7 +154,7 @@ function NationalView() {
               {!c.profile.data_loaded
                 ? "Registered city. Record tables not yet loaded."
                 : c.profile.city_id === "CITY-AGRA"
-                  ? "27 PMAY-U government source rows loaded. Other record tables are not yet loaded. Cost units are unconfirmed."
+                  ? "27 PMAY-U project rows, six PM-SVANidhi loan rows and 417 asset points loaded from government sources. Other record families remain unavailable. Cost units are unconfirmed."
                 : c.dataset.synthetic
                   ? "Synthetic prototype records. Not government statistics, not citywide totals."
                   : "Government-sourced records compiled for this city."}

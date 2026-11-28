@@ -20,6 +20,8 @@ export interface MapPoint {
   lon: number;
   /** False when the position is an illustrative anchor, not a verified location. */
   verified: boolean;
+  /** More precise source-position wording when independent survey is not established. */
+  positionLabel?: string;
 }
 
 export interface PointMapProps {
@@ -139,7 +141,7 @@ export default function PointMap({
       });
       marker.bindTooltip(
         `<strong>${p.name}</strong>${p.sub ? `<br/>${p.sub}` : ""}<br/>${
-          p.verified ? "Verified position" : "Illustrative anchor: not a boundary"
+          p.positionLabel ?? (p.verified ? "Verified position" : "Illustrative anchor: not a boundary")
         }`,
         { direction: "top" },
       );

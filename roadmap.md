@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Load all 417 Agra POIs with exact source strings and 69 unlocated records.
+- [x] Connect asset register and map, validate all layer counts and Hindi names.
+
 - [x] Load Agra PM-SVANidhi typed loan rows and preserve Delhi state conflicts.
 - [x] Display first-term attrition and verify the livelihoods journey and source figures.
 

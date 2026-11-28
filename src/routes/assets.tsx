@@ -7,28 +7,32 @@ import { useCity } from "@/lib/cityContext";
 import type { Asset } from "@/data/types";
 import { CITY_SYSTEMS } from "@/data/types";
 import { count, dateText, text } from "@/lib/format";
+import { AgraPoiAssets } from "@/components/app/AgraPoiAssets";
 
 export const Route = createFileRoute("/assets")({
   head: () => ({
     meta: [
-      { title: "Assets | Jalandhar City Intelligence" },
+      { title: "Asset register | MoHUA Urban Intelligence" },
       {
         name: "description",
         content:
-          "Register of city infrastructure assets in Jalandhar with owning agency, capacity and operational status.",
+          "City asset records with location, source provenance, owning agency and operational status where supplied.",
       },
-      { property: "og:title", content: "Assets: Jalandhar City Intelligence" },
+      { property: "og:title", content: "Asset register | MoHUA Urban Intelligence" },
       {
         property: "og:description",
-        content: "What infrastructure exists in Jalandhar, who owns it and whether it works.",
+        content: "Explore city asset records, source locations and missing ownership information.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: AssetsPage,
 });
 
 function AssetsPage() {
-  const { dataset } = useCity();
+  const { city, dataset } = useCity();
+  if (city.city_id === "CITY-AGRA") return <AgraPoiAssets />;
   const assets = dataset.assets;
   const columns: Column<Asset>[] = [
     {

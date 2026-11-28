@@ -27,7 +27,7 @@ function SourceContext() {
 export function AgraRecordsOverview() {
   return (
     <div className="space-y-4">
-      <PageHeader title="Agra" subtitle="PMAY-U projects, PM-SVANidhi loans, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
+      <PageHeader title="Agra" subtitle="PMAY-U projects, PM-SVANidhi loans, asset points, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
       <SourceContext />
       <AgraLoanFunnel />
       <Button asChild variant="outline" size="sm"><Link to="/livelihoods" search={agraSearch}>Street-vendor loan records and source conflicts</Link></Button>
@@ -48,6 +48,7 @@ export function AgraRecordsOverview() {
         </Button>
       </Panel>
       <Button asChild variant="outline" size="sm"><Link to="/housing" search={agraSearch}>Housing placement aggregates</Link></Button>
+      <Button asChild variant="outline" size="sm"><Link to="/assets" search={agraSearch}>Agra asset register and locations</Link></Button>
       <Panel title="Mission coverage">
         <ul className="grid gap-4 md:grid-cols-2">
           {AGRA_MISSION_REGISTRY.map((m) => (
