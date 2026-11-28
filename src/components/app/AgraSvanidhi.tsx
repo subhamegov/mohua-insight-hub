@@ -21,7 +21,7 @@ const columns: Column<VendorLoanRecord>[] = [
 
 export function AgraLoanFunnel() {
   const first = AGRA_SVANIDHI_RECORDS.find((r) => r.lgd_code === "249062" && r.term === "first");
-  if (!first) return null;
+  if (!first) return <p className="text-sm text-muted-foreground">Agra’s first-term loan records are not available.</p>;
   const drop = loanAttrition(first);
   return (
     <section className="space-y-4 border-y border-border py-4" aria-labelledby="agra-loan-funnel">

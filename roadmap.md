@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Audit Agra surfaces for keyboard focus, touch targets, Devanagari, textual status and tabular figures; fix summary rings, Sheet focus return, heading order, keyboard scrolling, Hindi font and missing-value wording.
+- [x] Verify 12 surfaces, all 27 project details, six signal details, twelve integrity details and map/provenance keyboard flows at 1440/798/375 widths; zero axe findings or runtime errors, no page overflow, 19 focused regression tests passed. Actual polygon overlays remain unavailable pending source geometry.
+
 - [x] Run twelve Agra source-count reconciliations and six byte-exact name/coordinate spot checks; retain dated source-hash evidence (18 pass, 0 fail, 2026-11-28).
 - [x] Show Agra quality report with five open limitations and amber overall status; four tests and tablet/mobile source-detail, record-link and city-isolation journeys passed.
 

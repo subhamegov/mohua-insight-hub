@@ -153,7 +153,7 @@ export function DataTable<T>({
                   className="flex min-w-0 flex-col gap-1 text-xs text-muted-foreground lg:flex-row lg:items-center lg:gap-1.5"
                 >
                   <span className="truncate">{f.label}</span>
-                  <select aria-label="Filter list"
+                  <select aria-label={f.label}
                     value={active[f.key] ?? "all"}
                     onChange={(e) => setActive({ ...active, [f.key]: e.target.value })}
                     className="h-9 w-full min-w-0 rounded-sm border border-input bg-background px-2 text-sm text-foreground outline-none focus:ring-2 focus:ring-ring/40 sm:h-8 lg:w-auto"
@@ -179,6 +179,7 @@ export function DataTable<T>({
               {columns.map((c) => (
                 <th
                   key={c.key}
+                  aria-sort={sortKey===c.key?(sortDir==="asc"?"ascending":"descending"):"none"}
                   className={cn(
                     "border-b border-border px-3 py-2 text-left font-medium",
                     c.align === "right" && "text-right",
@@ -226,7 +227,7 @@ export function DataTable<T>({
                     {c.render
                       ? c.render(row)
                       : (c.value(row) ?? (
-                          <span className="text-muted-foreground italic">Not available</span>
+                          <span className="text-muted-foreground italic">This value is not available.</span>
                         ))}
                   </td>
                 ))}

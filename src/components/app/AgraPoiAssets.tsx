@@ -19,13 +19,13 @@ export function AgraPoiAssets() {
   const active=AGRA_POI_ASSETS.find((a)=>a.asset_id===selected);
   const columns: Column<AgraPoiAsset>[] = [
     {key:"name",header:"Asset / English",value:(a)=>a.name_en,render:(a)=><Button variant="link" className="h-auto max-w-full whitespace-normal p-0 text-left" onClick={()=>setSelected(a.asset_id)}>{text(a.name_en)}</Button>},
-    {key:"hindi",header:"Hindi name",value:(a)=>a.name_hi,render:(a)=><span lang="hi">{text(a.name_hi)}</span>},
+    {key:"hindi",header:"Hindi name",value:(a)=>a.name_hi,render:(a)=>a.name_hi?<span lang="hi" className="block min-w-28 break-words">{a.name_hi}</span>:"The Hindi name is not available."},
     {key:"type",header:"Asset type",value:(a)=>a.asset_type},
     {key:"located",header:"Location",value:(a)=>a.located?"Located":"Unlocated",render:(a)=><span>{a.located?"Located":"Unlocated"}<span className="block text-xs text-muted-foreground">{a.geo_status}</span></span>},
     {key:"latitude",header:"Latitude (source precision)",value:(a)=>a.coordinate?.latitude ?? null,render:(a)=><span className="num">{text(a.coordinate?.latitude ?? null)}</span>},
     {key:"longitude",header:"Longitude (source precision)",value:(a)=>a.coordinate?.longitude ?? null,render:(a)=><span className="num">{text(a.coordinate?.longitude ?? null)}</span>},
-    {key:"owner",header:"Owner",value:(a)=>a.owner,render:()=>"Not available"},
-    {key:"operator",header:"Operator agency",value:(a)=>a.operator_agency,render:()=>"Not available"},
+    {key:"owner",header:"Owner",value:(a)=>a.owner,render:()=>"The owner is not available."},
+    {key:"operator",header:"Operator agency",value:(a)=>a.operator_agency,render:()=>"The operator agency is not available."},
   ];
   return <div className="min-w-0 space-y-4">
     <Breadcrumbs trail={[{label:"Assets"}]} />
@@ -44,7 +44,7 @@ export function AgraPoiAssets() {
     </div>
     <AgraPoiLocations layer={layer} selected={selected} onSelect={setSelected} />
     {active ? <Panel title={active.name_en ?? "Unnamed in source"} right={<Button variant="outline" size="sm" onClick={()=>setSelected(null)}>Close record</Button>}>
-      <p lang="hi" className="text-sm">{text(active.name_hi)}</p>
+      {active.name_hi?<p lang="hi" className="break-words text-sm">{active.name_hi}</p>:<p className="text-sm">The Hindi name is not available.</p>}
       <p className="mt-2 text-sm">{active.asset_type} · {active.located?"Located":"Unlocated"} · {active.geo_status}</p>
       <p className="mt-2 text-xs">Source: {active.source_id} · Accessed {active.accessed_date} · Source file: {active.raw_attributes.source_file} · Row {active.raw_attributes.source_row}</p>
       <details className="mt-3"><summary className="cursor-pointer text-sm">Full source record and provenance</summary><pre className="mt-2 max-w-full overflow-x-auto bg-muted p-3 text-xs">{JSON.stringify(active,null,2)}</pre></details>

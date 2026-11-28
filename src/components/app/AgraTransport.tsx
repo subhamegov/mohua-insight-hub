@@ -13,7 +13,7 @@ const columns:Column<Station>[]=[
   {key:"structure",header:"Structure",value:s=>s.structure},
   {key:"lat",header:"Decimal latitude",value:s=>s.latitude_decimal_source},
   {key:"lon",header:"Decimal longitude",value:s=>s.longitude_decimal_source},
-  {key:"dms",header:"Original DMS",value:()=>null,render:()=>"Not available"},
+  {key:"dms",header:"Original DMS",value:()=>null,render:()=>"Original DMS coordinates are not available."},
   {key:"match",header:"Name-link confidence",value:s=>AGRA_STATION_MATCHES.find(l=>l.sourceEntityId===s.id)?.match_confidence ?? null},
   {key:"candidate",header:"Master-plan candidate (not identity)",value:s=>{const link=AGRA_STATION_MATCHES.find(l=>l.sourceEntityId===s.id);return AGRA_MASTERPLAN_STATIONS.find(p=>p.id===link?.targetEntityId)?.name ?? null;}},
 ];

@@ -84,8 +84,8 @@ const columns: Column<AgraPmayuProject>[] = [
   { key: "completed", header: "Houses completed", align: "right", value: (p) => p.completed, render: (p) => <AgraFigure label={`Houses completed · row ${p.source_row}`} provenance={()=>housingFigure("completed",p)}>{p.completed}</AgraFigure> },
   { key: "occupied", header: "Houses occupied", align: "right", value: (p) => p.occupied, render: (p) => <AgraFigure label={`Houses occupied · row ${p.source_row}`} provenance={()=>housingFigure("occupied",p)}>{p.occupied}</AgraFigure> },
   { key: "cost", header: "Project cost (source units, unconfirmed)", value: (p) => p.project_cost, render: (p) => <AgraFigure label={`Project cost · row ${p.source_row}`} provenance={()=>housingFigure("project_cost",p)}>{p.project_cost_text}</AgraFigure> },
-  { key: "physical_progress", header: "Physical progress", value: (p) => p.physical_progress_percentage, render: (p) => text(p.physical_progress_percentage) },
-  { key: "financial_progress", header: "Financial progress", value: (p) => p.financial_progress_percentage, render: (p) => text(p.financial_progress_percentage) },
+  { key: "physical_progress", header: "Physical progress", value: (p) => p.physical_progress_percentage, render: () => "Physical progress is not available." },
+  { key: "financial_progress", header: "Financial progress", value: (p) => p.financial_progress_percentage, render: () => "Financial progress is not available." },
   { key: "issues", header: "Source checks", value: (p) => p.data_issues.join(" "), render: (p) => p.data_issues.length ? <span className="block min-w-48 text-destructive">{p.data_issues.join(" ")} Values retained.</span> : "No housing count contradiction detected" },
 ];
 

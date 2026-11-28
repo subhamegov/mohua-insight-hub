@@ -164,7 +164,7 @@ export default function PointMap({
         `<strong>${p.name}</strong>${p.sub ? `<br/>${p.sub}` : ""}<br/>${
           p.positionLabel ?? (p.verified ? "Verified position" : "Illustrative anchor: not a boundary")
         }`,
-        { direction: "top" },
+        { direction: "top", className: "source-point-tooltip" },
       );
       marker.on("click", () => selectRef.current?.(p.id));
       marker.addTo(group);

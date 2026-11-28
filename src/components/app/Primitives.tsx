@@ -118,7 +118,7 @@ export function Field({ label, value, mono }: { label: string; value: ReactNode;
           empty ? "text-muted-foreground italic" : "text-foreground",
         )}
       >
-        {empty ? NA : value}
+        {empty ? `${label} is not available.` : value}
       </p>
     </div>
   );

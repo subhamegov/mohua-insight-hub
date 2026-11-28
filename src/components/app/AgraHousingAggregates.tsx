@@ -14,7 +14,7 @@ export function AgraAggregateNotice() {
 export function AgraHousingAggregates() {
   const [tableId, setTableId] = useState("placement-250m");
   const table = AGRA_AGGREGATE_TABLES.find((t) => t.id === tableId);
-  if (!table) return null;
+  if (!table) return <p className="text-sm text-muted-foreground">The selected aggregate table is not available.</p>;
   const reconciliation = aggregateReconciliation(table);
   const source = agraSourceById(AGRA_AGGREGATES.source_id);
   const columns: Column<AggregateRow>[] = [

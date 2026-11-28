@@ -59,7 +59,7 @@ function rawAttributeSummary(feature: AgraGeographyFeature): string {
       return `Name_1: ${p.alternate_name}`;
     }
     if (p.alternate_name === null) return "Name_1: (empty)";
-    return "—";
+    return "The alternate name matches the source name.";
   }
   return Object.entries(p.raw_attributes)
     .map(([k, v]) => `${k}: ${v}`)
@@ -158,7 +158,7 @@ export function AgraReferenceGeography() {
           className="mb-3 w-full max-w-md rounded-sm border border-border bg-background px-3 py-2 text-sm"
         />
 
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Agra reference geography table">
           <table className="w-full min-w-[52rem] text-sm">
             <thead>
               <tr className="border-b border-border text-left">

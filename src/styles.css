@@ -192,7 +192,7 @@
   h1,
   h2,
   h3 {
-    letter-spacing: -0.01em;
+    letter-spacing: 0;
   }
 
   /* Visible focus for keyboard users on every interactive control,
@@ -202,6 +202,7 @@
   input:focus-visible,
   select:focus-visible,
   textarea:focus-visible,
+  summary:focus-visible,
   [tabindex]:focus-visible {
     outline: 2px solid var(--ux4g-bg-primary-strong);
     outline-offset: 2px;
@@ -222,6 +223,64 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+/* Source names retain their script, while numbers retain aligned glyphs. */
+[lang="hi"] {
+  font-family: "Noto Sans Devanagari", var(--font-sans);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.source-point-tooltip {
+  max-width: min(280px, calc(100vw - 32px));
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-family: var(--font-sans), "Noto Sans Devanagari", sans-serif;
+  line-height: 1.75;
+}
+
+.agra-surface, .agra-disclosure {
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.agra-surface :is(p, summary, td, th),
+.agra-disclosure :is(p, summary, dd, h2) {
+  overflow-wrap: anywhere;
+}
+.agra-surface :is(td, th) {
+  font-variant-numeric: tabular-nums;
+}
+.agra-surface :is(summary, [role="checkbox"], button, a):focus-visible,
+.agra-disclosure :is(summary, button, a):focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+@media (max-width: 639px) {
+  .agra-surface :is(summary, button:not([role="checkbox"]), select, input:not([type="checkbox"]):not([type="radio"])),
+  .agra-disclosure :is(summary, button) {
+    min-height: 44px;
+  }
+  .agra-surface a:not(.leaflet-control-zoom-in):not(.leaflet-control-zoom-out) {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+  }
+  .agra-surface [role="checkbox"] {
+    min-width: 24px;
+    min-height: 24px;
+    flex-shrink: 0;
+  }
+  .agra-surface summary, .agra-disclosure summary {
+    padding-block: 0.5rem;
+  }
+  .agra-surface pre, .agra-disclosure pre {
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
   }
 }
 
