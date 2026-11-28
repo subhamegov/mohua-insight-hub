@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Show all 69 unmapped Agra POIs with source reasons beside City Map and asset map, with mappable/total legend.
+- [x] Verify collapse, layer filtering, source records, nonzero plotted coordinates and mobile layout.
+
 - [x] Add twelve Agra integrity checks with complete offending-record counts, evidence links and explicit untestable scope.
 - [x] Verify all check rules, linked evidence, existing-city isolation and mobile presentation.
 

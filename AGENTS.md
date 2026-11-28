@@ -25,3 +25,4 @@
 - Derive Agra signals in its own evidence module and resolve every supporting ID against Agra source records; distinguish executed checks from supplied claims whose source metadata is unavailable.
 - Evaluate Agra integrity against a source-preserving evidence catalogue, including source conflicts, with uncapped finding IDs and explicit untestable scope; redact privacy candidates before displaying evidence so checks cannot leak their own findings.
 - Keep supplied national ULB-comparison measurements distinct from locally executed Agra checks; use one shared comparison panel across integrity views so national context never becomes synthetic city evidence.
+- Use the same Agra POI map and source-status grouping on City Map and the asset register; list unmapped records independently of layer filters so a missing marker never implies a missing entity.

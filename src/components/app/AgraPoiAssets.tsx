@@ -1,26 +1,21 @@
-import { lazy, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AGRA_POI_ASSETS, AGRA_POI_LAYER_COUNTS, type AgraPoiAsset } from "@/data/agra/poi";
 import { agraSourceById } from "@/data/agra/sourceRegistry";
-import { ClientOnly } from "@/components/map/ClientOnly";
+import { AgraPoiLocations } from "./AgraPoiLocations";
 import { downloadCsv, toCsv } from "@/lib/exportData";
 import { text } from "@/lib/format";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DataTable, type Column } from "./DataTable";
 import { PageHeader, Panel } from "./Primitives";
 
-const PointMap = lazy(() => import("@/components/map/PointMap"));
-const centre: [number, number] = [27.1767,78.0081];
-const escapeHtml = (s: string) => s.replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c] ?? c));
-
 export function AgraPoiAssets() {
   const [layer,setLayer]=useState("all");
   const [selected,setSelected]=useState<string|null>(null);
   const source=agraSourceById("SRC-AGRA-POI");
   const rows=useMemo(()=>AGRA_POI_ASSETS.filter((a)=>layer==="all" || a.asset_type===layer),[layer]);
-  const points=useMemo(()=>rows.flatMap((a)=>a.coordinate ? [{id:a.asset_id,name:escapeHtml(a.name_en ?? a.name_hi ?? "Unnamed in source"),sub:escapeHtml(`${a.name_hi ?? ""} · ${a.asset_type}`),lat:Number(a.coordinate.latitude),lon:Number(a.coordinate.longitude),verified:true,positionLabel:"Source POI position: not independently surveyed"}] : []),[rows]);
   const active=AGRA_POI_ASSETS.find((a)=>a.asset_id===selected);
   const columns: Column<AgraPoiAsset>[] = [
     {key:"name",header:"Asset / English",value:(a)=>a.name_en,render:(a)=><Button variant="link" className="h-auto max-w-full whitespace-normal p-0 text-left" onClick={()=>setSelected(a.asset_id)}>{text(a.name_en)}</Button>},
@@ -47,10 +42,7 @@ export function AgraPoiAssets() {
         {AGRA_POI_LAYER_COUNTS.map((l)=><option key={l.layer} value={l.layer}>{l.layer} ({l.rows})</option>)}
       </select>
     </div>
-    <Panel title="Asset locations" description={`${points.length} source locations plotted, ${rows.length-points.length} records without a usable location.`}>
-      <div className="h-80 w-full"><ClientOnly fallback={<p className="text-sm text-muted-foreground">Loading map…</p>}><PointMap points={points} centre={centre} zoom={12} selectedId={selected} onSelect={setSelected} /></ClientOnly></div>
-      <p className="mt-3 text-xs text-muted-foreground">Positions are supplied POI coordinates, not independently surveyed by this application. All 68 monuments and Sapphire Hospital remain unlocated. No unlocated record is plotted at 0,0. Ownership, operation and service delivery are not established by a point.</p>
-    </Panel>
+    <AgraPoiLocations layer={layer} selected={selected} onSelect={setSelected} />
     {active ? <Panel title={active.name_en ?? "Unnamed in source"} right={<Button variant="outline" size="sm" onClick={()=>setSelected(null)}>Close record</Button>}>
       <p lang="hi" className="text-sm">{text(active.name_hi)}</p>
       <p className="mt-2 text-sm">{active.asset_type} · {active.located?"Located":"Unlocated"} · {active.geo_status}</p>

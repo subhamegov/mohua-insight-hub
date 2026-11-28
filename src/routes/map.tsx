@@ -29,17 +29,18 @@ import { isCurated } from "@/data/cities/datasets";
 import { useCity } from "@/lib/cityContext";
 import { crore, dateText, labelise, percent, text } from "@/lib/format";
 import type { Project, ProjectStatus } from "@/data/types";
+import { AgraCityMap } from "@/components/app/AgraCityMap";
 
 export const Route = createFileRoute("/map")({
   head: () => ({
     meta: [
-      { title: "City Map | Jalandhar City Intelligence" },
+      { title: "City Map | MoHUA Urban Intelligence" },
       {
         name: "description",
         content:
-          "Geospatial operating map of Jalandhar on an OpenStreetMap base layer, showing government projects, assets and city infrastructure.",
+          "City government records on an OpenStreetMap base, with Agra’s unmapped assets and source-location limitations explicitly listed.",
       },
-      { property: "og:title", content: "City Map: Jalandhar City Intelligence" },
+      { property: "og:title", content: "City Map: MoHUA Urban Intelligence" },
       {
         property: "og:description",
         content:
@@ -124,6 +125,11 @@ type Selection =
   | null;
 
 function CityMap() {
+  const { city } = useCity();
+  return city.city_id === "CITY-AGRA" ? <AgraCityMap /> : <ExistingCityMap />;
+}
+
+function ExistingCityMap() {
   const { city, dataset } = useCity();
   // Jalandhar's hand-curated priority locations do not apply to other cities.
   const showPriorityLocations = isCurated(dataset);
