@@ -1,5 +1,8 @@
 # Roadmap
 
+- [ ] Request publication in the current form without weakening the mandatory Agra gate; any failed deployment remains blocked by the recorded source gaps.
+- [x] Compare Agra coverage with Thane’s synthetic prototype and identify follow-up prompts for geometry, safe density aggregates, service readiness, missing mission families, approved relationships, finance/grievances and executive briefing.
+
 - [x] Add mandatory Agra publication gate with per-assertion output and failing exit status; verify real build hook rejects current failures without a bypass.
 - [ ] Pass the gate and publish — blocked by 161 jurisdictions without LGD, 27 non-ISO source dates, 9,067 records with numeric strings, 21 CRS gaps, 229 water-body records not loaded, and aggregates short of 25,596; requires verified missing inputs and explicit resolution of source-preservation constraints, not invented values or waived checks.
 
