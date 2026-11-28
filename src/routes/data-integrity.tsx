@@ -11,6 +11,7 @@ import {
 import { indicatorContracts, type IndicatorContract } from "@/data/four-city/indicators";
 import { text } from "@/lib/format";
 import { AgraIntegrityIndex } from "@/components/app/AgraIntegrity";
+import { UlbIdentityPanel } from "@/components/app/UlbIdentityPanel";
 
 export const Route = createFileRoute("/data-integrity")({
   head: () => ({
@@ -216,6 +217,7 @@ function DataIntegrityPage() {
         <Stat label="Dataset reference date" value={summary.referenceDate} />
       </div>
 
+      <UlbIdentityPanel />
       <Panel title="Checks" description="Referential, geographic, numerical, temporal, financial, funnel, provenance, reconciliation and city-filtering checks.">
         <div className="mb-2 flex flex-wrap items-center gap-3 text-sm">
           <label className="flex items-center gap-1.5">

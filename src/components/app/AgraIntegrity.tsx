@@ -6,6 +6,7 @@ import { PageHeader, Panel } from "./Primitives";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { Button } from "@/components/ui/button";
 import { Unavailable } from "./Unavailable";
+import { UlbIdentityPanel } from "./UlbIdentityPanel";
 
 const STATUS_LABELS:Record<IntegrityStatus,string>={pass:"Pass",fail:"Fail",not_applicable:"Not applicable"};
 function Status({status}:{status:IntegrityStatus}){
@@ -17,6 +18,7 @@ export function AgraIntegrityIndex(){
   return <div className="space-y-4"><Breadcrumbs trail={[{label:"Data integrity"}]} />
     <PageHeader title="Agra data integrity" subtitle="Twelve checks against the loaded government records and preserved source attributes. Defects remain visible; unavailable originals are not treated as passing." />
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">{[["Checks",12],["Pass",checks.filter(c=>c.status==="pass").length],["Fail",checks.filter(c=>c.status==="fail").length],["Not applicable",checks.filter(c=>c.status==="not_applicable").length]].map(([label,value])=><div key={label} className="rounded-sm border border-border bg-card p-3 shadow-sm"><p className="field-label">{label}</p><p className={`num mt-1 text-lg font-semibold ${label==="Fail"&&value?"text-destructive":"text-foreground"}`}>{value}</p></div>)}</div>
+    <UlbIdentityPanel />
     <Panel title="Checks" description="Counts are complete, not a first-25 sample. Each link includes the checked records and any untestable source evidence.">
       <label className="mb-3 flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyFailed} onChange={e=>setOnlyFailed(e.target.checked)}/>Failed checks only</label>
       <ul>{checks.filter(c=>!onlyFailed||c.status==="fail").map(c=><li key={c.id} className="border-b border-border py-3 last:border-0"><div className="flex items-start gap-3"><Status status={c.status}/><div className="min-w-0 flex-1"><p className="text-sm font-medium">{Number(c.id.slice(-2))}. {c.label}</p><p className="mt-1 text-xs text-muted-foreground">{c.method}</p><p className="mt-2 text-xs text-muted-foreground">{c.offending_count.toLocaleString("en-IN")} offending {c.unit} · {c.tested_count.toLocaleString("en-IN")} checked{c.unverified.length?` · ${c.unverified.length} untestable source references`:""}</p><Link to="/integrity-checks/$checkId" params={{checkId:c.id}} search={{city:"CITY-AGRA"}} className="mt-2 inline-block text-sm font-medium text-primary underline underline-offset-2">{c.status==="fail"?"View offending records":"View checked records and scope"}</Link></div></div></li>)}</ul>
