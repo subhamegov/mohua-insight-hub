@@ -15,23 +15,25 @@ import { CONFLICT_SEVERITIES } from "@/data/types";
 import { EMPTY, dateText, labelise, text } from "@/lib/format";
 import { FRESHNESS_LABEL, FRESHNESS_RANGE, ageInDays } from "@/lib/freshness";
 import { downloadCsv, toCsv } from "@/lib/exportData";
+import {useCity} from "@/lib/cityContext";
+import {AgraDataQuality} from "@/components/app/AgraDataQuality";
 
 export const Route = createFileRoute("/data-quality")({
   head: () => ({
     meta: [
-      { title: "Data Quality and Reconciliation | Jalandhar City Intelligence" },
+      { title: "Data Quality and Reconciliation | MoHUA City Intelligence" },
       {
         name: "description",
         content:
-          "Where Jalandhar government data is missing, ageing or contradictory, with the reconciliation each conflict requires.",
+          "Dated source reconciliation, record quality and open limitations for the active city's loaded government records.",
       },
       {
         property: "og:title",
-        content: "Data Quality and Reconciliation: Jalandhar City Intelligence",
+        content: "Data Quality and Reconciliation: MoHUA City Intelligence",
       },
       {
         property: "og:description",
-        content: "Gaps, freshness and source conflicts across the Jalandhar record set.",
+        content: "Source-count checks, value-level reconciliation and unresolved limitations in loaded city records.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/data-quality" },
@@ -61,6 +63,11 @@ const RECOMMENDED: Record<string, string> = {
 };
 
 function DataQualityPage() {
+  const {cityId}=useCity();
+  return cityId==="CITY-AGRA"?<AgraDataQuality/>:<ExistingDataQualityPage/>;
+}
+
+function ExistingDataQualityPage() {
   const detected = useMemo(
     () => [...allConflicts()].sort((a, b) => SEVERITY_RANK[a.severity] - SEVERITY_RANK[b.severity]),
     [],

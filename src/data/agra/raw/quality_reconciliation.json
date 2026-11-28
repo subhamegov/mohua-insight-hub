@@ -1,0 +1,236 @@
+{
+  "reference_date": "2026-11-28",
+  "basis": "Executed against supplied public extracts; not an audit of unavailable original ministry packages.",
+  "row_checks": [
+    {
+      "id": "AGRA-RECON-01",
+      "source_file": "agra-pmayu-placement-250m.tsv",
+      "source_sha256": "1145560154b2e7227fdcef6889c5c40aaf1985836de9074927b2e01815e32c52",
+      "source_count": 539,
+      "retained_count": 539,
+      "withheld_count": 0,
+      "loaded_table": "pmayu_aggregates.json: placement-250m",
+      "route": "/housing",
+      "note": "Published rows plus explicitly withheld below-threshold rows. Count agreement does not reconcile beneficiary totals.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-02",
+      "source_file": "agra-pmayu-distance-bands.tsv",
+      "source_sha256": "5d9da4b0b288e419ba6e9532dff91f02b6f4f8507224aceaf16c6ac4c2e097b9",
+      "source_count": 7,
+      "retained_count": 6,
+      "withheld_count": 1,
+      "loaded_table": "pmayu_aggregates.json: distance-bands",
+      "route": "/housing",
+      "note": "Published rows plus explicitly withheld below-threshold rows. Count agreement does not reconcile beneficiary totals.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-03",
+      "source_file": "agra-pmayu-by-village.tsv",
+      "source_sha256": "6ce1cbc63cb1c1df3552637afe700e3c59ec586e42750a7b73101d24e0359fa9",
+      "source_count": 50,
+      "retained_count": 50,
+      "withheld_count": 0,
+      "loaded_table": "pmayu_aggregates.json: by-village",
+      "route": "/housing",
+      "note": "Published rows plus explicitly withheld below-threshold rows. Count agreement does not reconcile beneficiary totals.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-04",
+      "source_file": "agra-pmayu-by-land-use.tsv",
+      "source_sha256": "502b0ced06bfaad4c8e96cee405afbfdaa6d3637d83cf7092283adbed48a7898",
+      "source_count": 34,
+      "retained_count": 33,
+      "withheld_count": 1,
+      "loaded_table": "pmayu_aggregates.json: by-land-use",
+      "route": "/housing",
+      "note": "Published rows plus explicitly withheld below-threshold rows. Count agreement does not reconcile beneficiary totals.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-05",
+      "source_file": "agra-pmayu-village-by-grouping.tsv",
+      "source_sha256": "9a76d43567734f1b4211581738ed4039e7f5895f219ae758223aee900f5b8ddc",
+      "source_count": 92,
+      "retained_count": 92,
+      "withheld_count": 0,
+      "loaded_table": "pmayu_aggregates.json: village-by-grouping",
+      "route": "/housing",
+      "note": "Published rows plus explicitly withheld below-threshold rows. Count agreement does not reconcile beneficiary totals.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-06",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "source_count": 417,
+      "retained_count": 417,
+      "withheld_count": 0,
+      "loaded_table": "poi.json",
+      "route": "/assets",
+      "note": "All source rows retained, including unmappable records.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-07",
+      "source_file": "masterplan-villages.tsv",
+      "source_sha256": "f2c6382934697451276a1feb5c246db6cb34273815ee060a3240a8490d9495a2",
+      "source_count": 160,
+      "retained_count": 160,
+      "withheld_count": 0,
+      "loaded_table": "reference_geography.geojson.json",
+      "route": "/wards",
+      "note": "160 village attributes, not polygon geometry.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-08",
+      "source_file": "masterplan-land-use-2031.tsv",
+      "source_sha256": "e328c76da97e4abc9bebe267d38ffe58d5c4e7b23d325dd1a0677068fec6c509",
+      "source_count": 7437,
+      "retained_count": 7437,
+      "withheld_count": 0,
+      "loaded_table": "land_use.json",
+      "route": "/localities",
+      "note": "Attribute rows only; source polygons are not loaded.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-09",
+      "source_file": "masterplan-land-use-summary.tsv",
+      "source_sha256": "d9f5f3d5a19d9aa9508560b582d1713cebed3b70d6c3038bdbbc5b0b580e1797",
+      "source_count": 41,
+      "retained_count": 41,
+      "withheld_count": 0,
+      "loaded_table": "land_use_summary.json: classes",
+      "route": "/localities",
+      "note": "Class count only; exact areas are derived separately from source attribute strings.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-10",
+      "source_file": "masterplan-metro-stations.tsv",
+      "source_sha256": "04b92535193ef01964191a3115d4b9beb616c68222905a1a698c6116c6c0c568",
+      "source_count": 30,
+      "retained_count": 30,
+      "withheld_count": 0,
+      "loaded_table": "masterplan_stations.json",
+      "route": "/livelihoods",
+      "note": "Separate from the MRTS station list.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-11",
+      "source_file": "masterplan-roads.tsv",
+      "source_sha256": "e630c257790cb55f92370bab24e7e98a460f40733631b0fd4c8fe417fa0c8d6e",
+      "source_count": 487,
+      "retained_count": 487,
+      "withheld_count": 0,
+      "loaded_table": "roads.json",
+      "route": "/localities",
+      "note": "Road attributes retained; length unit remains unstated.",
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-RECON-12",
+      "source_file": "Load_Agra_s_PMAY-U_project_records._All_27_rows_pasted.txt",
+      "source_sha256": "15100a4dc4878e9cd881fc09ae78bb9370bbbada6d09be95194b2963a51d8b59",
+      "source_count": 27,
+      "retained_count": 27,
+      "withheld_count": 0,
+      "loaded_table": "pmayu_projects.json",
+      "route": "/projects",
+      "note": "27 records from the supplied pasted source table; original ministry file not inspected.",
+      "status": "pass"
+    }
+  ],
+  "spot_checks": [
+    {
+      "id": "AGRA-SPOT-01",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "4. Government Hospital.csv",
+      "record_source_row": "2",
+      "fields": {
+        "name_en": "Government Hospital",
+        "name_hi": "सरकारी अस्पताल",
+        "latitude": "27.189473860858",
+        "longitude": "77.97221868494"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-SPOT-02",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "4. Government Hospital.csv",
+      "record_source_row": "3",
+      "fields": {
+        "name_en": "Agra Hospital",
+        "name_hi": "आगरा अस्पताल",
+        "latitude": "27.200651878183",
+        "longitude": "78.019984254248"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-SPOT-03",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "4. Government Hospital.csv",
+      "record_source_row": "4",
+      "fields": {
+        "name_en": "S.N. Medical College Emergency",
+        "name_hi": "सीन मेडिकल कॉलेज इमरजेंसी",
+        "latitude": "27.188976091257",
+        "longitude": "78.00153158494"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-SPOT-04",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "4. Government Hospital.csv",
+      "record_source_row": "5",
+      "fields": {
+        "name_en": "Shri Banke Bihari Charitable Hospital",
+        "name_hi": "श्री बंके बिहारी चैरिटेबल हॉस्पिटल",
+        "latitude": "27.202937050247",
+        "longitude": "78.041909169594"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-SPOT-05",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "4. Government Hospital.csv",
+      "record_source_row": "6",
+      "fields": {
+        "name_en": "Lady Lyall Hospital",
+        "name_hi": "लेडी लायल अस्पताल",
+        "latitude": "27.189536760341",
+        "longitude": "78.003305454248"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "AGRA-SPOT-06",
+      "source_file": "agra-poi-master.tsv",
+      "source_sha256": "50ca043cffcf9b99f017ced84d47537ec1077cdce820cd16c14a0b0b3b7f32e4",
+      "record_source_file": "8. Monument.csv",
+      "record_source_row": "2",
+      "fields": {
+        "name_en": "Burhia -Ka -Tal (Burhia -Ka-Tal)",
+        "name_hi": "बुरहिया-का-ताल (बुरहिया-का-ताल)",
+        "latitude": "",
+        "longitude": ""
+      },
+      "status": "pass"
+    }
+  ]
+}

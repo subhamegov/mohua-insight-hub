@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Run twelve Agra source-count reconciliations and six byte-exact name/coordinate spot checks; retain dated source-hash evidence (18 pass, 0 fail, 2026-11-28).
+- [x] Show Agra quality report with five open limitations and amber overall status; four tests and tablet/mobile source-detail, record-link and city-isolation journeys passed.
+
 - [x] Add persistent per-city provenance badges, mixed-class warning and government-record comparison filter with Agra default.
 - [x] Verify all seven registered cities, filter changes, Agra record link, five policy tests and tablet/mobile column visibility; no ranking is computed.
 

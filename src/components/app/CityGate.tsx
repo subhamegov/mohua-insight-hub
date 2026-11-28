@@ -44,7 +44,7 @@ export function CityGate({ children }: { children: ReactNode }) {
   // record families stay gated rather than inheriting curated/synthetic views.
   if (city.city_id === "CITY-AGRA") {
     if (pathname === "/") return <AgraCityOverview />;
-    if (["/localities", "/housing", "/livelihoods", "/assets", "/map", "/signals", "/data-integrity", "/data-layer"].includes(pathname.replace(/\/$/, "")) || pathname.startsWith("/integrity-checks/") || pathname.startsWith("/signals/") || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
+    if (["/localities", "/housing", "/livelihoods", "/assets", "/map", "/signals", "/data-integrity", "/data-quality", "/data-layer"].includes(pathname.replace(/\/$/, "")) || pathname.startsWith("/integrity-checks/") || pathname.startsWith("/signals/") || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
     return <NoRecords />;
   }
 
