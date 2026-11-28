@@ -6,6 +6,9 @@ import { comparisonSet, localityBreakdown } from "@/data/four-city/comparison";
 import { useCity } from "@/lib/cityContext";
 import { isCityId } from "@/data/cities/registry";
 import { count, text } from "@/lib/format";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { comparisonDatasets, defaultComparisonScope, mixedComparison, COMPARISON_PROVENANCE_LABELS, type ComparisonScope } from "@/data/cities/comparisonPolicy";
 
 export const Route = createFileRoute("/compare")({
   head: () => ({
@@ -14,13 +17,13 @@ export const Route = createFileRoute("/compare")({
       {
         name: "description",
         content:
-          "Compare prototype cities using consistent service and investment indicators.",
+          "Compare city records with visible government, curated and synthetic provenance.",
       },
       { property: "og:title", content: "Compare cities: MoHUA Urban Intelligence" },
       {
         property: "og:description",
         content:
-          "Compare sampled outcomes using the same definitions and units.",
+          "Compare city records with explicit provenance and no performance rankings.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -38,7 +41,21 @@ function fmt(value: number | null, unit: string): string {
 
 function ComparePage() {
   const { cityId, setCityId } = useCity();
-  const set = useMemo(() => comparisonSet(), []);
+  const sampleSet = useMemo(() => comparisonSet(), []);
+  const [scopeChoice, setScopeChoice] = useState<{cityId:string; value:ComparisonScope} | null>(null);
+  const scope = scopeChoice?.cityId === cityId ? scopeChoice.value : defaultComparisonScope(cityId);
+  const set = {
+    indicatorKeys: sampleSet.indicatorKeys,
+    cities: comparisonDatasets(scope).map((dataset) => ({
+      cityId: dataset.profile.city_id,
+      cityName: dataset.profile.name,
+      state: dataset.profile.state,
+      provenance: dataset.provenance,
+      supplied: sampleSet.cities.find(c => c.cityId === dataset.profile.city_id)?.supplied ?? null,
+      indicators: sampleSet.cities.find(c => c.cityId === dataset.profile.city_id)?.indicators ?? [],
+    })),
+  };
+  const mixed = mixedComparison(set.cities.map(c => c.provenance));
   const [indicatorKey, setIndicatorKey] = useState("housing_service_readiness");
   const [drillCity, setDrillCity] = useState<string>(
     set.cities.some((c) => c.cityId === cityId) ? cityId : (set.cities[0]?.cityId ?? ""),
@@ -49,7 +66,7 @@ function ComparePage() {
     city: c,
     indicator: c.indicators.find((i) => i.key === indicatorKey) ?? null,
   }));
-  const drill = set.cities.find((c) => c.cityId === drillCity) ?? null;
+  const drill = set.cities.find((c) => c.cityId === drillCity) ?? set.cities[0] ?? null;
   const localityRows = useMemo(
     () => (drill ? localityBreakdown(drill.cityId, indicatorKey) : []),
     [drill, indicatorKey],
@@ -60,19 +77,29 @@ function ComparePage() {
     <div className="space-y-4">
       <Breadcrumbs trail={[{ label: "Compare cities" }]} />
       <PageHeader
-        title="Compare prototype cities"
-        subtitle="Compare service outcomes using the same calculation in every city."
+        title="Compare cities"
+        subtitle="Government records, curated government sources and illustrative prototypes."
       />
 
-      <div className="rounded-sm border border-border bg-muted/40 p-3 text-xs leading-relaxed text-muted-foreground">
-        Synthetic sample, not official statistics. Figures are not scaled, scored, ranked, or treated as national performance.
+      <div className="flex flex-wrap items-center gap-3">
+        <label htmlFor="comparison-scope" className="text-sm font-medium">Data provenance</label>
+        <select id="comparison-scope" value={scope} onChange={e => setScopeChoice({cityId, value:e.target.value === "government_records" ? "government_records" : "all"})} className="max-w-full rounded-sm border border-input bg-background p-2 text-sm">
+          <option value="all">All provenance classes</option>
+          <option value="government_records">Government records only</option>
+        </select>
       </div>
+      {mixed ? <div role="alert" className="border-l-4 border-destructive bg-destructive/10 p-3 text-sm">
+        Mixed provenance comparison. Synthetic figures are illustrative and must not be read as mission performance. Curated government sources and government extracts also have different coverage.
+      </div> : null}
+      <p className="text-xs text-muted-foreground">No rankings or league tables. City order is fixed, not ordered by performance. Government records only excludes curated and synthetic datasets.</p>
 
       <Panel title="Choose an indicator">
         <div className="flex flex-wrap gap-2">
           {set.indicatorKeys.map((i) => (
-            <button
+            <Button
               key={i.key}
+              variant={i.key === indicatorKey ? "default" : "outline"}
+              aria-pressed={i.key === indicatorKey}
               type="button"
               onClick={() => setIndicatorKey(i.key)}
               className={`rounded-sm border px-2.5 py-1.5 text-xs transition-colors ${
@@ -82,7 +109,7 @@ function ComparePage() {
               }`}
             >
               {i.label}
-            </button>
+            </Button>
           ))}
         </div>
         {selected ? (
@@ -95,85 +122,27 @@ function ComparePage() {
 
       <Panel title={`Side by side: ${selected?.label ?? "Indicator"}`}>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[820px] text-sm">
-            <thead>
+          <table className="w-full text-sm">
+            <thead className="sticky top-0 bg-background">
               <tr className="border-b border-border text-left">
-                <th className="py-2 pr-3 field-label">City</th>
-                <th className="py-2 pr-3 field-label">Value</th>
-                <th className="py-2 pr-3 field-label">Numerator</th>
-                <th className="py-2 pr-3 field-label">Denominator</th>
-                <th className="py-2 pr-3 field-label">Reporting period</th>
-                <th className="py-2 pr-3 field-label">Records sampled</th>
-                <th className="py-2 field-label">Investigate</th>
+                <th className="min-w-44 p-3">Indicator evidence</th>
+                {rowsByCity.map(({city}) => <th key={city.cityId} scope="col" className="min-w-56 p-3 align-top">
+                  <div>{city.cityName}</div><div className="mb-2 text-xs font-normal text-muted-foreground">{city.state}</div>
+                  <Badge variant={city.provenance === "synthetic_prototype" ? "destructive" : city.provenance === "government_records" ? "default" : "secondary"}>{COMPARISON_PROVENANCE_LABELS[city.provenance]}</Badge>
+                </th>)}
               </tr>
             </thead>
             <tbody>
-              {rowsByCity.map(({ city, indicator }) => (
-                <tr key={city.cityId} className="border-b border-border/60 align-top">
-                  <td className="py-2 pr-3">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setDrillCity(city.cityId);
-                        if (isCityId(city.cityId)) setCityId(city.cityId);
-                      }}
-                      className="text-left font-medium underline underline-offset-2"
-                    >
-                      {city.cityName}
-                    </button>
-                    <p className="text-xs text-muted-foreground">{city.state}</p>
-                  </td>
-                  <td className="py-2 pr-3 font-semibold">
-                    {indicator ? fmt(indicator.value, indicator.unit) : "Not available"}
-                    {indicator ? (
-                      <p className="text-xs font-normal text-muted-foreground">
-                        {indicator.kind === "percentage"
-                          ? "Percentage"
-                          : indicator.kind === "average"
-                            ? "Average of recorded values"
-                            : "Absolute sampled value"}
-                      </p>
-                    ) : null}
-                  </td>
-                  <td className="py-2 pr-3 text-xs">
-                    {indicator
-                      ? `${indicator.numerator === null ? "Not applicable" : count(indicator.numerator)}: ${indicator.numeratorLabel}`
-                      : "Not available"}
-                  </td>
-                  <td className="py-2 pr-3 text-xs">
-                    {indicator
-                      ? `${indicator.denominator === null ? "Not applicable" : count(indicator.denominator)}: ${indicator.denominatorLabel}`
-                      : "Not available"}
-                  </td>
-                  <td className="py-2 pr-3 text-xs">{indicator ? text(indicator.period) : "Not available"}</td>
-                  <td className="py-2 pr-3 text-xs">{indicator ? count(indicator.records) : "Not available"}</td>
-                  <td className="py-2 text-xs">
-                    {indicator ? (
-                      <Link
-                        to={
-                          indicator.drill === "housing"
-                            ? "/housing"
-                            : indicator.drill === "investment"
-                              ? "/investment"
-                              : indicator.drill === "livelihoods"
-                                ? "/livelihoods"
-                                : indicator.drill === "signals"
-                                  ? "/signals"
-                                  : "/localities"
-                        }
-                        onClick={() => {
-                          if (isCityId(city.cityId)) setCityId(city.cityId);
-                        }}
-                        className="underline underline-offset-2"
-                      >
-                        Open records
-                      </Link>
-                    ) : (
-                      "Not available"
-                    )}
-                  </td>
-                </tr>
-              ))}
+              {["Value", "Numerator", "Denominator", "Reporting period", "Input records"].map(field => <tr key={field} className="border-b border-border/60 align-top">
+                <th scope="row" className="p-3 text-left font-medium">{field}</th>
+                {rowsByCity.map(({city,indicator}) => <td key={city.cityId} className="p-3">
+                  {!indicator ? "Not available" : field === "Value" ? fmt(indicator.value, indicator.unit) : field === "Numerator" ? `${indicator.numerator === null ? "Not applicable" : count(indicator.numerator)}: ${indicator.numeratorLabel}` : field === "Denominator" ? `${indicator.denominator === null ? "Not applicable" : count(indicator.denominator)}: ${indicator.denominatorLabel}` : field === "Reporting period" ? text(indicator.period) : count(indicator.records)}
+                </td>)}
+              </tr>)}
+              <tr className="align-top"><th scope="row" className="p-3 text-left">Records</th>{rowsByCity.map(({city,indicator}) => <td key={city.cityId} className="p-3">
+                {!indicator ? <p className="mb-2 text-xs text-muted-foreground">No equivalent indicator inputs loaded. No substitution from prototype records.</p> : null}
+                <Link to={indicator?.drill === "housing" ? "/housing" : indicator?.drill === "investment" ? "/investment" : indicator?.drill === "livelihoods" ? "/livelihoods" : indicator?.drill === "signals" ? "/signals" : indicator ? "/localities" : "/"} search={{city:city.cityId}} className="underline underline-offset-2">Open records</Link>
+              </td>)}</tr>
             </tbody>
           </table>
         </div>
@@ -192,12 +161,14 @@ function ComparePage() {
           <>
             <div className="mb-3 flex flex-wrap items-center gap-2">
               {set.cities.map((c) => (
-                <button
+                <Button
                   key={c.cityId}
+                  variant={c.cityId === drill.cityId ? "default" : "outline"}
+                  aria-pressed={c.cityId === drill.cityId}
                   type="button"
                   onClick={() => {
                     setDrillCity(c.cityId);
-                    if (isCityId(c.cityId)) setCityId(c.cityId);
+
                   }}
                   className={`rounded-sm border px-2.5 py-1 text-xs ${
                     c.cityId === drill.cityId
@@ -206,9 +177,10 @@ function ComparePage() {
                   }`}
                 >
                   {c.cityName}
-                </button>
+                </Button>
               ))}
             </div>
+            <Badge className="mb-3" variant="outline">{COMPARISON_PROVENANCE_LABELS[drill.provenance]}</Badge>
             {drillIndicator ? (
               <p className="mb-3 text-xs text-muted-foreground">
                 City value {fmt(drillIndicator.value, drillIndicator.unit)} for {text(drillIndicator.period)}. Locality figures use local records only. Points do not imply ward boundaries.
@@ -260,13 +232,13 @@ function ComparePage() {
               </div>
             )}
             <div className="mt-3 flex flex-wrap gap-3 text-xs">
-              <Link to="/housing" className="underline underline-offset-2">
+              <Link to="/housing" search={{city:drill.cityId}} className="underline underline-offset-2">
                 Housing records
               </Link>
-              <Link to="/investment" className="underline underline-offset-2">
+              <Link to="/investment" search={{city:drill.cityId}} className="underline underline-offset-2">
                 Projects and infrastructure
               </Link>
-              <Link to="/signals" className="underline underline-offset-2">
+              <Link to="/signals" search={{city:drill.cityId}} className="underline underline-offset-2">
                 Decision signals
               </Link>
               <Link to="/national" className="underline underline-offset-2">
@@ -277,46 +249,16 @@ function ComparePage() {
         )}
       </Panel>
 
-      <Panel title="Supplied comparison record for each city">
+      <Panel title="Supplied prototype comparison records">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[760px] text-sm">
-            <thead>
-              <tr className="border-b border-border text-left">
-                <th className="py-2 pr-3 field-label">City</th>
-                <th className="py-2 pr-3 field-label">Projects sampled</th>
-                <th className="py-2 pr-3 field-label">Assets sampled</th>
-                <th className="py-2 pr-3 field-label">Houses completed (sample)</th>
-                <th className="py-2 pr-3 field-label">Houses occupied (sample)</th>
-                <th className="py-2 pr-3 field-label">Complaints (sample)</th>
-                <th className="py-2 field-label">Record type</th>
-              </tr>
-            </thead>
+          <table className="w-full text-sm">
+            <thead><tr className="border-b border-border text-left"><th className="min-w-44 p-3">Sample field</th>{set.cities.map(c => <th key={c.cityId} scope="col" className="min-w-56 p-3 align-top"><div className="mb-2">{c.cityName}</div><Badge variant={c.provenance === "synthetic_prototype" ? "destructive" : "outline"}>{COMPARISON_PROVENANCE_LABELS[c.provenance]}</Badge></th>)}</tr></thead>
             <tbody>
-              {set.cities.map((c) => (
-                <tr key={c.cityId} className="border-b border-border/60">
-                  <td className="py-2 pr-3 font-medium">{c.cityName}</td>
-                  <td className="py-2 pr-3">{c.supplied ? count(c.supplied.project_sample_count) : "Not available"}</td>
-                  <td className="py-2 pr-3">{c.supplied ? count(c.supplied.asset_sample_count) : "Not available"}</td>
-                  <td className="py-2 pr-3">
-                    {c.supplied ? count(c.supplied.housing_units_completed_sample) : "Not available"}
-                  </td>
-                  <td className="py-2 pr-3">
-                    {c.supplied ? count(c.supplied.housing_units_occupied_sample) : "Not available"}
-                  </td>
-                  <td className="py-2 pr-3">
-                    {c.supplied ? count(c.supplied.grievance_count_sample) : "Not available"}
-                  </td>
-                  <td className="py-2 text-xs">{c.supplied ? text(c.supplied.record_type) : "Not available"}</td>
-                </tr>
-              ))}
+              {([ ["Projects sampled", "project_sample_count"], ["Assets sampled", "asset_sample_count"], ["Completed houses (sample)", "housing_units_completed_sample"], ["Occupied houses (sample)", "housing_units_occupied_sample"], ["Complaints (sample)", "grievance_count_sample"] ] as const).map(([label,key]) => <tr key={key} className="border-b border-border/60"><th scope="row" className="p-3 text-left font-medium">{label}</th>{set.cities.map(c => <td key={c.cityId} className="p-3">{c.supplied ? count(c.supplied[key]) : "Not available"}</td>)}</tr>)}
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-muted-foreground">
-          {set.cities[0]?.supplied?.warning ??
-            "Sample totals, not citywide estimates or actual city performance."}{" "}
-          Derived from {text(set.cities[0]?.supplied?.derived_from ?? null)}.
-        </p>
+        <p className="mt-3 text-xs text-muted-foreground">Illustrative sample totals, not citywide estimates or mission performance. Government and curated cities have no supplied prototype comparison rows.</p>
       </Panel>
     </div>
   );

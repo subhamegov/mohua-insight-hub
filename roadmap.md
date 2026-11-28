@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add persistent per-city provenance badges, mixed-class warning and government-record comparison filter with Agra default.
+- [x] Verify all seven registered cities, filter changes, Agra record link, five policy tests and tablet/mobile column visibility; no ranking is computed.
+
 - [x] Build Agra loaded-record overview with prominent loan collapse, housing conflict, linked figures and provenance.
 - [x] Verify overview counts, 19 disclosures, nine record links, four absent missions and mobile/city isolation; 26 focused tests passed.
 

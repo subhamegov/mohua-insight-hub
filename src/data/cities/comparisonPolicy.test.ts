@@ -1,0 +1,8 @@
+/// <reference types="bun" />
+import {test,expect} from "bun:test";
+import {comparisonDatasets,defaultComparisonScope,mixedComparison,comparisonRankingAllowed} from "./comparisonPolicy";
+test("Agra defaults to government records only",()=>{expect(defaultComparisonScope("CITY-AGRA")).toBe("government_records");expect(defaultComparisonScope("CITY-SURAT")).toBe("all");});
+test("government-only scope includes Agra and excludes curated and synthetic cities",()=>{expect(comparisonDatasets("government_records").map(d=>d.profile.city_id)).toEqual(["CITY-AGRA"]);});
+test("all scope preserves the three actual provenance classes",()=>{const cities=comparisonDatasets("all");expect(cities.find(d=>d.profile.city_id==="CITY-AGRA")?.provenance).toBe("government_records");expect(cities.find(d=>d.profile.city_id==="CITY-JALANDHAR")?.provenance).toBe("curated");expect(cities.find(d=>d.profile.city_id==="CITY-SURAT")?.provenance).toBe("synthetic_prototype");expect(cities.filter(d=>d.provenance==="synthetic_prototype")).toHaveLength(5);});
+test("mixed classes trigger the warning while a single class does not",()=>{expect(mixedComparison(["government_records","synthetic_prototype"])).toBe(true);expect(mixedComparison(["curated","government_records"])).toBe(true);expect(mixedComparison(["synthetic_prototype","synthetic_prototype"])).toBe(false);});
+test("no league table mixes government and synthetic figures",()=>{expect(comparisonRankingAllowed(["CITY-AGRA","CITY-SURAT"])).toBe(false);expect(comparisonRankingAllowed(["CITY-JALANDHAR","CITY-SURAT"])).toBe(false);});
