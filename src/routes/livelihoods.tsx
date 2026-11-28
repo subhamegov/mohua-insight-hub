@@ -6,6 +6,7 @@ import { RecordLink } from "@/routes/localities.$localityId";
 import { livelihoodMobility } from "@/data/four-city/livelihoods";
 import { useCity } from "@/lib/cityContext";
 import { count, labelise, text } from "@/lib/format";
+import { AgraSvanidhi } from "@/components/app/AgraSvanidhi";
 
 export const Route = createFileRoute("/livelihoods")({
   head: () => ({
@@ -40,6 +41,8 @@ const SECTIONS = [
 function LivelihoodsPage() {
   const { city, dataset } = useCity();
   const data = useMemo(() => livelihoodMobility(city.city_id), [city.city_id]);
+
+  if (city.city_id === "CITY-AGRA") return <AgraSvanidhi />;
 
   if (!dataset.synthetic || !data) {
     return (

@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Load Agra PM-SVANidhi typed loan rows and preserve Delhi state conflicts.
+- [x] Display first-term attrition and verify the livelihoods journey and source figures.
+
 - [x] Load privacy-safe Agra aggregates and show suppression and source reconciliation status.
 - [x] Prevent imports of files containing PERSONAL during builds and test the safeguard.
 - [ ] Receive corrected aggregate rows and reconcile all five tables to the source population (blocked on corrected source files).

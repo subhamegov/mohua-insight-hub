@@ -9,6 +9,7 @@ import { AGRA_MISSION_REGISTRY } from "@/data/agra/missionRegistry";
 import { agraSourceById } from "@/data/agra/sourceRegistry";
 import { downloadCsv, toCsv } from "@/lib/exportData";
 import { text } from "@/lib/format";
+import { AgraLoanFunnel } from "./AgraSvanidhi";
 
 const agraSearch = { city: "CITY-AGRA" } as never;
 
@@ -26,8 +27,10 @@ function SourceContext() {
 export function AgraRecordsOverview() {
   return (
     <div className="space-y-4">
-      <PageHeader title="Agra" subtitle="PMAY-U projects, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
+      <PageHeader title="Agra" subtitle="PMAY-U projects, PM-SVANidhi loans, reference geography and privacy-safe housing aggregates are loaded. Other record tables are not yet loaded." />
       <SourceContext />
+      <AgraLoanFunnel />
+      <Button asChild variant="outline" size="sm"><Link to="/livelihoods" search={agraSearch}>Street-vendor loan records and source conflicts</Link></Button>
       <Panel title="Local bodies in scope" description={`${AGRA_PMAYU_PROJECTS.length} source rows. This is not a count of distinct physical housing sites.`}>
         <ul className="divide-y divide-border text-sm">
           {agraPmayuBodySummary().map((b) => (
@@ -51,7 +54,7 @@ export function AgraRecordsOverview() {
             <li key={m.mission_id} className="min-w-0 text-sm">
               <h3 className="font-medium">{m.name}</h3>
               <p className="mt-1 text-xs font-medium">
-                {m.mission_id === "MISSION-AGRA-PMAYU" ? "Project records loaded" : m.has_records ? "Source records held, tables not yet loaded" : "No Agra records in this pull"}
+                {m.mission_id === "MISSION-AGRA-PMAYU" ? "Project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : m.has_records ? "Source records held, tables not yet loaded" : "No Agra records in this pull"}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">{m.note}</p>
             </li>

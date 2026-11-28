@@ -39,11 +39,11 @@ export function CityGate({ children }: { children: ReactNode }) {
   // city's records, and no city's figures are added together.
   if (portfolio) return <PortfolioContext />;
 
-  // Agra has only PMAY-U projects and reference geography loaded. Other
+  // Agra's loaded families are explicitly allowed. Other
   // record families stay gated rather than inheriting curated/synthetic views.
   if (city.city_id === "CITY-AGRA") {
     if (pathname === "/") return <AgraRecordsOverview />;
-    if (["/localities", "/housing"].includes(pathname.replace(/\/$/, "")) || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
+    if (["/localities", "/housing", "/livelihoods"].includes(pathname.replace(/\/$/, "")) || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
     return <NoRecords />;
   }
 
@@ -142,7 +142,7 @@ function NoRecords() {
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
           {isAgra
-            ? "Agra has 27 PMAY-U project records, reference geography and privacy-safe housing aggregates loaded. Asset, scheme, individual household, service, finance, grievance and other mission tables are not yet loaded."
+            ? "Agra has 27 PMAY-U project records, six PM-SVANidhi loan records, reference geography and privacy-safe housing aggregates loaded. Asset, scheme, individual household, service, finance, grievance and other mission tables are not yet loaded."
             : `${city.name}, ${city.state}, has no record tables loaded yet.`}
           {" "}No figures are borrowed from other cities. Missing counts are not shown as zero.
         </p>
@@ -173,7 +173,7 @@ function NoRecords() {
               {missionsWithRecords.map((m) => (
                 <li key={m.mission_id}>
                   <p className="font-medium text-foreground">{m.name}</p>
-                  <p className="text-xs text-muted-foreground">{m.mission_id === "MISSION-AGRA-PMAYU" ? "27 project records loaded" : "Record tables not yet loaded"}</p>
+                  <p className="text-xs text-muted-foreground">{m.mission_id === "MISSION-AGRA-PMAYU" ? "27 project records loaded" : m.mission_id === "MISSION-AGRA-PMSVANIDHI" ? "Six loan records loaded, three source conflicts retained" : "Record tables not yet loaded"}</p>
                   <p className="text-xs text-muted-foreground">{m.note}</p>
                 </li>
               ))}
