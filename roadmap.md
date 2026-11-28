@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add mandatory Agra publication gate with per-assertion output and failing exit status; verify real build hook rejects current failures without a bypass.
+- [ ] Pass the gate and publish — blocked by 161 jurisdictions without LGD, 27 non-ISO source dates, 9,067 records with numeric strings, 21 CRS gaps, 229 water-body records not loaded, and aggregates short of 25,596; requires verified missing inputs and explicit resolution of source-preservation constraints, not invented values or waived checks.
+
 - [x] Audit Agra surfaces for keyboard focus, touch targets, Devanagari, textual status and tabular figures; fix summary rings, Sheet focus return, heading order, keyboard scrolling, Hindi font and missing-value wording.
 - [x] Verify 12 surfaces, all 27 project details, six signal details, twelve integrity details and map/provenance keyboard flows at 1440/798/375 widths; zero axe findings or runtime errors, no page overflow, 19 focused regression tests passed. Actual polygon overlays remain unavailable pending source geometry.
 
