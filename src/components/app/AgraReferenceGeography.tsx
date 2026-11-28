@@ -91,6 +91,7 @@ export function AgraReferenceGeography() {
         title="Reference geography: Agra"
         subtitle={`${count(summary.total)} boundary features loaded from the Agra Master Plan 2031 shapefile attribute tables (${count(summary.villages)} village boundaries, ${count(summary.boundaries)} planning and municipal boundaries).`}
       />
+      <a href="#agra-land-use" className="inline-block text-sm text-primary underline underline-offset-2">Master Plan 2031 land-use classes and features</a>
 
       <Panel
         title="Geometry status: geometry pending"

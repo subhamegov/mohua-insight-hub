@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Load 7,437 land-use attribute records and 41 class totals with explicit unconfirmed operative-column status.
+- [x] Display exact land-use and boundary area figures separately and verify source preservation and navigation.
+
 - [x] Load 28 MRTS rows and 30 separate master-plan station rows with non-identity name links.
 - [x] Verify transport registers, map and source discrepancies without cross-city data.
 - [ ] Preserve original MRTS DMS strings (blocked on original station file, not supplied).

@@ -1,0 +1,211 @@
+{
+  "basis": "Sum of supplied Area_Ha strings using DECIMAL(30,15); not boundary reconciliation",
+  "total_area_ha": "59291.508703952658480",
+  "classes": [
+    {
+      "class": "Agricultural Land",
+      "polygons": 899,
+      "area_ha": "15216.278980425363580"
+    },
+    {
+      "class": "Residential",
+      "polygons": 560,
+      "area_ha": "15166.661133084685930"
+    },
+    {
+      "class": "Public Semi-public",
+      "polygons": 136,
+      "area_ha": "3245.326469573940000"
+    },
+    {
+      "class": "Forest",
+      "polygons": 35,
+      "area_ha": "3151.344786053730000"
+    },
+    {
+      "class": "Undefined Area (Existing)",
+      "polygons": 17,
+      "area_ha": "2490.798050065000000"
+    },
+    {
+      "class": "Restricted Area",
+      "polygons": 153,
+      "area_ha": "2168.438394193230000"
+    },
+    {
+      "class": "Industrial",
+      "polygons": 77,
+      "area_ha": "2163.410119277891100"
+    },
+    {
+      "class": "Waterbody",
+      "polygons": 755,
+      "area_ha": "2145.604890706540500"
+    },
+    {
+      "class": "Green Belt",
+      "polygons": 3456,
+      "area_ha": "1878.103456115985200"
+    },
+    {
+      "class": "Existing Road",
+      "polygons": 35,
+      "area_ha": "1560.139275863361000"
+    },
+    {
+      "class": "Rural Abadi",
+      "polygons": 452,
+      "area_ha": "1026.351946790572310"
+    },
+    {
+      "class": "Proposed Road",
+      "polygons": 421,
+      "area_ha": "905.353981371902100"
+    },
+    {
+      "class": "Sector Park",
+      "polygons": 62,
+      "area_ha": "827.639570491892460"
+    },
+    {
+      "class": "UPSIDC",
+      "polygons": 11,
+      "area_ha": "676.467486120000000"
+    },
+    {
+      "class": "Builtup Residential",
+      "polygons": 30,
+      "area_ha": "667.613461590000000"
+    },
+    {
+      "class": "Dayalbag Area",
+      "polygons": 9,
+      "area_ha": "612.189667000000000"
+    },
+    {
+      "class": "Sub District Commercial Center",
+      "polygons": 39,
+      "area_ha": "585.176465802300000"
+    },
+    {
+      "class": "Tourism",
+      "polygons": 15,
+      "area_ha": "571.396579059604800"
+    },
+    {
+      "class": "Regional Park",
+      "polygons": 12,
+      "area_ha": "387.310470300000000"
+    },
+    {
+      "class": "District Commercial Center",
+      "polygons": 35,
+      "area_ha": "384.230173345286500"
+    },
+    {
+      "class": "Highway Facility Zone",
+      "polygons": 35,
+      "area_ha": "334.036343177500000"
+    },
+    {
+      "class": "Railway",
+      "polygons": 13,
+      "area_ha": "317.974473000000000"
+    },
+    {
+      "class": "Office",
+      "polygons": 24,
+      "area_ha": "314.645274140000000"
+    },
+    {
+      "class": "Recreational Park",
+      "polygons": 4,
+      "area_ha": "302.692096115990000"
+    },
+    {
+      "class": "Truck Terminal",
+      "polygons": 12,
+      "area_ha": "283.498649821000000"
+    },
+    {
+      "class": "Sewage Farm",
+      "polygons": 2,
+      "area_ha": "268.584700000000000"
+    },
+    {
+      "class": "Zonal Park",
+      "polygons": 7,
+      "area_ha": "252.327143200000000"
+    },
+    {
+      "class": "Bazar Street",
+      "polygons": 49,
+      "area_ha": "242.891332557400000"
+    },
+    {
+      "class": "National Park",
+      "polygons": 2,
+      "area_ha": "189.175006399410000"
+    },
+    {
+      "class": "Sector/Neighbourhood Commercial",
+      "polygons": 35,
+      "area_ha": "167.971099386500000"
+    },
+    {
+      "class": "River Front Development",
+      "polygons": 2,
+      "area_ha": "162.732780000000000"
+    },
+    {
+      "class": "Undefined Area (Proposed)",
+      "polygons": 1,
+      "area_ha": "153.579000000000000"
+    },
+    {
+      "class": "Protected Area",
+      "polygons": 6,
+      "area_ha": "117.801910000000000"
+    },
+    {
+      "class": "Wholesale",
+      "polygons": 8,
+      "area_ha": "115.030050000000000"
+    },
+    {
+      "class": "District Park",
+      "polygons": 7,
+      "area_ha": "71.402655874642700"
+    },
+    {
+      "class": "Trenching Ground",
+      "polygons": 2,
+      "area_ha": "51.443996000000000"
+    },
+    {
+      "class": "Bus Terminal",
+      "polygons": 7,
+      "area_ha": "35.011030048930300"
+    },
+    {
+      "class": "Plantation/Nursury",
+      "polygons": 3,
+      "area_ha": "32.834760000000000"
+    },
+    {
+      "class": "Creamation/ Burial Ground",
+      "polygons": 4,
+      "area_ha": "21.688050000000000"
+    },
+    {
+      "class": "Airport",
+      "polygons": 3,
+      "area_ha": "21.126036000000000"
+    },
+    {
+      "class": "Interstate Bus Terminal",
+      "polygons": 2,
+      "area_ha": "5.226961000000000"
+    }
+  ]
+}

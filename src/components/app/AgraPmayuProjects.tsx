@@ -50,6 +50,7 @@ export function AgraRecordsOverview() {
       </Panel>
       <Button asChild variant="outline" size="sm"><Link to="/housing" search={agraSearch}>Housing placement aggregates</Link></Button>
       <Button asChild variant="outline" size="sm"><Link to="/assets" search={agraSearch}>Agra asset register and locations</Link></Button>
+      <Button asChild variant="outline" size="sm"><Link to="/localities" search={agraSearch} hash="agra-land-use">Master Plan 2031 land use</Link></Button>
       <Panel title="Mission coverage">
         <ul className="grid gap-4 md:grid-cols-2">
           {AGRA_MISSION_REGISTRY.map((m) => (
