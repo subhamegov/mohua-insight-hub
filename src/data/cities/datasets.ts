@@ -8,6 +8,7 @@
 
 import { agencies, assets, evidence, projects, schemes } from "../jalandhar";
 import { adaptedRecords } from "../four-city/adapter";
+import { AGRA_SHARED_PROJECTS } from "../agra/pmayuProjects";
 import type { Agency, Asset, Evidence, Project, Scheme } from "../types";
 import { CITIES, type CityId, type CityProfile, cityProfile } from "./registry";
 
@@ -69,7 +70,7 @@ const DATASETS: Record<CityId, CityDataset> = {
   "CITY-AHMEDABAD": fourCity("CITY-AHMEDABAD"),
   "CITY-GUWAHATI": fourCity("CITY-GUWAHATI"),
   "CITY-KARNAL": fourCity("CITY-KARNAL"),
-  "CITY-AGRA": buildDataset("CITY-AGRA", "government_records", EMPTY),
+  "CITY-AGRA": buildDataset("CITY-AGRA", "government_records", { ...EMPTY, projects: AGRA_SHARED_PROJECTS }),
 };
 
 export function datasetFor(id: CityId): CityDataset {

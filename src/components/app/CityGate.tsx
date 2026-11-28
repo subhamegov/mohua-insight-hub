@@ -5,6 +5,7 @@ import { Unavailable } from "@/components/app/Unavailable";
 import { isCurated } from "@/data/cities/datasets";
 import { AGRA_MISSION_REGISTRY } from "@/data/agra/missionRegistry";
 import { agraGeographySummary } from "@/data/agra/referenceGeography";
+import { AgraRecordsOverview } from "./AgraPmayuProjects";
 import type { ReactNode } from "react";
 
 /**
@@ -38,9 +39,12 @@ export function CityGate({ children }: { children: ReactNode }) {
   // city's records, and no city's figures are added together.
   if (portfolio) return <PortfolioContext />;
 
-  // Agra's Master Plan 2031 reference geography is loaded ahead of project records.
-  if (city.city_id === "CITY-AGRA" && pathname === "/localities") {
-    return <>{children}</>;
+  // Agra has only PMAY-U projects and reference geography loaded. Other
+  // record families stay gated rather than inheriting curated/synthetic views.
+  if (city.city_id === "CITY-AGRA") {
+    if (pathname === "/") return <AgraRecordsOverview />;
+    if (pathname.replace(/\/$/, "") === "/localities" || pathname === "/projects" || pathname.startsWith("/projects/")) return <>{children}</>;
+    return <NoRecords />;
   }
 
   if (dataset.projects.length === 0) return <NoRecords />;
@@ -134,12 +138,13 @@ function NoRecords() {
       <div>
         <p className="field-label">{city.city_id}</p>
         <h2 className="mt-1 text-lg font-semibold text-foreground">
-          {city.name} is registered — record tables are not yet loaded
+          {isAgra ? "Agra: this record table is not yet loaded" : `${city.name} is registered: record tables are not yet loaded`}
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-muted-foreground">
-          {city.name}, {city.state}, has no project, asset, scheme, housing, finance, or grievance
-          record tables loaded yet. No figures are borrowed from Jalandhar or the synthetic
-          prototype cities, and missing counts are never shown as zero.
+          {isAgra
+            ? "Agra has 27 PMAY-U project records and reference geography loaded. Asset, scheme, household, finance, grievance and other mission tables are not yet loaded."
+            : `${city.name}, ${city.state}, has no record tables loaded yet.`}
+          {" "}No figures are borrowed from other cities. Missing counts are not shown as zero.
         </p>
       </div>
 
@@ -163,11 +168,12 @@ function NoRecords() {
       {isAgra ? (
         <div className="grid gap-4 md:grid-cols-2">
           <div className="rounded-sm border border-border p-3">
-            <h3 className="field-label">Missions with Agra records (tables pending load)</h3>
+            <h3 className="field-label">Missions with Agra source records</h3>
             <ul className="mt-2 space-y-2 text-sm">
               {missionsWithRecords.map((m) => (
                 <li key={m.mission_id}>
                   <p className="font-medium text-foreground">{m.name}</p>
+                  <p className="text-xs text-muted-foreground">{m.mission_id === "MISSION-AGRA-PMAYU" ? "27 project records loaded" : "Record tables not yet loaded"}</p>
                   <p className="text-xs text-muted-foreground">{m.note}</p>
                 </li>
               ))}
@@ -209,6 +215,7 @@ function NoRecords() {
       </dl>
       {agraGeo ? (
         <div>
+          <Link to="/projects" search={{ city: "CITY-AGRA" } as never} className="mr-4 inline-block text-sm text-primary underline underline-offset-2">Open Agra project register</Link>
           <Link
             to="/localities"
             className="inline-block rounded-sm border border-input bg-card px-3 py-1.5 text-sm hover:bg-accent"

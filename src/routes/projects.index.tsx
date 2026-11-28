@@ -33,6 +33,7 @@ import { useCity } from "@/lib/cityContext";
 import type { Project } from "@/data/types";
 import { CITY_SYSTEMS, EVIDENCE_QUALITIES, PROJECT_STATUSES } from "@/data/types";
 import { EMPTY, crore, dateText, labelise, percent, text } from "@/lib/format";
+import { AgraProjectRegister } from "@/components/app/AgraPmayuProjects";
 
 const searchSchema = z.object({
   sector: z.string().optional(),
@@ -44,17 +45,17 @@ export const Route = createFileRoute("/projects/")({
   validateSearch: searchSchema,
   head: () => ({
     meta: [
-      { title: "Project register | Jalandhar City Intelligence" },
+      { title: "Project register | MoHUA Urban Intelligence" },
       {
         name: "description",
         content:
-          "Central, state and city investments in Jalandhar organised by physical intervention and sector, with scheme and funding as metadata.",
+          "City project source records with mission, local body, reported figures and evidence, including Agra government extracts.",
       },
-      { property: "og:title", content: "Project register: Jalandhar City Intelligence" },
+      { property: "og:title", content: "Project register: MoHUA Urban Intelligence" },
       {
         property: "og:description",
         content:
-          "Every identified government project in Jalandhar in one evidence backed register.",
+          "Explore city project records with source evidence and explicit data limitations.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -68,6 +69,12 @@ function uniq(values: (string | null | undefined)[]): string[] {
 }
 
 function ProjectsPage() {
+  const { city } = useCity();
+  if (city.city_id === "CITY-AGRA") return <AgraProjectRegister />;
+  return <ExistingProjectsPage />;
+}
+
+function ExistingProjectsPage() {
   const { sector, scheme, agency } = Route.useSearch();
   const { city, dataset } = useCity();
   const projects = dataset.projects;

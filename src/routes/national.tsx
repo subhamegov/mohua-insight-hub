@@ -132,7 +132,7 @@ function NationalView() {
               />
               <Stat
                 label="Asset records"
-                value={c.profile.data_loaded ? count(c.assets) : "Not available"}
+                value={c.profile.data_loaded && c.profile.city_id !== "CITY-AGRA" ? count(c.assets) : "Not available"}
               />
               <Stat
                 label={c.agraGeoCount > 0 ? "Reference geography" : "Localities"}
@@ -153,6 +153,8 @@ function NationalView() {
             <p className="mt-3 text-xs text-muted-foreground">
               {!c.profile.data_loaded
                 ? "Registered city. Record tables not yet loaded."
+                : c.profile.city_id === "CITY-AGRA"
+                  ? "27 PMAY-U government source rows loaded. Other record tables are not yet loaded. Cost units are unconfirmed."
                 : c.dataset.synthetic
                   ? "Synthetic prototype records. Not government statistics, not citywide totals."
                   : "Government-sourced records compiled for this city."}

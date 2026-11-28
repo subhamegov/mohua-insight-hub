@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Load all 27 Agra PMAY-U source rows with LGD joins and honest source metadata.
+- [x] Connect Agra overview, project register and project detail without exposing unrelated records.
+- [x] Validate counts, dates, null progress, cost units and preserved source contradictions.
+
 - [x] Refine the Property 360 cover into a compact civic catalogue identity.
 - [x] Group chapter navigation into four active, responsive catalogue sections.
 - [x] Make mission and map-layer selection update linked records and marker focus.

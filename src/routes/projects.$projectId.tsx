@@ -30,6 +30,8 @@ import { TIMELINE_EVENT_LABELS, TIMELINE_EVENT_ORDER } from "@/data/types";
 import { crore, dateText, labelise, percent, text } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { Unavailable } from "@/components/app/Unavailable";
+import { agraPmayuProjectById } from "@/data/agra/pmayuProjects";
+import { AgraProjectDetail } from "@/components/app/AgraPmayuProjects";
 
 const MapCanvas = lazy(() => import("@/components/map/MapCanvas"));
 
@@ -88,6 +90,17 @@ export const Route = createFileRoute("/projects/$projectId")({
 });
 
 function ProjectDetail() {
+  const { project } = Route.useLoaderData();
+  const { dataset } = useCity();
+  if (!dataset.projects.some((p) => p.project_id === project.project_id)) {
+    return <Unavailable title="This project is outside the selected city" detail="No records from another city are shown here." backTo="/projects" backLabel="projects" />;
+  }
+  const agra = agraPmayuProjectById(project.project_id);
+  if (agra) return <AgraProjectDetail project={agra} />;
+  return <ExistingProjectDetail />;
+}
+
+function ExistingProjectDetail() {
   const { project: p } = Route.useLoaderData();
   const { dataset } = useCity();
   const [tab, setTab] = useState<(typeof TABS)[number]>("Overview");

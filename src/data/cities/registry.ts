@@ -156,7 +156,7 @@ export const CITIES: CityProfile[] = [
     ],
     centre: [27.1767, 78.0081],
     bbox: [26.9, 77.7, 27.5, 78.25],
-    data_loaded: false,
+    data_loaded: true,
     bannerImage: null,
   },
 ];
