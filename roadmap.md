@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Declare all 18 Agra Master Plan layer CRSs, reproject safely, and refuse unknown CRS with named notices.
+- [x] Verify test-only control-line alignment and missing-CRS refusal with 44 passing tests and map controls at tablet/mobile sizes.
+- [ ] Verify real Master Plan overlays (blocked on public source shapefile geometry and .prj files, not supplied).
+
 - [x] Show all 69 unmapped Agra POIs with source reasons beside City Map and asset map, with mappable/total legend.
 - [x] Verify collapse, layer filtering, source records, nonzero plotted coordinates and mobile layout.
 

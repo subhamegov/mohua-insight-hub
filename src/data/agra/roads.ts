@@ -1,3 +1,4 @@
+import { masterPlanCrs, MASTERPLAN_CRS_BASIS } from "./masterPlanCrs";
 import raw from "./raw/roads.json";
 import summary from "./raw/roads_summary.json";
 
@@ -42,7 +43,8 @@ export const AGRA_ROADS = raw.map((row) => {
     plan_vintage: roadPlanVintage(row.Remarks),
     vintage_basis: row.Remarks === "Master Plan 2031 Prposed Road" ? "Derived from source spelling 'Prposed'; raw remark retained" : "Derived from source Remarks, not proof of construction or operation",
     geometry: null,
-    crs: null,
+    crs: masterPlanCrs("Road_4"),
+      crs_basis: MASTERPLAN_CRS_BASIS,
     record_type: "VERIFIED" as const,
     provenance: "government_records" as const,
     data_classification: "PUBLIC_GOVERNMENT" as const,

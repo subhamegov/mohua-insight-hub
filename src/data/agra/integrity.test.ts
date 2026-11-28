@@ -39,8 +39,8 @@ test("7: source 0,0 and changed precision fail; all eight null-island monument r
   expect(result(7).status).toBe("fail");expect(result(7).offending_count).toBe(8);
 });
 test("8: missing CRS fails pending layers rather than inferring a shared CRS",()=>{
-  expect(result(8).status).toBe("fail");expect(result(8).offending_count).toBe(26);expect(result(8).tested_count).toBe(29);
-  expect(result(8).findings.some(f=>f.record_id==="LAYER-AGRA-land-use")).toBe(true);expect(result(8).findings.some(f=>f.record_id==="LAYER-AGRA-geography:Villages")).toBe(false);
+  expect(result(8).status).toBe("fail");expect(result(8).offending_count).toBe(21);expect(result(8).tested_count).toBe(29);
+  expect(result(8).findings.some(f=>f.record_id==="LAYER-AGRA-land-use")).toBe(false);expect(result(8).findings.some(f=>f.record_id==="LAYER-AGRA-geography:Villages")).toBe(false);
 });
 test("9: explicit reporting periods are absent for all 39 tables, regardless of access dates",()=>{
   expect(result(9).status).toBe("fail");expect(result(9).offending_count).toBe(39);expect(result(9).findings.some(f=>f.record_id==="TABLE-AGRA-pmayu-projects")).toBe(true);

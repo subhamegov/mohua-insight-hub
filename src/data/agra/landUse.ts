@@ -1,3 +1,4 @@
+import { masterPlanCrs, MASTERPLAN_CRS_BASIS } from "./masterPlanCrs";
 import rows from "./raw/land_use.json";
 import summary from "./raw/land_use_summary.json";
 import { AGRA_GEOGRAPHY_FEATURES } from "./referenceGeography";
@@ -26,7 +27,8 @@ export const AGRA_LAND_USE = {
       provenance: "government_records" as const,
       data_classification: "PUBLIC_GOVERNMENT" as const,
       geometry: null,
-      crs: null,
+      crs: masterPlanCrs("Proposed_Land_Use_2031_V9"),
+      crs_basis: MASTERPLAN_CRS_BASIS,
       operative_class: row.PLU_2031_9,
       comparison_class_2: row.PLU_2031_2,
       comparison_class_1: row.PLU_2031_1,

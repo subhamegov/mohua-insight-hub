@@ -28,5 +28,5 @@ test("plan vintage preserves carry-over, proposed counts and source misspelling"
 });
 test("length is typed, raw precision retained and no unit or geometry assumed",()=>{
   expect(AGRA_ROAD_SUMMARY.total_length_source_sum).toBe("524934.828900000000000");expect(AGRA_ROAD_SUMMARY.length_unit).toBeNull();
-  for(const r of roads){expect(r.length).toBe(r.length_source===null?null:Number(r.length_source));expect(r.length_unit).toBeNull();expect(r.geometry).toBeNull();expect(r.crs).toBeNull();expect(r.source_id).toBe("SRC-AGRA-MASTERPLAN-2031");expect(r.accessed_date).toBe("2026-11-24");}
+  for(const r of roads){expect(r.length).toBe(r.length_source===null?null:Number(r.length_source));expect(r.length_unit).toBeNull();expect(r.geometry).toBeNull();expect(r.crs).toBe("WGS_1984_UTM_Zone_44N");expect(r.source_id).toBe("SRC-AGRA-MASTERPLAN-2031");expect(r.accessed_date).toBe("2026-11-24");}
 });

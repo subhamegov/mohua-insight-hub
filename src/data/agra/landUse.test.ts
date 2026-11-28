@@ -32,7 +32,7 @@ test("area totals retain exact source arithmetic, boundary kept separately witho
 test("source authority fields, village and sajra preserved, no polygon or CRS invented",()=>{
   expect(data.geometry_pending).toBe(true);
   for(const r of data.records){
-    expect(r.geometry).toBeNull();expect(r.crs).toBeNull();
+    expect(r.geometry).toBeNull();expect(r.crs).toBe("WGS_1984_UTM_Zone_44N");
     expect(r.village).toBe(r.raw_attributes.Village);expect(r.sajra_number).toBe(r.raw_attributes.Sajra_No);
     expect([r.authority_1,r.authority_2,r.authority_3]).toEqual([r.raw_attributes.Authority1,r.raw_attributes.Authority2,r.raw_attributes.Authority3]);
     expect(r.source_id).toBe("SRC-AGRA-MASTERPLAN-2031");expect(r.provenance).toBe("government_records");expect(r.accessed_date).toBe("2026-11-24");expect(r.observation_date).toBeNull();

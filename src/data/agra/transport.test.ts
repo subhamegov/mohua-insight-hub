@@ -27,6 +27,6 @@ test("name links resolve separately, exact text and probable text never prove id
   expect(links.find((l)=>l.sourceEntityId===sikandara?.id)?.match_confidence).toBe("probable");
 });
 test("master-plan station IDs are feature references, geometry is pending and never borrowed",()=>{
-  for(const s of plan){expect(s.source_feature_id).toBe(s.raw_attributes.feature_id);expect(s.geometry).toBeNull();expect(s.government_station_id).toBeNull();expect(s.crs).toBeNull();}
+  for(const s of plan){expect(s.source_feature_id).toBe(s.raw_attributes.feature_id);expect(s.geometry).toBeNull();expect(s.government_station_id).toBeNull();expect(s.crs).toBe("WGS_1984_UTM_Zone_44N");}
   for(const s of [...mrts,...plan]){expect(s.city_id).toBe("CITY-AGRA");expect(s.provenance).toBe("government_records");expect(s.accessed_date).toBe("2026-11-24");expect(s.observation_date).toBeNull();}
 });

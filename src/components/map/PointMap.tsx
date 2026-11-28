@@ -11,6 +11,9 @@ import L from "leaflet";
 import { ux4g } from "@/lib/ux4gPalette";
 import "leaflet/dist/leaflet.css";
 import { OSM_ATTRIBUTION } from "@/data/mapLayers";
+import { prepareMapLayer, type SourceMapLayer } from "@/data/agra/reprojection";
+
+const NO_SOURCE_LAYERS: readonly SourceMapLayer[] = [];
 
 export interface MapPoint {
   id: string;
@@ -31,6 +34,7 @@ export interface PointMapProps {
   selectedId?: string | null;
   onSelect?: (id: string) => void;
   fitToPoints?: boolean;
+  sourceLayers?: readonly SourceMapLayer[];
 }
 
 export default function PointMap({
@@ -40,10 +44,13 @@ export default function PointMap({
   selectedId = null,
   onSelect,
   fitToPoints = false,
+  sourceLayers = NO_SOURCE_LAYERS,
 }: PointMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const layerRef = useRef<L.LayerGroup | null>(null);
+  const overlayRef = useRef<L.LayerGroup | null>(null);
+  const prepared = useMemo(() => sourceLayers.map(prepareMapLayer), [sourceLayers]);
   const selectRef = useRef(onSelect);
   selectRef.current = onSelect;
 
@@ -65,10 +72,12 @@ export default function PointMap({
       attribution: OSM_ATTRIBUTION,
     }).addTo(map);
     layerRef.current = L.layerGroup().addTo(map);
+    overlayRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
     return () => {
       mapRef.current = null;
       layerRef.current = null;
+      overlayRef.current = null;
       try {
         map.remove();
       } catch {
@@ -150,5 +159,19 @@ export default function PointMap({
     }
   }, [points, selectedId]);
 
-  return <div ref={containerRef} className="h-full w-full" role="application" aria-label="Map" />;
+  useEffect(() => {
+    const group = overlayRef.current;
+    if (!group) return;
+    group.clearLayers();
+    for (const result of prepared) {
+      if (result.status !== "ready") continue;
+      L.geoJSON(result.data, { style: { color: ux4g.green900, weight: 2, fillOpacity: 0.15 } }).addTo(group);
+    }
+  }, [prepared]);
+
+  const blocked = prepared.filter(result => result.status === "blocked");
+  return <div className="flex h-full w-full flex-col">
+    {blocked.length > 0 ? <div role="status" aria-label="Layers not plotted" className="max-h-32 shrink-0 overflow-y-auto border-b border-border bg-background p-2 text-xs text-destructive">{blocked.map(result => <p key={result.layer} className="break-words">{result.notice}</p>)}</div> : null}
+    <div ref={containerRef} className="min-h-0 w-full flex-1" role="application" aria-label="Map" />
+  </div>;
 }

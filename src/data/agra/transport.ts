@@ -1,3 +1,4 @@
+import { masterPlanCrs, MASTERPLAN_CRS_BASIS } from "./masterPlanCrs";
 import mrtsRaw from "./raw/mrts_stations.json";
 import planRaw from "./raw/masterplan_stations.json";
 
@@ -35,7 +36,8 @@ export const AGRA_MASTERPLAN_STATIONS = planRaw.map((r) => ({
   government_station_id: null,
   geometry: null,
   geometry_pending: true,
-  crs: null,
+  crs: masterPlanCrs("Metro_Stations"),
+      crs_basis: MASTERPLAN_CRS_BASIS,
   source_id: "SRC-AGRA-MASTERPLAN-2031" as const,
   source_file: "masterplan-metro-stations.tsv",
   accessed_date: "2026-11-24",

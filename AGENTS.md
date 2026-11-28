@@ -26,3 +26,4 @@
 - Evaluate Agra integrity against a source-preserving evidence catalogue, including source conflicts, with uncapped finding IDs and explicit untestable scope; redact privacy candidates before displaying evidence so checks cannot leak their own findings.
 - Keep supplied national ULB-comparison measurements distinct from locally executed Agra checks; use one shared comparison panel across integrity views so national context never becomes synthetic city evidence.
 - Use the same Agra POI map and source-status grouping on City Map and the asset register; list unmapped records independently of layer filters so a missing marker never implies a missing entity.
+- Declare Master Plan CRS per layer in its catalogue and pass overlays through the all-or-nothing reprojection guard before Leaflet; missing or unsupported CRS must show a named notice, preventing silent UTM misplacement. Keep supplied CRS metadata distinct from absent geometry and unverified .prj files.

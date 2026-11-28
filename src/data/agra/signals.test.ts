@@ -34,8 +34,8 @@ test("monument signal attaches 68 unlocated rows: 60 missing and 8 null island",
 test("ATM signal attaches exactly 18 records at two unchanged coordinate pairs",()=>{
   const rs=records("SIG-AGRA-004").filter(r=>"coordinate" in r);expect(rs).toHaveLength(18);const groups=new Map<string,number>();for(const r of rs){const key=JSON.stringify(r.coordinate);groups.set(key,(groups.get(key)??0)+1);}expect([...groups.values()].sort((a,b)=>a-b)).toEqual([7,11]);
 });
-test("overlay signal attaches both buffers and all 7437 land use records without inventing CRS",()=>{
-  const rs=records("SIG-AGRA-005");expect(rs).toHaveLength(7445);expect(AGRA_BUFFER_RECORDS).toHaveLength(8);expect(rs.every(r=>"crs" in r&&r.crs===null&&"geometry" in r&&r.geometry===null)).toBe(true);expect(AGRA_BUFFER_RECORDS.filter(r=>r.source_layer==="Buffer_Tajmahal")).toHaveLength(5);expect(AGRA_BUFFER_RECORDS.filter(r=>r.source_layer==="Buffer_Yamuna")).toHaveLength(3);
+test("overlay signal attaches both buffers and all 7437 land use records with supplied per-layer CRS and no invented geometry",()=>{
+  const rs=records("SIG-AGRA-005");expect(rs).toHaveLength(7445);expect(AGRA_BUFFER_RECORDS).toHaveLength(8);expect(rs.every(r=>"crs" in r&&(r.crs==="WGS_1984_UTM_Zone_43N"||r.crs==="WGS_1984_UTM_Zone_44N")&&"geometry" in r&&r.geometry===null)).toBe(true);expect(AGRA_BUFFER_RECORDS.filter(r=>r.source_layer==="Buffer_Tajmahal")).toHaveLength(5);expect(AGRA_BUFFER_RECORDS.filter(r=>r.source_layer==="Buffer_Yamuna")).toHaveLength(3);
 });
 test("transport signal attaches both source sets and refuses unsupported name identity joins",()=>{
   const rs=records("SIG-AGRA-006");expect(rs).toHaveLength(58);expect(rs.filter(r=>r.source_id==="SRC-AGRA-MRTS-STATIONS")).toHaveLength(28);expect(rs.every(r=>"government_station_id" in r&&r.government_station_id===null)).toBe(true);expect(AGRA_STATION_MATCHES.filter(m=>m.match_confidence==="exact")).toHaveLength(14);expect(AGRA_STATION_MATCHES.every(m=>!m.identity_confirmed)).toBe(true);
