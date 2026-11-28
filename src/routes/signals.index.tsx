@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/app/Breadcrumbs";
 import { signalIntelligence } from "@/data/four-city/signals";
 import { useCity } from "@/lib/cityContext";
 import { count, text } from "@/lib/format";
+import { AgraSignalsIndex } from "@/components/app/AgraSignals";
 
 export const Route = createFileRoute("/signals/")({
   head: () => ({
@@ -44,6 +45,8 @@ function SignalsIndex() {
   const [query, setQuery] = useState("");
   const [pattern, setPattern] = useState("all");
   const [onlyGaps, setOnlyGaps] = useState(false);
+
+  if (city.city_id === "CITY-AGRA") return <AgraSignalsIndex />;
 
   if (!dataset.synthetic || !data) {
     return (

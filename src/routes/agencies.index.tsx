@@ -19,6 +19,8 @@ export const Route = createFileRoute("/agencies/")({
         property: "og:description",
         content: "Accountability view of agencies working in Jalandhar.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: AgenciesPage,

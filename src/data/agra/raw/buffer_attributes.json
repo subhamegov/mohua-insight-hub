@@ -1,0 +1,84 @@
+[
+  {
+    "id": "GEO-AGRA-Buffer_Tajmahal-1",
+    "source_layer": "Buffer_Tajmahal",
+    "source_feature_id": "1",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "2000 M Buffer",
+      "LEFT_FID": "0",
+      "RIGHT_FID": "0"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Tajmahal-2",
+    "source_layer": "Buffer_Tajmahal",
+    "source_feature_id": "2",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "1500 M Buffer",
+      "LEFT_FID": "0",
+      "RIGHT_FID": "0"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Tajmahal-3",
+    "source_layer": "Buffer_Tajmahal",
+    "source_feature_id": "3",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "1000 M Buffer",
+      "LEFT_FID": "-1",
+      "RIGHT_FID": "0"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Tajmahal-4",
+    "source_layer": "Buffer_Tajmahal",
+    "source_feature_id": "4",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "750 M Buffer",
+      "LEFT_FID": "0",
+      "RIGHT_FID": "0"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Tajmahal-5",
+    "source_layer": "Buffer_Tajmahal",
+    "source_feature_id": "5",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "500 M Buffer",
+      "LEFT_FID": "0",
+      "RIGHT_FID": "0"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Yamuna-1",
+    "source_layer": "Buffer_Yamuna",
+    "source_feature_id": "1",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "200 Mtr. Buffer"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Yamuna-2",
+    "source_layer": "Buffer_Yamuna",
+    "source_feature_id": "2",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "500 Mtr. Buffer"
+    }
+  },
+  {
+    "id": "GEO-AGRA-Buffer_Yamuna-3",
+    "source_layer": "Buffer_Yamuna",
+    "source_feature_id": "3",
+    "source_geometry_type": "PolyLine",
+    "raw_attributes": {
+      "Lebel": "500 Mtr. Buffer"
+    }
+  }
+]

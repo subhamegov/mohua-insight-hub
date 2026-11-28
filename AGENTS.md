@@ -22,3 +22,4 @@
 - Keep Agra transport source sets separate with source-specific application IDs; name links are candidates only, never identity joins, and missing DMS or master-plan geometry must not be reconstructed or borrowed.
 - Keep Agra land-use raw attributes and explicit unconfirmed operative-column status together; compute exact decimal area summaries at ingestion and never reconcile them with a boundary field of unknown units.
 - Keep Agra road ROW and Remarks unchanged beside derived width bands and plan vintages; disclose interpreted source spellings and never assign an unstated length unit.
+- Derive Agra signals in its own evidence module and resolve every supporting ID against Agra source records; distinguish executed checks from supplied claims whose source metadata is unavailable.

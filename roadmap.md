@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Create exactly six derived Agra signals with resolving affected-record IDs and explicit evidence limits.
+- [x] Connect existing signal list/detail routes and validate evidence, counts and city isolation.
+
 - [x] Load 487 road records preserving raw ROW and unknown length units, with width-band and plan-vintage filters.
 - [x] Validate source counts, length sum, vintage derivation and road navigation.
 

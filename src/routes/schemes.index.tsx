@@ -19,6 +19,8 @@ export const Route = createFileRoute("/schemes/")({
         property: "og:description",
         content: "Which schemes fund Jalandhar, and how much they account for.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: SchemesPage,

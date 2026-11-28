@@ -21,6 +21,8 @@ export const Route = createFileRoute("/evidence")({
         property: "og:description",
         content: "Traceability layer linking each Jalandhar record to its source.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: EvidencePage,

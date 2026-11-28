@@ -6,6 +6,7 @@ import { signalView } from "@/data/four-city/signals";
 import { useCity } from "@/lib/cityContext";
 import { count, dateText, labelise, text } from "@/lib/format";
 import { Unavailable } from "@/components/app/Unavailable";
+import { AgraSignalDetail } from "@/components/app/AgraSignals";
 
 export const Route = createFileRoute("/signals/$signalId")({
   head: () => ({
@@ -55,6 +56,8 @@ function SignalDetail() {
   const { signalId } = useParams({ from: "/signals/$signalId" });
   const { city } = useCity();
   const v = signalView(city.city_id, signalId);
+
+  if (city.city_id === "CITY-AGRA") return <AgraSignalDetail key={signalId} signalId={signalId} />;
 
   if (!v) {
     return (
