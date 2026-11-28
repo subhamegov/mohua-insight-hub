@@ -75,6 +75,10 @@
   --color-land-transport: var(--land-transport);
   --color-land-restricted: var(--land-restricted);
   --color-land-undefined: var(--land-undefined);
+  --color-density-low: var(--density-low);
+  --color-density-medium: var(--density-medium);
+  --color-density-high: var(--density-high);
+  --color-density-highest: var(--density-highest);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -91,6 +95,10 @@
  * these tokens, so most of the mapping flips automatically under .dark.
  */
 :root {
+  --density-low: var(--ux4g-color-blue-200);
+  --density-medium: var(--ux4g-color-blue-400);
+  --density-high: var(--ux4g-color-blue-600);
+  --density-highest: var(--ux4g-color-blue-900);
   /* Blue/orange/cyan/neutral categorical families avoid red–green discrimination.
      Paired luminance steps, boundary dashes and text retain meaning without hue. */
   --land-residential: var(--ux4g-color-blue-300);

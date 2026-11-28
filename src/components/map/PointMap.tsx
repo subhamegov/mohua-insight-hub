@@ -14,6 +14,7 @@ import { OSM_ATTRIBUTION } from "@/data/mapLayers";
 import { prepareMapLayer, type SourceMapLayer } from "@/data/agra/reprojection";
 import type { OsmFeature } from "@/lib/overpass";
 import {LAND_USE_STYLES,type LandUseParent} from "@/data/agra/landUseChoropleth";
+import {BENEFICIARY_DENSITY_LAYER,BENEFICIARY_DENSITY_SUPPRESSION,densityBand} from "@/data/agra/beneficiaryDensity";
 
 const NO_SOURCE_LAYERS: readonly SourceMapLayer[] = [];
 const NO_REFERENCE_FEATURES: readonly OsmFeature[] = [];
@@ -176,6 +177,14 @@ export default function PointMap({
     group.clearLayers();
     for (const result of prepared) {
       if (result.status !== "ready") continue;
+      if(result.layer===BENEFICIARY_DENSITY_LAYER){
+        const css=getComputedStyle(containerRef.current??document.documentElement);
+        L.geoJSON(result.data,{
+          style:feature=>({color:css.getPropertyValue("--foreground").trim(),weight:1,fillOpacity:0.8,fillColor:css.getPropertyValue(densityBand(Number(feature?.properties?.["beneficiary_count"]))?.token??"--ux4g-color-blue-200").trim()}),
+          onEachFeature:(feature,shape)=>{const tooltip=document.createElement("div");tooltip.textContent=`${String(feature.properties?.["beneficiary_count"])} beneficiaries. ${BENEFICIARY_DENSITY_SUPPRESSION}`;shape.bindTooltip(tooltip,{sticky:true});},
+        }).addTo(group);
+        continue;
+      }
       if(result.layer!=="Proposed_Land_Use_2031_V9"){
         L.geoJSON(result.data, { style: { color: ux4g.green900, weight: 2, fillOpacity: 0.15 } }).addTo(group);
         continue;

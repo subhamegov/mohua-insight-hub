@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add aggregate-only 500-metre beneficiary density controls, strict privacy/resolution validation and missing-file disablement; 24 tests passed and Agra’s disabled real-data state verified on tablet/mobile.
+- [ ] Verify real density cells (blocked on disclosure-controlled 500-metre aggregate; supplied prompt-9 file is 250 metres).
+
 - [x] Add ten token-based parent-class land-use styles, area-ranked full-class legend and source record access; 23 tests and all 41 browser filter journeys passed at tablet/mobile sizes.
 - [ ] Render and verify the real 7,437-polygon choropleth (blocked on source polygon geometry, not supplied).
 
