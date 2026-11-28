@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Build Agra cross-mission relationships with two grouped LGD assertions, 25 explicit name candidates, confidence, basis and resolving evidence.
+- [x] Connect the Agra Data Layer view and verify filtering, evidence inspection, mobile layout and city isolation; 13 focused tests passed.
+
 - [x] Declare all 18 Agra Master Plan layer CRSs, reproject safely, and refuse unknown CRS with named notices.
 - [x] Verify test-only control-line alignment and missing-CRS refusal with 44 passing tests and map controls at tablet/mobile sizes.
 - [ ] Verify real Master Plan overlays (blocked on public source shapefile geometry and .prj files, not supplied).

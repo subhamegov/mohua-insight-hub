@@ -18,6 +18,7 @@ import {
 } from "@/data/four-city/dataset";
 import { ENTITY_LABELS, type EntityKind } from "@/data/four-city/types";
 import { validationSummary } from "@/data/four-city/validation";
+import { AgraRelationships } from "@/components/app/AgraRelationships";
 
 export const Route = createFileRoute("/data-layer")({
   head: () => ({
@@ -26,12 +27,12 @@ export const Route = createFileRoute("/data-layer")({
       {
         name: "description",
         content:
-          "The connected four-city data layer: data products, canonical identifiers, cross-mission relationships, provenance and validation.",
+          "City data products and cross-mission relationships, including Agra's LGD-supported local-body links and explicitly unverified station candidates.",
       },
       { property: "og:title", content: "Data Layer: MoHUA Urban Intelligence" },
       {
         property: "og:description",
-        content: "Every data product, relationship and validation check behind the four-city view.",
+        content: "Evidence, confidence and identifier-based relationships across city mission records; unsupported links remain unasserted.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -51,6 +52,11 @@ function Card({ label, value, note }: { label: string; value: string; note?: str
 }
 
 function DataLayerPage() {
+  const { city } = useCity();
+  return city.city_id === "CITY-AGRA" ? <AgraRelationships /> : <ExistingDataLayerPage />;
+}
+
+function ExistingDataLayerPage() {
   const { city } = useCity();
   const bundle = fourCityBundle(city.city_id);
   const validation = useMemo(() => validationSummary(), []);
