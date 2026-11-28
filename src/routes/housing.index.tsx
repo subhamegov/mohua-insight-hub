@@ -6,6 +6,7 @@ import { housingIntelligence, housingSummary } from "@/data/four-city/housing";
 import { DATASET_REFERENCE_DATE } from "@/data/four-city/dataset";
 import { useCity } from "@/lib/cityContext";
 import { count, dateText, labelise, text } from "@/lib/format";
+import { AgraHousingAggregates } from "@/components/app/AgraHousingAggregates";
 
 export const Route = createFileRoute("/housing/")({
   head: () => ({
@@ -35,6 +36,12 @@ export const Route = createFileRoute("/housing/")({
 type SortKey = "gap" | "completed" | "occupied" | "locality";
 
 function HousingIndex() {
+  const { city } = useCity();
+  if (city.city_id === "CITY-AGRA") return <AgraHousingAggregates />;
+  return <ExistingHousingIndex />;
+}
+
+function ExistingHousingIndex() {
   const { city, dataset } = useCity();
   const rows = useMemo(() => housingIntelligence(city.city_id), [city.city_id]);
   const [query, setQuery] = useState("");

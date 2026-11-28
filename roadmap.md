@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Load privacy-safe Agra aggregates and show suppression and source reconciliation status.
+- [x] Prevent imports of files containing PERSONAL during builds and test the safeguard.
+- [ ] Receive corrected aggregate rows and reconcile all five tables to the source population (blocked on corrected source files).
+
 - [x] Load all 27 Agra PMAY-U source rows with LGD joins and honest source metadata.
 - [x] Connect Agra overview, project register and project detail without exposing unrelated records.
 - [x] Validate counts, dates, null progress, cost units and preserved source contradictions.

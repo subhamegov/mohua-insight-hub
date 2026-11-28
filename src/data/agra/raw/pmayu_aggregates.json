@@ -1,0 +1,5852 @@
+{
+  "city_id": "CITY-AGRA",
+  "source_id": "SRC-AGRA-PMAYU-BENEFICIARIES",
+  "observation_date": "2026-11-24",
+  "record_type": "DERIVED",
+  "data_classification": "PUBLIC_GOVERNMENT",
+  "resolution_m": 250,
+  "minimum_houses": 10,
+  "source_population": 25596,
+  "source_geocoded": 25512,
+  "tables": [
+    {
+      "id": "placement-250m",
+      "title": "250 m grid",
+      "source_file": "agra-pmayu-placement-250m.tsv",
+      "source_row_count": 539,
+      "source_total": 25462,
+      "withheld_row_count": 0,
+      "rows": [
+        {
+          "cell_id": "AGR-CELL-0001",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "441",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:15; 2018:194; 2019:208; 2020:24"
+        },
+        {
+          "cell_id": "AGR-CELL-0002",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "322",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:141; 2019:140; 2020:34"
+        },
+        {
+          "cell_id": "AGR-CELL-0003",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "313",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:104; 2019:166; 2020:38"
+        },
+        {
+          "cell_id": "AGR-CELL-0004",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "298",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:144; 2019:98; 2020:53"
+        },
+        {
+          "cell_id": "AGR-CELL-0005",
+          "centre_lat": "27.13176",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "259",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:135; 2019:92; 2020:26"
+        },
+        {
+          "cell_id": "AGR-CELL-0006",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "247",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:77; 2019:142; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0007",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "244",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:96; 2019:117; 2020:31"
+        },
+        {
+          "cell_id": "AGR-CELL-0008",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "242",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:10; 2018:108; 2019:80; 2020:44"
+        },
+        {
+          "cell_id": "AGR-CELL-0009",
+          "centre_lat": "27.13401",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "229",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:107; 2019:91; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0010",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "223",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:84; 2019:117; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0011",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "221",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:108; 2019:84; 2020:28"
+        },
+        {
+          "cell_id": "AGR-CELL-0012",
+          "centre_lat": "27.13401",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "217",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:11; 2018:80; 2019:107; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0013",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "196",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:101; 2019:71; 2020:22"
+        },
+        {
+          "cell_id": "AGR-CELL-0014",
+          "centre_lat": "27.13176",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "189",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:65; 2019:103; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0015",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "186",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:81; 2019:73; 2020:25"
+        },
+        {
+          "cell_id": "AGR-CELL-0016",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "180",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:40; 2019:99; 2020:40"
+        },
+        {
+          "cell_id": "AGR-CELL-0017",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "179",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:16; 2018:58; 2019:78; 2020:27"
+        },
+        {
+          "cell_id": "AGR-CELL-0018",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "177",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:93; 2019:57; 2020:26"
+        },
+        {
+          "cell_id": "AGR-CELL-0019",
+          "centre_lat": "27.14977",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "164",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:47; 2019:91; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0020",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "157",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:15; 2019:100; 2020:40"
+        },
+        {
+          "cell_id": "AGR-CELL-0021",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "155",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:21; 2018:51; 2019:71; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0022",
+          "centre_lat": "27.14977",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "139",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:39; 2019:81; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0023",
+          "centre_lat": "27.13176",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "138",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:54; 2019:63; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0024",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "136",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:10; 2018:26; 2019:78; 2020:22"
+        },
+        {
+          "cell_id": "AGR-CELL-0025",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "130",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:11; 2018:53; 2019:43; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0026",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "129",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:47; 2019:65; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0027",
+          "centre_lat": "27.14977",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "129",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:38; 2019:63; 2020:24"
+        },
+        {
+          "cell_id": "AGR-CELL-0028",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "129",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:75; 2019:43; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0029",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "128",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:8; 2019:89; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0030",
+          "centre_lat": "27.15428",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "127",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:42; 2019:58; 2020:24"
+        },
+        {
+          "cell_id": "AGR-CELL-0031",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "125",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:39; 2019:65; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0032",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "123",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:46; 2019:58; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0033",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "121",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:28; 2019:74; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0034",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.95501",
+          "cell_size_m": "250",
+          "houses": "121",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:37; 2019:54; 2020:25"
+        },
+        {
+          "cell_id": "AGR-CELL-0035",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "119",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:74; 2018:27; 2019:13; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0036",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "118",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:24; 2018:41; 2019:44; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0037",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "117",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:24; 2019:75; 2020:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0038",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "113",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:64; 2019:33; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0039",
+          "centre_lat": "27.16104",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "112",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:43; 2019:34; 2020:34"
+        },
+        {
+          "cell_id": "AGR-CELL-0040",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "109",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:49; 2019:47; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0041",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "108",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:35; 2019:53; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0042",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "108",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:40; 2019:59; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0043",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "104",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:44; 2019:49; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0044",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "103",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:46; 2019:42; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0045",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "102",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:31; 2019:56; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0046",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "102",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:21; 2019:53; 2020:22"
+        },
+        {
+          "cell_id": "AGR-CELL-0047",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "94",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:12; 2018:31; 2019:33; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0048",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "93",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:78; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0049",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "92",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:25; 2019:47; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0050",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "92",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:21; 2019:43; 2020:21"
+        },
+        {
+          "cell_id": "AGR-CELL-0051",
+          "centre_lat": "27.16779",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "92",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:19; 2019:19; 2020:54"
+        },
+        {
+          "cell_id": "AGR-CELL-0052",
+          "centre_lat": "27.20833",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "91",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:60; 2019:18; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0053",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.96514",
+          "cell_size_m": "250",
+          "houses": "91",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:24; 2019:55; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0054",
+          "centre_lat": "27.11824",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "90",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:43; 2019:36; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0055",
+          "centre_lat": "27.12050",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "90",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:40; 2019:35; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0056",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "89",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:46; 2019:25; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0057",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.94994",
+          "cell_size_m": "250",
+          "houses": "85",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:21; 2019:26; 2020:35"
+        },
+        {
+          "cell_id": "AGR-CELL-0058",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "84",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:23; 2019:26; 2020:30"
+        },
+        {
+          "cell_id": "AGR-CELL-0059",
+          "centre_lat": "27.15203",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "84",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:23; 2019:47; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0060",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "82",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:17; 2019:44; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0061",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "81",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:22; 2018:22; 2019:23; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0062",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "81",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:48; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0063",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "80",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:38; 2019:27; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0064",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "80",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:33; 2019:32; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0065",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "79",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:8; 2019:57; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0066",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "79",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:26; 2019:34; 2020:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0067",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "78",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:18; 2018:23; 2019:28; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0068",
+          "centre_lat": "27.15428",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "78",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:16; 2019:32; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0069",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "77",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:22; 2019:42; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0070",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "77",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:59; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0071",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "77",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:23; 2019:31; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0072",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "75",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:21; 2019:46; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0073",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "74",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:24; 2019:40; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0074",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "74",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:9; 2018:30; 2019:10; 2020:25"
+        },
+        {
+          "cell_id": "AGR-CELL-0075",
+          "centre_lat": "27.22185",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "73",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:16; 2019:40; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0076",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "73",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:7; 2019:42; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0077",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.95501",
+          "cell_size_m": "250",
+          "houses": "73",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:10; 2018:25; 2019:26; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0078",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "72",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:12; 2019:48; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0079",
+          "centre_lat": "27.14977",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "72",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:18; 2019:32; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0080",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "71",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:29; 2019:25; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0081",
+          "centre_lat": "27.16779",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "71",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:13; 2019:23; 2020:34"
+        },
+        {
+          "cell_id": "AGR-CELL-0082",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "70",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:15; 2019:39; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0083",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "70",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:20; 2019:35; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0084",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.94235",
+          "cell_size_m": "250",
+          "houses": "69",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:10; 2019:39; 2020:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0085",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "69",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:15; 2019:26; 2020:23"
+        },
+        {
+          "cell_id": "AGR-CELL-0086",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:16; 2019:34; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0087",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.93981",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:14; 2019:20; 2020:27"
+        },
+        {
+          "cell_id": "AGR-CELL-0088",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:27; 2019:20; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0089",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:7; 2019:47; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0090",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:16; 2019:41; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0091",
+          "centre_lat": "27.21284",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "67",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:53; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0092",
+          "centre_lat": "27.21959",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "66",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:18; 2019:28; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0093",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "65",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:9; 2018:13; 2019:21; 2020:22"
+        },
+        {
+          "cell_id": "AGR-CELL-0094",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "65",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:14; 2019:35; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0095",
+          "centre_lat": "27.17680",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "65",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:34; 2019:22; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0096",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "65",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:18; 2019:45; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0097",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "64",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:23; 2019:32; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0098",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "64",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:21; 2019:33; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0099",
+          "centre_lat": "27.14302",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "64",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:21; 2020:30"
+        },
+        {
+          "cell_id": "AGR-CELL-0100",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.94994",
+          "cell_size_m": "250",
+          "houses": "63",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:24; 2020:27"
+        },
+        {
+          "cell_id": "AGR-CELL-0101",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "63",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:13; 2019:30; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0102",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "62",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:34; 2019:19; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0103",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "62",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:19; 2019:27; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0104",
+          "centre_lat": "27.21284",
+          "centre_lon": "77.94488",
+          "cell_size_m": "250",
+          "houses": "62",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:17; 2019:29; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0105",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "62",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:10; 2018:11; 2019:30; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0106",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.94488",
+          "cell_size_m": "250",
+          "houses": "61",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:12; 2019:26; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0107",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "61",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:16; 2019:21; 2020:21"
+        },
+        {
+          "cell_id": "AGR-CELL-0108",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "61",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:18; 2019:29; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0109",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "60",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:10; 2019:32; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0110",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "60",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:30; 2019:20; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0111",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.94994",
+          "cell_size_m": "250",
+          "houses": "60",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:18; 2019:23; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0112",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "59",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:19; 2019:23; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0113",
+          "centre_lat": "27.17005",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:10; 2019:26; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0114",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:16; 2019:17; 2020:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0115",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:11; 2019:28; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0116",
+          "centre_lat": "27.15203",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:18; 2019:26; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0117",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:12; 2019:24; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0118",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "58",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:17; 2019:31; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0119",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "57",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:6; 2019:32; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0120",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "57",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:22; 2019:22; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0121",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "57",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:17; 2019:33; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0122",
+          "centre_lat": "27.14527",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "57",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:15; 2019:26; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0123",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:21; 2018:23; 2019:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0124",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:14; 2019:32; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0125",
+          "centre_lat": "27.15653",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:19; 2019:20; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0126",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:17; 2019:28; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0127",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:26; 2019:19; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0128",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.09935",
+          "cell_size_m": "250",
+          "houses": "56",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:38; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0129",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:12; 2018:19; 2019:18; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0130",
+          "centre_lat": "27.14977",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:14; 2019:31; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0131",
+          "centre_lat": "27.22635",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:25; 2019:19; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0132",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:13; 2019:35; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0133",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:29; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0134",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "55",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:33; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0135",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "54",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:23; 2018:23; 2019:5; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0136",
+          "centre_lat": "27.20608",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "54",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:6; 2019:14; 2020:31"
+        },
+        {
+          "cell_id": "AGR-CELL-0137",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.94488",
+          "cell_size_m": "250",
+          "houses": "54",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:10; 2019:27; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0138",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "54",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:20; 2018:11; 2019:17; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0139",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "54",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:17; 2019:31; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0140",
+          "centre_lat": "27.11824",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "53",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:18; 2019:20; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0141",
+          "centre_lat": "27.20608",
+          "centre_lon": "77.93475",
+          "cell_size_m": "250",
+          "houses": "53",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:17; 2019:22; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0142",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:21; 2019:20; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0143",
+          "centre_lat": "27.16779",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:9; 2019:26; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0144",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:12; 2019:26; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0145",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:17; 2019:26; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0146",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:13; 2019:18; 2020:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0147",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:19; 2019:23; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0148",
+          "centre_lat": "27.17230",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:33; 2019:14; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0149",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:18; 2019:31; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0150",
+          "centre_lat": "27.21959",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "52",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:14; 2019:23; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0151",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.02844",
+          "cell_size_m": "250",
+          "houses": "51",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:18; 2019:22; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0152",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "51",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:14; 2019:28; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0153",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "51",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:21; 2018:17; 2019:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0154",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "51",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:36; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0155",
+          "centre_lat": "27.24887",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "51",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:34; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0156",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "50",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:3; 2019:39; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0157",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.10694",
+          "cell_size_m": "250",
+          "houses": "50",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:26; 2019:17; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0158",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:26; 2019:12; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0159",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:16; 2019:15; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0160",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:16; 2019:18; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0161",
+          "centre_lat": "27.18356",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:14; 2019:27; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0162",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:18; 2019:13; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0163",
+          "centre_lat": "27.12950",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "49",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:21; 2019:23; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0164",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "48",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:25; 2019:19; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0165",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "48",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:38; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0166",
+          "centre_lat": "27.16779",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "47",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:34; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0167",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "47",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:27; 2019:14; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0168",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "47",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:28; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0169",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "47",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:30; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0170",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:15; 2019:18; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0171",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:13; 2019:18; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0172",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:9; 2019:29; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0173",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:15; 2019:23; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0174",
+          "centre_lat": "27.15428",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:10; 2019:24; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0175",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "46",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:26; 2019:15; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0176",
+          "centre_lat": "27.16554",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "45",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:12; 2020:26"
+        },
+        {
+          "cell_id": "AGR-CELL-0177",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "45",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:29; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0178",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "45",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:3; 2019:29; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0179",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "45",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:9; 2019:26; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0180",
+          "centre_lat": "27.21959",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "45",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:38; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0181",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "44",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:23; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0182",
+          "centre_lat": "27.25563",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "44",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:28; 2019:15; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0183",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:16; 2019:16; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0184",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:29; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0185",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:13; 2019:23; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0186",
+          "centre_lat": "27.16554",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:13; 2018:8; 2019:14; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0187",
+          "centre_lat": "27.19707",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:17; 2019:11; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0188",
+          "centre_lat": "27.15203",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:28; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0189",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:15; 2019:21; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0190",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:10; 2019:25; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0191",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:28; 2019:9; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0192",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:30; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0193",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:18; 2020:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0194",
+          "centre_lat": "27.17455",
+          "centre_lon": "78.07149",
+          "cell_size_m": "250",
+          "houses": "43",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:4; 2020:37"
+        },
+        {
+          "cell_id": "AGR-CELL-0195",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.95501",
+          "cell_size_m": "250",
+          "houses": "42",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:13; 2018:9; 2019:12; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0196",
+          "centre_lat": "27.24662",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "42",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:14; 2019:20; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0197",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "42",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:13; 2019:17; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0198",
+          "centre_lat": "27.22185",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "42",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:5; 2020:36"
+        },
+        {
+          "cell_id": "AGR-CELL-0199",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "41",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:5; 2019:16; 2020:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0200",
+          "centre_lat": "27.15878",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "41",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:6; 2019:10; 2020:21"
+        },
+        {
+          "cell_id": "AGR-CELL-0201",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.00059",
+          "cell_size_m": "250",
+          "houses": "41",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:8; 2019:11; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0202",
+          "centre_lat": "27.15878",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "41",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:16; 2019:18; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0203",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "41",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:28; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0204",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:29; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0205",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:19; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0206",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:19; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0207",
+          "centre_lat": "27.16329",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:6; 2019:22; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0208",
+          "centre_lat": "27.15428",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:16; 2019:17"
+        },
+        {
+          "cell_id": "AGR-CELL-0209",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:8; 2019:20; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0210",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:23; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0211",
+          "centre_lat": "27.14977",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:14; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0212",
+          "centre_lat": "27.12050",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:11; 2019:19; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0213",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:22; 2019:14; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0214",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "40",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:29; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0215",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:12; 2019:19; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0216",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:8; 2019:19; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0217",
+          "centre_lat": "27.22410",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:23; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0218",
+          "centre_lat": "27.23986",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:13; 2019:14; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0219",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:19; 2019:13; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0220",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.94235",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:16; 2020:19"
+        },
+        {
+          "cell_id": "AGR-CELL-0221",
+          "centre_lat": "27.23986",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "39",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:9; 2019:18; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0222",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "38",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:8; 2018:5; 2019:17; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0223",
+          "centre_lat": "27.17230",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "38",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:14; 2019:12; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0224",
+          "centre_lat": "27.23086",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "38",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:19; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0225",
+          "centre_lat": "27.16104",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "38",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:16; 2019:8; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0226",
+          "centre_lat": "27.11599",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "38",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:20; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0227",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:18; 2019:9; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0228",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:21; 2019:9; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0229",
+          "centre_lat": "27.16779",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:14; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0230",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:13; 2019:14; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0231",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:22; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0232",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:11; 2019:13; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0233",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:10; 2019:16; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0234",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:12; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0235",
+          "centre_lat": "27.17680",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "37",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:19; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0236",
+          "centre_lat": "27.25113",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:19; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0237",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:16; 2019:10; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0238",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:7; 2019:17; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0239",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:7; 2019:18; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0240",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.94235",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:18; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0241",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:16; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0242",
+          "centre_lat": "27.12050",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:19; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0243",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:19; 2019:12; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0244",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "36",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:27; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0245",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:4; 2019:12; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0246",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:12; 2019:18; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0247",
+          "centre_lat": "27.15653",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:14; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0248",
+          "centre_lat": "27.11599",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:15; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0249",
+          "centre_lat": "27.23986",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:21; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0250",
+          "centre_lat": "27.20833",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:6; 2019:13; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0251",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:15; 2019:11; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0252",
+          "centre_lat": "27.11599",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "35",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:11; 2019:14; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0253",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:10; 2019:15; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0254",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:7; 2019:19; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0255",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:6; 2019:14; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0256",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:10; 2019:11; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0257",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:15; 2019:11; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0258",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:18; 2019:7; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0259",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.94994",
+          "cell_size_m": "250",
+          "houses": "34",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:17; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0260",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:10; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0261",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:13; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0262",
+          "centre_lat": "27.19932",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:8; 2019:15; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0263",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:10; 2019:17; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0264",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:17; 2019:8; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0265",
+          "centre_lat": "27.15653",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:15; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0266",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "33",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:5; 2019:16; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0267",
+          "centre_lat": "27.18356",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:9; 2019:18; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0268",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:8; 2019:12; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0269",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:4; 2019:17; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0270",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:20; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0271",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.00059",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:10; 2018:5; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0272",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:17; 2018:5; 2019:5; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0273",
+          "centre_lat": "27.24437",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:7; 2019:13; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0274",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:16; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0275",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:6; 2019:14; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0276",
+          "centre_lat": "27.13851",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:17; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0277",
+          "centre_lat": "27.14977",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:11; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0278",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "32",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:15; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0279",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:11; 2018:8; 2019:9; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0280",
+          "centre_lat": "27.14302",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:12; 2019:12; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0281",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:9; 2019:13; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0282",
+          "centre_lat": "27.16779",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:9; 2019:11; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0283",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:19; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0284",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:6; 2019:13; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0285",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:18; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0286",
+          "centre_lat": "27.25113",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:21; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0287",
+          "centre_lat": "27.17005",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:19; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0288",
+          "centre_lat": "27.13401",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:13; 2019:17; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0289",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:7; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0290",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:12; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0291",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "31",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:23; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0292",
+          "centre_lat": "27.16554",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:13; 2019:13; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0293",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:13; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0294",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:11; 2019:10; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0295",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:13; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0296",
+          "centre_lat": "27.18356",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:9; 2019:7; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0297",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:16; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0298",
+          "centre_lat": "27.17905",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:19; 2019:6; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0299",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:11; 2019:7; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0300",
+          "centre_lat": "27.15653",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:9; 2019:11; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0301",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:13; 2019:12; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0302",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:16; 2019:8; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0303",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:7; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0304",
+          "centre_lat": "27.14752",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:17; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0305",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "30",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:20; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0306",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:14; 2019:13; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0307",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:9; 2019:15; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0308",
+          "centre_lat": "27.25338",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:5; 2019:22"
+        },
+        {
+          "cell_id": "AGR-CELL-0309",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:11; 2019:13; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0310",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:17; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0311",
+          "centre_lat": "27.22860",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:11; 2019:11; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0312",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:20; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0313",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:11; 2019:11; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0314",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:13; 2018:10; 2019:2; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0315",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0316",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:16; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0317",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "29",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:17; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0318",
+          "centre_lat": "27.22635",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:11; 2019:11; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0319",
+          "centre_lat": "27.16779",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:8; 2019:4; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0320",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:7; 2019:9; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0321",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:10; 2019:8; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0322",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:22; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0323",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:6; 2019:12; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0324",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:19; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0325",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:14; 2018:7; 2019:5; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0326",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:13; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0327",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.94994",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:20; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0328",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:5; 2019:19; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0329",
+          "centre_lat": "27.21509",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:20; 2019:3; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0330",
+          "centre_lat": "27.19707",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:13; 2019:9; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0331",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:15; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0332",
+          "centre_lat": "27.22635",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:23; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0333",
+          "centre_lat": "27.16104",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "28",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:13; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0334",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:19; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0335",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:12; 2019:8; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0336",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.01578",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:12; 2019:7; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0337",
+          "centre_lat": "27.25338",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:18; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0338",
+          "centre_lat": "27.24887",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:16; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0339",
+          "centre_lat": "27.12275",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:10; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0340",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.08669",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:9; 2020:14"
+        },
+        {
+          "cell_id": "AGR-CELL-0341",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "27",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0342",
+          "centre_lat": "27.20833",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:10; 2019:10; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0343",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:8; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0344",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:7; 2019:12; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0345",
+          "centre_lat": "27.23986",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:16; 2018:2; 2019:3; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0346",
+          "centre_lat": "27.24437",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:12; 2019:11; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0347",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:16; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0348",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:16; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0349",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:12; 2019:10; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0350",
+          "centre_lat": "27.22635",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:17; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0351",
+          "centre_lat": "27.15428",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:13; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0352",
+          "centre_lat": "27.16554",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "26",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:9; 2019:7; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0353",
+          "centre_lat": "27.18356",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:3; 2019:13; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0354",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.02844",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:12; 2019:7; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0355",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:17; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0356",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:9; 2019:12; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0357",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:18; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0358",
+          "centre_lat": "27.24662",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:12; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0359",
+          "centre_lat": "27.16779",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:5; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0360",
+          "centre_lat": "27.21284",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:8; 2019:11; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0361",
+          "centre_lat": "27.19932",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:6; 2019:11; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0362",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:9; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0363",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:18; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0364",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "25",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:12; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0365",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:6; 2019:5; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0366",
+          "centre_lat": "27.24662",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:5; 2019:13; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0367",
+          "centre_lat": "27.17680",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:6; 2019:12; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0368",
+          "centre_lat": "27.21734",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:8; 2019:6; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0369",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:11; 2019:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0370",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:10; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0371",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:12; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0372",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:15; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0373",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:5; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0374",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:17; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0375",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:13; 2019:6; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0376",
+          "centre_lat": "27.16329",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:3; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0377",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:15; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0378",
+          "centre_lat": "27.22185",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:14; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0379",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:12; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0380",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.01831",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:15; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0381",
+          "centre_lat": "27.11599",
+          "centre_lon": "78.00059",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:11; 2019:10; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0382",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:16; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0383",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:7; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0384",
+          "centre_lat": "27.19482",
+          "centre_lon": "77.95247",
+          "cell_size_m": "250",
+          "houses": "24",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:7; 2020:15"
+        },
+        {
+          "cell_id": "AGR-CELL-0385",
+          "centre_lat": "27.15653",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:9; 2019:10; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0386",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0387",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:6; 2019:9; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0388",
+          "centre_lat": "27.15428",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:7; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0389",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.00059",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:5; 2019:6; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0390",
+          "centre_lat": "27.11824",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:11; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0391",
+          "centre_lat": "27.15878",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:11; 2019:7; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0392",
+          "centre_lat": "27.24662",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:9; 2019:4; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0393",
+          "centre_lat": "27.16554",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:14; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0394",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.97273",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:3; 2019:15; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0395",
+          "centre_lat": "27.22635",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:22; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0396",
+          "centre_lat": "27.16104",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:8; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0397",
+          "centre_lat": "27.25563",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "23",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:15; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0398",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:4; 2019:14; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0399",
+          "centre_lat": "27.21734",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:4; 2019:10; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0400",
+          "centre_lat": "27.17005",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:5; 2019:11; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0401",
+          "centre_lat": "27.19032",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:10; 2019:6; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0402",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.02844",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:13; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0403",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:12; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0404",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:3; 2019:10; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0405",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:12; 2019:7; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0406",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:7; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0407",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:16; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0408",
+          "centre_lat": "27.23761",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:18"
+        },
+        {
+          "cell_id": "AGR-CELL-0409",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:9; 2019:12; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0410",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:3; 2019:8; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0411",
+          "centre_lat": "27.14302",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:12; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0412",
+          "centre_lat": "27.14527",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:9; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0413",
+          "centre_lat": "27.18131",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "22",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:1; 2020:20"
+        },
+        {
+          "cell_id": "AGR-CELL-0414",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2018:5; 2019:6; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0415",
+          "centre_lat": "27.25338",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:13; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0416",
+          "centre_lat": "27.16554",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:4; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0417",
+          "centre_lat": "27.11374",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:10; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0418",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0419",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:10; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0420",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:9; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0421",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:9; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0422",
+          "centre_lat": "27.17005",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:6; 2020:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0423",
+          "centre_lat": "27.17455",
+          "centre_lon": "78.06896",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:2; 2020:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0424",
+          "centre_lat": "27.21734",
+          "centre_lon": "77.95501",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:8; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0425",
+          "centre_lat": "27.17455",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:10; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0426",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "21",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:9; 2020:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0427",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:2; 2019:10; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0428",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:5; 2019:11; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0429",
+          "centre_lat": "27.12500",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:8; 2019:6; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0430",
+          "centre_lat": "27.17230",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:3; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0431",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:6; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0432",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.96514",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:15; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0433",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.07402",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:6; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0434",
+          "centre_lat": "27.18131",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:14; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0435",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:9; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0436",
+          "centre_lat": "27.21509",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:11; 2019:3; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0437",
+          "centre_lat": "27.22860",
+          "centre_lon": "77.99552",
+          "cell_size_m": "250",
+          "houses": "20",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:12; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0438",
+          "centre_lat": "27.20608",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:6; 2018:4; 2019:5; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0439",
+          "centre_lat": "27.15203",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:3; 2019:11; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0440",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:1; 2019:11; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0441",
+          "centre_lat": "27.22185",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:16; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0442",
+          "centre_lat": "27.21734",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:9; 2019:6; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0443",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:11; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0444",
+          "centre_lat": "27.11374",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:11; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0445",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.96514",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:14; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0446",
+          "centre_lat": "27.17905",
+          "centre_lon": "78.01325",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:14; 2019:3; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0447",
+          "centre_lat": "27.15653",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:7; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0448",
+          "centre_lat": "27.13176",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:10; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0449",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "19",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:9; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0450",
+          "centre_lat": "27.21959",
+          "centre_lon": "77.99806",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:4; 2018:2; 2019:9; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0451",
+          "centre_lat": "27.21509",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:12; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0452",
+          "centre_lat": "27.22635",
+          "centre_lon": "78.05123",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:7; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0453",
+          "centre_lat": "27.22185",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:11; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0454",
+          "centre_lat": "27.21959",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:3; 2019:9; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0455",
+          "centre_lat": "27.20158",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:10; 2019:5; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0456",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.02591",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:11; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0457",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:5; 2019:10; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0458",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.96514",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:13; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0459",
+          "centre_lat": "27.20383",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:6; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0460",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:7; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0461",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:3; 2018:7; 2019:5; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0462",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:11; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0463",
+          "centre_lat": "27.15203",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:4; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0464",
+          "centre_lat": "27.18581",
+          "centre_lon": "77.97020",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:13; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0465",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.94235",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:6; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0466",
+          "centre_lat": "27.12725",
+          "centre_lon": "78.08162",
+          "cell_size_m": "250",
+          "houses": "18",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:6; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0467",
+          "centre_lat": "27.20833",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:3; 2019:7; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0468",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.96007",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:9; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0469",
+          "centre_lat": "27.16329",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:2; 2019:11; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0470",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:5; 2019:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0471",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0472",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:10; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0473",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.95754",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:11; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0474",
+          "centre_lat": "27.17230",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:10; 2019:3; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0475",
+          "centre_lat": "27.25788",
+          "centre_lon": "78.06643",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:8; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0476",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.00059",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0477",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:16"
+        },
+        {
+          "cell_id": "AGR-CELL-0478",
+          "centre_lat": "27.17230",
+          "centre_lon": "77.97780",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:12; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0479",
+          "centre_lat": "27.11824",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:8; 2019:5; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0480",
+          "centre_lat": "27.21509",
+          "centre_lon": "77.95501",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:10; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0481",
+          "centre_lat": "27.13401",
+          "centre_lon": "78.02338",
+          "cell_size_m": "250",
+          "houses": "17",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0482",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:10; 2019:4; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0483",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.03351",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:3; 2019:9; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0484",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:7; 2019:4; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0485",
+          "centre_lat": "27.15878",
+          "centre_lon": "77.98539",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:3; 2019:6; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0486",
+          "centre_lat": "27.16329",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:6; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0487",
+          "centre_lat": "27.18131",
+          "centre_lon": "78.03857",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:10; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0488",
+          "centre_lat": "27.14077",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:13"
+        },
+        {
+          "cell_id": "AGR-CELL-0489",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:10; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0490",
+          "centre_lat": "27.13401",
+          "centre_lon": "78.02085",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:5; 2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0491",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "16",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:9; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0492",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:3; 2019:8; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0493",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:2; 2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0494",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.06136",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2019:4; 2020:10"
+        },
+        {
+          "cell_id": "AGR-CELL-0495",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:3; 2019:6; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0496",
+          "centre_lat": "27.23986",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:5; 2018:3; 2019:4; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0497",
+          "centre_lat": "27.22635",
+          "centre_lon": "78.10694",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:6; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0498",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.00312",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:6; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0499",
+          "centre_lat": "27.16329",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:9; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0500",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.94488",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:7; 2019:5; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0501",
+          "centre_lat": "27.18131",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:6; 2020:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0502",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "15",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:10; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0503",
+          "centre_lat": "27.17680",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:7; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0504",
+          "centre_lat": "27.17455",
+          "centre_lon": "78.01072",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:7; 2019:3; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0505",
+          "centre_lat": "27.18356",
+          "centre_lon": "77.94741",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2019:7; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0506",
+          "centre_lat": "27.23536",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:12"
+        },
+        {
+          "cell_id": "AGR-CELL-0507",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.03098",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:11"
+        },
+        {
+          "cell_id": "AGR-CELL-0508",
+          "centre_lat": "27.22410",
+          "centre_lon": "77.99299",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:8; 2019:4; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0509",
+          "centre_lat": "27.18131",
+          "centre_lon": "77.96767",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:7; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0510",
+          "centre_lat": "27.15203",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "14",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:6; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0511",
+          "centre_lat": "27.19257",
+          "centre_lon": "78.04110",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:2; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0512",
+          "centre_lat": "27.18581",
+          "centre_lon": "78.05883",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:7; 2019:4; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0513",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.04617",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:2; 2018:4; 2019:5; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0514",
+          "centre_lat": "27.16779",
+          "centre_lon": "77.98793",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:1; 2019:6; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0515",
+          "centre_lat": "27.22410",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:7; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0516",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.08669",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:4; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0517",
+          "centre_lat": "27.16554",
+          "centre_lon": "77.99046",
+          "cell_size_m": "250",
+          "houses": "13",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:8; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0518",
+          "centre_lat": "27.11599",
+          "centre_lon": "78.00565",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:5; 2019:3; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0519",
+          "centre_lat": "27.25563",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:9"
+        },
+        {
+          "cell_id": "AGR-CELL-0520",
+          "centre_lat": "27.18806",
+          "centre_lon": "78.02844",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:6; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0521",
+          "centre_lat": "27.15878",
+          "centre_lon": "77.98286",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:5; 2020:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0522",
+          "centre_lat": "27.15428",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:3; 2020:7"
+        },
+        {
+          "cell_id": "AGR-CELL-0523",
+          "centre_lat": "27.17905",
+          "centre_lon": "77.94488",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:9; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0524",
+          "centre_lat": "27.16779",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "12",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0525",
+          "centre_lat": "27.19257",
+          "centre_lon": "77.98033",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:6; 2019:2; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0526",
+          "centre_lat": "27.21059",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2019:7; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0527",
+          "centre_lat": "27.18356",
+          "centre_lon": "78.03604",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:9; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0528",
+          "centre_lat": "27.13851",
+          "centre_lon": "78.02844",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:8; 2020:3"
+        },
+        {
+          "cell_id": "AGR-CELL-0529",
+          "centre_lat": "27.15878",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:3; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0530",
+          "centre_lat": "27.18131",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:2; 2020:8"
+        },
+        {
+          "cell_id": "AGR-CELL-0531",
+          "centre_lat": "27.14977",
+          "centre_lon": "77.97527",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:7; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0532",
+          "centre_lat": "27.21284",
+          "centre_lon": "78.06389",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:7; 2020:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0533",
+          "centre_lat": "27.16329",
+          "centre_lon": "78.04870",
+          "cell_size_m": "250",
+          "houses": "11",
+          "merged_from_sparse": "no",
+          "sanction_years": "2019:5; 2020:6"
+        },
+        {
+          "cell_id": "AGR-CELL-0534",
+          "centre_lat": "27.19032",
+          "centre_lon": "78.05377",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2017:1; 2018:4; 2019:5"
+        },
+        {
+          "cell_id": "AGR-CELL-0535",
+          "centre_lat": "27.19482",
+          "centre_lon": "78.05630",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:6; 2019:4"
+        },
+        {
+          "cell_id": "AGR-CELL-0536",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.96514",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:6; 2020:2"
+        },
+        {
+          "cell_id": "AGR-CELL-0537",
+          "centre_lat": "27.18806",
+          "centre_lon": "77.96260",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:4; 2019:5; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0538",
+          "centre_lat": "27.23311",
+          "centre_lon": "78.04364",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:2; 2019:7; 2020:1"
+        },
+        {
+          "cell_id": "AGR-CELL-0539",
+          "centre_lat": "27.13626",
+          "centre_lon": "78.00818",
+          "cell_size_m": "250",
+          "houses": "10",
+          "merged_from_sparse": "no",
+          "sanction_years": "2018:1; 2019:7; 2020:2"
+        }
+      ]
+    },
+    {
+      "id": "distance-bands",
+      "title": "Distance from city centre",
+      "source_file": "agra-pmayu-distance-bands.tsv",
+      "source_row_count": 7,
+      "source_total": 25512,
+      "withheld_row_count": 1,
+      "rows": [
+        {
+          "band_km": "0-2",
+          "houses": "1025",
+          "share_pct": "4.0"
+        },
+        {
+          "band_km": "2-4",
+          "houses": "5125",
+          "share_pct": "20.1"
+        },
+        {
+          "band_km": "4-6",
+          "houses": "12938",
+          "share_pct": "50.7"
+        },
+        {
+          "band_km": "6-8",
+          "houses": "5434",
+          "share_pct": "21.3"
+        },
+        {
+          "band_km": "8-10",
+          "houses": "717",
+          "share_pct": "2.8"
+        },
+        {
+          "band_km": "10-15",
+          "houses": "271",
+          "share_pct": "1.1"
+        }
+      ]
+    },
+    {
+      "id": "by-village",
+      "title": "Village boundaries",
+      "source_file": "agra-pmayu-by-village.tsv",
+      "source_row_count": 50,
+      "source_total": 25512,
+      "withheld_row_count": 0,
+      "rows": [
+        {
+          "village": "Narayach Mustkil",
+          "houses": "5758",
+          "pct_of_located": "22.57"
+        },
+        {
+          "village": "Chak Soyam",
+          "houses": "3460",
+          "pct_of_located": "13.56"
+        },
+        {
+          "village": "(no name in source: 3059 ha, centroid 27.179N 78.011E)",
+          "houses": "1956",
+          "pct_of_located": "7.67"
+        },
+        {
+          "village": "Bhogipura",
+          "houses": "1435",
+          "pct_of_located": "5.62"
+        },
+        {
+          "village": "Chak Pancham",
+          "houses": "1336",
+          "pct_of_located": "5.24"
+        },
+        {
+          "village": "Bodla",
+          "houses": "1267",
+          "pct_of_located": "4.97"
+        },
+        {
+          "village": "Sewala Jat",
+          "houses": "1168",
+          "pct_of_located": "4.58"
+        },
+        {
+          "village": "Kachhipura",
+          "houses": "1018",
+          "pct_of_located": "3.99"
+        },
+        {
+          "village": "Basai Mustkil",
+          "houses": "993",
+          "pct_of_located": "3.89"
+        },
+        {
+          "village": "Chak Haftam",
+          "houses": "983",
+          "pct_of_located": "3.85"
+        },
+        {
+          "village": "Naripura",
+          "houses": "629",
+          "pct_of_located": "2.47"
+        },
+        {
+          "village": "Dhadhupura",
+          "houses": "463",
+          "pct_of_located": "1.81"
+        },
+        {
+          "village": "Mau Mustkil",
+          "houses": "439",
+          "pct_of_located": "1.72"
+        },
+        {
+          "village": "Kaulakha",
+          "houses": "426",
+          "pct_of_located": "1.67"
+        },
+        {
+          "village": "Bholai Mohamadpur",
+          "houses": "415",
+          "pct_of_located": "1.63"
+        },
+        {
+          "village": "Dehtora",
+          "houses": "411",
+          "pct_of_located": "1.61"
+        },
+        {
+          "village": "Ukharra",
+          "houses": "277",
+          "pct_of_located": "1.09"
+        },
+        {
+          "village": "Gailana Mustkil",
+          "houses": "274",
+          "pct_of_located": "1.07"
+        },
+        {
+          "village": "Sohalla",
+          "houses": "265",
+          "pct_of_located": "1.04"
+        },
+        {
+          "village": "Sikandra Bahistabad",
+          "houses": "224",
+          "pct_of_located": "0.88"
+        },
+        {
+          "village": "Deoretha",
+          "houses": "222",
+          "pct_of_located": "0.87"
+        },
+        {
+          "village": "Jaganpur Mustkil",
+          "houses": "206",
+          "pct_of_located": "0.81"
+        },
+        {
+          "village": "Kalwari",
+          "houses": "155",
+          "pct_of_located": "0.61"
+        },
+        {
+          "village": "Nagla Padi",
+          "houses": "146",
+          "pct_of_located": "0.57"
+        },
+        {
+          "village": "Saimari",
+          "houses": "131",
+          "pct_of_located": "0.51"
+        },
+        {
+          "village": "Chalesar",
+          "houses": "122",
+          "pct_of_located": "0.48"
+        },
+        {
+          "village": "Kahrai",
+          "houses": "120",
+          "pct_of_located": "0.47"
+        },
+        {
+          "village": "Rohta",
+          "houses": "107",
+          "pct_of_located": "0.42"
+        },
+        {
+          "village": "Rajpur",
+          "houses": "100",
+          "pct_of_located": "0.39"
+        },
+        {
+          "village": "Ghatwasan Mustkil",
+          "houses": "99",
+          "pct_of_located": "0.39"
+        },
+        {
+          "village": "Ghatwasan Ehtmali",
+          "houses": "85",
+          "pct_of_located": "0.33"
+        },
+        {
+          "village": "Kakretha Mustkil",
+          "houses": "78",
+          "pct_of_located": "0.31"
+        },
+        {
+          "village": "Babarpur Mustkil",
+          "houses": "76",
+          "pct_of_located": "0.3"
+        },
+        {
+          "village": "Nainana Jat (CT)",
+          "houses": "75",
+          "pct_of_located": "0.29"
+        },
+        {
+          "village": "Karmana Mustkil",
+          "houses": "72",
+          "pct_of_located": "0.28"
+        },
+        {
+          "village": "Poiya",
+          "houses": "55",
+          "pct_of_located": "0.22"
+        },
+        {
+          "village": "Baipur Mustkil",
+          "houses": "36",
+          "pct_of_located": "0.14"
+        },
+        {
+          "village": "Nagla Al Batia",
+          "houses": "32",
+          "pct_of_located": "0.13"
+        },
+        {
+          "village": "Sarejpur",
+          "houses": "31",
+          "pct_of_located": "0.12"
+        },
+        {
+          "village": "Nagla Basai Bahadur",
+          "houses": "27",
+          "pct_of_located": "0.11"
+        },
+        {
+          "village": "Basai Naupura",
+          "houses": "18",
+          "pct_of_located": "0.07"
+        },
+        {
+          "village": "Azizpur (CT)",
+          "houses": "17",
+          "pct_of_located": "0.07"
+        },
+        {
+          "village": "Mohammadpur",
+          "houses": "15",
+          "pct_of_located": "0.06"
+        },
+        {
+          "village": "Kalal Kheria",
+          "houses": "14",
+          "pct_of_located": "0.05"
+        },
+        {
+          "village": "Nagla Kali",
+          "houses": "13",
+          "pct_of_located": "0.05"
+        },
+        {
+          "village": "Patholi",
+          "houses": "13",
+          "pct_of_located": "0.05"
+        },
+        {
+          "village": "Lakhanpur",
+          "houses": "12",
+          "pct_of_located": "0.05"
+        },
+        {
+          "village": "Tora",
+          "houses": "10",
+          "pct_of_located": "0.04"
+        },
+        {
+          "village": "Below disclosure threshold (26 villages combined)",
+          "houses": "85",
+          "pct_of_located": "0.33"
+        },
+        {
+          "village": "Outside the master plan area",
+          "houses": "143",
+          "pct_of_located": "0.56"
+        }
+      ]
+    },
+    {
+      "id": "by-land-use",
+      "title": "Proposed land use",
+      "source_file": "agra-pmayu-by-land-use.tsv",
+      "source_row_count": 34,
+      "source_total": 25512,
+      "withheld_row_count": 1,
+      "rows": [
+        {
+          "proposed_land_use_2031": "Residential",
+          "grouping": "Proposed for housing",
+          "houses": "18595",
+          "pct_of_located": "72.89"
+        },
+        {
+          "proposed_land_use_2031": "Public Semi-public",
+          "grouping": "Other urban use",
+          "houses": "885",
+          "pct_of_located": "3.47"
+        },
+        {
+          "proposed_land_use_2031": "Builtup Residential",
+          "grouping": "Proposed for housing",
+          "houses": "861",
+          "pct_of_located": "3.37"
+        },
+        {
+          "proposed_land_use_2031": "Industrial",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "471",
+          "pct_of_located": "1.85"
+        },
+        {
+          "proposed_land_use_2031": "National Park",
+          "grouping": "Open or protected land",
+          "houses": "465",
+          "pct_of_located": "1.82"
+        },
+        {
+          "proposed_land_use_2031": "Forest",
+          "grouping": "Open or protected land",
+          "houses": "431",
+          "pct_of_located": "1.69"
+        },
+        {
+          "proposed_land_use_2031": "Restricted Area",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "409",
+          "pct_of_located": "1.6"
+        },
+        {
+          "proposed_land_use_2031": "Sector Park",
+          "grouping": "Open or protected land",
+          "houses": "394",
+          "pct_of_located": "1.54"
+        },
+        {
+          "proposed_land_use_2031": "Sewage Farm",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "345",
+          "pct_of_located": "1.35"
+        },
+        {
+          "proposed_land_use_2031": "Green Belt",
+          "grouping": "Open or protected land",
+          "houses": "283",
+          "pct_of_located": "1.11"
+        },
+        {
+          "proposed_land_use_2031": "Railway",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "267",
+          "pct_of_located": "1.05"
+        },
+        {
+          "proposed_land_use_2031": "Rural Abadi",
+          "grouping": "Proposed for housing",
+          "houses": "250",
+          "pct_of_located": "0.98"
+        },
+        {
+          "proposed_land_use_2031": "Undefined Area (Proposed)",
+          "grouping": "Other urban use",
+          "houses": "236",
+          "pct_of_located": "0.93"
+        },
+        {
+          "proposed_land_use_2031": "Agricultural Land",
+          "grouping": "Open or protected land",
+          "houses": "231",
+          "pct_of_located": "0.91"
+        },
+        {
+          "proposed_land_use_2031": "Bazar Street",
+          "grouping": "Other urban use",
+          "houses": "213",
+          "pct_of_located": "0.83"
+        },
+        {
+          "proposed_land_use_2031": "District Commercial Center",
+          "grouping": "Other urban use",
+          "houses": "203",
+          "pct_of_located": "0.8"
+        },
+        {
+          "proposed_land_use_2031": "Office",
+          "grouping": "Other urban use",
+          "houses": "197",
+          "pct_of_located": "0.77"
+        },
+        {
+          "proposed_land_use_2031": "Existing Road",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "123",
+          "pct_of_located": "0.48"
+        },
+        {
+          "proposed_land_use_2031": "Proposed Road",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "87",
+          "pct_of_located": "0.34"
+        },
+        {
+          "proposed_land_use_2031": "Undefined Area (Existing)",
+          "grouping": "Other urban use",
+          "houses": "83",
+          "pct_of_located": "0.33"
+        },
+        {
+          "proposed_land_use_2031": "Trenching Ground",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "72",
+          "pct_of_located": "0.28"
+        },
+        {
+          "proposed_land_use_2031": "Creamation/ Burial Ground",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "70",
+          "pct_of_located": "0.27"
+        },
+        {
+          "proposed_land_use_2031": "Zonal Park",
+          "grouping": "Open or protected land",
+          "houses": "57",
+          "pct_of_located": "0.22"
+        },
+        {
+          "proposed_land_use_2031": "Sub District Commercial Center",
+          "grouping": "Other urban use",
+          "houses": "25",
+          "pct_of_located": "0.1"
+        },
+        {
+          "proposed_land_use_2031": "Regional Park",
+          "grouping": "Open or protected land",
+          "houses": "18",
+          "pct_of_located": "0.07"
+        },
+        {
+          "proposed_land_use_2031": "Sector/Neighbourhood Commercial",
+          "grouping": "Other urban use",
+          "houses": "18",
+          "pct_of_located": "0.07"
+        },
+        {
+          "proposed_land_use_2031": "Plantation/Nursury",
+          "grouping": "Open or protected land",
+          "houses": "16",
+          "pct_of_located": "0.06"
+        },
+        {
+          "proposed_land_use_2031": "Waterbody",
+          "grouping": "Open or protected land",
+          "houses": "15",
+          "pct_of_located": "0.06"
+        },
+        {
+          "proposed_land_use_2031": "Dayalbag Area",
+          "grouping": "Other urban use",
+          "houses": "13",
+          "pct_of_located": "0.05"
+        },
+        {
+          "proposed_land_use_2031": "UPSIDC",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "13",
+          "pct_of_located": "0.05"
+        },
+        {
+          "proposed_land_use_2031": "Truck Terminal",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "10",
+          "pct_of_located": "0.04"
+        },
+        {
+          "proposed_land_use_2031": "Wholesale",
+          "grouping": "Other urban use",
+          "houses": "10",
+          "pct_of_located": "0.04"
+        },
+        {
+          "proposed_land_use_2031": "Outside the master plan area",
+          "grouping": "Not placed",
+          "houses": "143",
+          "pct_of_located": "0.56"
+        }
+      ]
+    },
+    {
+      "id": "village-by-grouping",
+      "title": "Village by land-use grouping",
+      "source_file": "agra-pmayu-village-by-grouping.tsv",
+      "source_row_count": 92,
+      "source_total": 25369,
+      "withheld_row_count": 0,
+      "rows": [
+        {
+          "village": "Narayach Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "4343"
+        },
+        {
+          "village": "Chak Soyam",
+          "grouping": "Proposed for housing",
+          "houses": "3358"
+        },
+        {
+          "village": "(no name in source: 3059 ha, centroid 27.179N 78.011E)",
+          "grouping": "Proposed for housing",
+          "houses": "1763"
+        },
+        {
+          "village": "Bhogipura",
+          "grouping": "Proposed for housing",
+          "houses": "1243"
+        },
+        {
+          "village": "Sewala Jat",
+          "grouping": "Proposed for housing",
+          "houses": "1131"
+        },
+        {
+          "village": "Bodla",
+          "grouping": "Proposed for housing",
+          "houses": "1005"
+        },
+        {
+          "village": "Kachhipura",
+          "grouping": "Proposed for housing",
+          "houses": "958"
+        },
+        {
+          "village": "Chak Pancham",
+          "grouping": "Proposed for housing",
+          "houses": "901"
+        },
+        {
+          "village": "Narayach Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "776"
+        },
+        {
+          "village": "Basai Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "710"
+        },
+        {
+          "village": "Narayach Mustkil",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "538"
+        },
+        {
+          "village": "Chak Haftam",
+          "grouping": "Proposed for housing",
+          "houses": "461"
+        },
+        {
+          "village": "Naripura",
+          "grouping": "Proposed for housing",
+          "houses": "430"
+        },
+        {
+          "village": "Kaulakha",
+          "grouping": "Proposed for housing",
+          "houses": "366"
+        },
+        {
+          "village": "Dehtora",
+          "grouping": "Other urban use",
+          "houses": "325"
+        },
+        {
+          "village": "Mau Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "322"
+        },
+        {
+          "village": "Bholai Mohamadpur",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "312"
+        },
+        {
+          "village": "Chak Pancham",
+          "grouping": "Open or protected land",
+          "houses": "308"
+        },
+        {
+          "village": "Chak Haftam",
+          "grouping": "Open or protected land",
+          "houses": "279"
+        },
+        {
+          "village": "Gailana Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "261"
+        },
+        {
+          "village": "Bodla",
+          "grouping": "Other urban use",
+          "houses": "253"
+        },
+        {
+          "village": "Chak Haftam",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "241"
+        },
+        {
+          "village": "Sohalla",
+          "grouping": "Proposed for housing",
+          "houses": "241"
+        },
+        {
+          "village": "Ukharra",
+          "grouping": "Other urban use",
+          "houses": "229"
+        },
+        {
+          "village": "Dhadhupura",
+          "grouping": "Proposed for housing",
+          "houses": "218"
+        },
+        {
+          "village": "Sikandra Bahistabad",
+          "grouping": "Proposed for housing",
+          "houses": "198"
+        },
+        {
+          "village": "Jaganpur Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "192"
+        },
+        {
+          "village": "Dhadhupura",
+          "grouping": "Open or protected land",
+          "houses": "190"
+        },
+        {
+          "village": "Basai Mustkil",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "189"
+        },
+        {
+          "village": "(no name in source: 3059 ha, centroid 27.179N 78.011E)",
+          "grouping": "Other urban use",
+          "houses": "154"
+        },
+        {
+          "village": "Deoretha",
+          "grouping": "Proposed for housing",
+          "houses": "151"
+        },
+        {
+          "village": "Nagla Padi",
+          "grouping": "Proposed for housing",
+          "houses": "134"
+        },
+        {
+          "village": "Bhogipura",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "128"
+        },
+        {
+          "village": "Saimari",
+          "grouping": "Proposed for housing",
+          "houses": "115"
+        },
+        {
+          "village": "Kalwari",
+          "grouping": "Proposed for housing",
+          "houses": "106"
+        },
+        {
+          "village": "Naripura",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "105"
+        },
+        {
+          "village": "Kahrai",
+          "grouping": "Proposed for housing",
+          "houses": "103"
+        },
+        {
+          "village": "Rohta",
+          "grouping": "Other urban use",
+          "houses": "102"
+        },
+        {
+          "village": "Bholai Mohamadpur",
+          "grouping": "Proposed for housing",
+          "houses": "102"
+        },
+        {
+          "village": "Narayach Mustkil",
+          "grouping": "Other urban use",
+          "houses": "101"
+        },
+        {
+          "village": "Ghatwasan Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "99"
+        },
+        {
+          "village": "Rajpur",
+          "grouping": "Proposed for housing",
+          "houses": "98"
+        },
+        {
+          "village": "Naripura",
+          "grouping": "Other urban use",
+          "houses": "94"
+        },
+        {
+          "village": "Chak Pancham",
+          "grouping": "Other urban use",
+          "houses": "92"
+        },
+        {
+          "village": "Chalesar",
+          "grouping": "Proposed for housing",
+          "houses": "79"
+        },
+        {
+          "village": "Ghatwasan Ehtmali",
+          "grouping": "Proposed for housing",
+          "houses": "77"
+        },
+        {
+          "village": "Dehtora",
+          "grouping": "Proposed for housing",
+          "houses": "77"
+        },
+        {
+          "village": "Babarpur Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "74"
+        },
+        {
+          "village": "Karmana Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "72"
+        },
+        {
+          "village": "Deoretha",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "69"
+        },
+        {
+          "village": "Kakretha Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "68"
+        },
+        {
+          "village": "Bhogipura",
+          "grouping": "Other urban use",
+          "houses": "64"
+        },
+        {
+          "village": "Mau Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "64"
+        },
+        {
+          "village": "Dhadhupura",
+          "grouping": "Other urban use",
+          "houses": "55"
+        },
+        {
+          "village": "Chak Soyam",
+          "grouping": "Other urban use",
+          "houses": "54"
+        },
+        {
+          "village": "Basai Mustkil",
+          "grouping": "Other urban use",
+          "houses": "54"
+        },
+        {
+          "village": "Mau Mustkil",
+          "grouping": "Other urban use",
+          "houses": "51"
+        },
+        {
+          "village": "Chak Soyam",
+          "grouping": "Open or protected land",
+          "houses": "48"
+        },
+        {
+          "village": "Kaulakha",
+          "grouping": "Other urban use",
+          "houses": "46"
+        },
+        {
+          "village": "Chalesar",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "43"
+        },
+        {
+          "village": "Kalwari",
+          "grouping": "Other urban use",
+          "houses": "42"
+        },
+        {
+          "village": "Ukharra",
+          "grouping": "Proposed for housing",
+          "houses": "41"
+        },
+        {
+          "village": "Basai Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "40"
+        },
+        {
+          "village": "Nainana Jat (CT)",
+          "grouping": "Proposed for housing",
+          "houses": "39"
+        },
+        {
+          "village": "Kachhipura",
+          "grouping": "Other urban use",
+          "houses": "39"
+        },
+        {
+          "village": "(no name in source: 3059 ha, centroid 27.179N 78.011E)",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "37"
+        },
+        {
+          "village": "Nainana Jat (CT)",
+          "grouping": "Other urban use",
+          "houses": "36"
+        },
+        {
+          "village": "Chak Pancham",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "35"
+        },
+        {
+          "village": "Nagla Al Batia",
+          "grouping": "Proposed for housing",
+          "houses": "31"
+        },
+        {
+          "village": "Sewala Jat",
+          "grouping": "Other urban use",
+          "houses": "28"
+        },
+        {
+          "village": "Poiya",
+          "grouping": "Open or protected land",
+          "houses": "27"
+        },
+        {
+          "village": "Nagla Basai Bahadur",
+          "grouping": "Proposed for housing",
+          "houses": "27"
+        },
+        {
+          "village": "Baipur Mustkil",
+          "grouping": "Proposed for housing",
+          "houses": "23"
+        },
+        {
+          "village": "Sohalla",
+          "grouping": "Open or protected land",
+          "houses": "23"
+        },
+        {
+          "village": "Kachhipura",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "21"
+        },
+        {
+          "village": "Sikandra Bahistabad",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "21"
+        },
+        {
+          "village": "Poiya",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "20"
+        },
+        {
+          "village": "Sarejpur",
+          "grouping": "Proposed for housing",
+          "houses": "17"
+        },
+        {
+          "village": "Basai Naupura",
+          "grouping": "Proposed for housing",
+          "houses": "17"
+        },
+        {
+          "village": "Saimari",
+          "grouping": "Open or protected land",
+          "houses": "14"
+        },
+        {
+          "village": "Kaulakha",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "14"
+        },
+        {
+          "village": "Jaganpur Mustkil",
+          "grouping": "Other urban use",
+          "houses": "13"
+        },
+        {
+          "village": "Mohammadpur",
+          "grouping": "Proposed for housing",
+          "houses": "13"
+        },
+        {
+          "village": "Nagla Kali",
+          "grouping": "Proposed for housing",
+          "houses": "13"
+        },
+        {
+          "village": "Kalal Kheria",
+          "grouping": "Proposed for housing",
+          "houses": "13"
+        },
+        {
+          "village": "Lakhanpur",
+          "grouping": "Proposed for housing",
+          "houses": "12"
+        },
+        {
+          "village": "Sarejpur",
+          "grouping": "Infrastructure or reserved land",
+          "houses": "11"
+        },
+        {
+          "village": "Azizpur (CT)",
+          "grouping": "Proposed for housing",
+          "houses": "11"
+        },
+        {
+          "village": "Nagla Padi",
+          "grouping": "Other urban use",
+          "houses": "11"
+        },
+        {
+          "village": "Kakretha Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "10"
+        },
+        {
+          "village": "Gailana Mustkil",
+          "grouping": "Open or protected land",
+          "houses": "10"
+        },
+        {
+          "village": "Below disclosure threshold (85 combinations)",
+          "grouping": null,
+          "houses": "240"
+        }
+      ]
+    }
+  ]
+}
