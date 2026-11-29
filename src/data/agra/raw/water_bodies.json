@@ -1,0 +1,2063 @@
+[
+  {
+    "feature_id": "1",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.90062983171e-01",
+    "SHAPE_Leng": "3.72009577463e+02"
+  },
+  {
+    "feature_id": "2",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.00193383951e+00",
+    "SHAPE_Leng": "9.45164034326e+02"
+  },
+  {
+    "feature_id": "3",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.67612536089e+01",
+    "SHAPE_Leng": "5.28953989661e+03"
+  },
+  {
+    "feature_id": "4",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.78250164985e+00",
+    "SHAPE_Leng": "1.28320317746e+03"
+  },
+  {
+    "feature_id": "5",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.19401746025e-02",
+    "SHAPE_Leng": "1.43082827041e+02"
+  },
+  {
+    "feature_id": "6",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.14978828608e-01",
+    "SHAPE_Leng": "2.04953896236e+02"
+  },
+  {
+    "feature_id": "7",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.78665809753e-02",
+    "SHAPE_Leng": "1.80895751560e+02"
+  },
+  {
+    "feature_id": "8",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.38219149291e-01",
+    "SHAPE_Leng": "3.75372633024e+02"
+  },
+  {
+    "feature_id": "9",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.26320308479e+00",
+    "SHAPE_Leng": "7.63242853381e+02"
+  },
+  {
+    "feature_id": "10",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.40650556792e+00",
+    "SHAPE_Leng": "3.07455258520e+03"
+  },
+  {
+    "feature_id": "11",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.33207341170e-02",
+    "SHAPE_Leng": "1.12910729660e+02"
+  },
+  {
+    "feature_id": "12",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.64435884129e-01",
+    "SHAPE_Leng": "2.81633039683e+02"
+  },
+  {
+    "feature_id": "13",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.63514296203e-02",
+    "SHAPE_Leng": "1.44406857136e+02"
+  },
+  {
+    "feature_id": "14",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.82711892786e-01",
+    "SHAPE_Leng": "6.71734336070e+02"
+  },
+  {
+    "feature_id": "15",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.19179461707e+01",
+    "SHAPE_Leng": "4.33688939034e+03"
+  },
+  {
+    "feature_id": "16",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.10546487525e+00",
+    "SHAPE_Leng": "2.94497609102e+03"
+  },
+  {
+    "feature_id": "17",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.74381404288e-01",
+    "SHAPE_Leng": "9.06911286588e+02"
+  },
+  {
+    "feature_id": "18",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.58366603724e-01",
+    "SHAPE_Leng": "3.21973921745e+02"
+  },
+  {
+    "feature_id": "19",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.76590725161e-02",
+    "SHAPE_Leng": "1.40453288036e+02"
+  },
+  {
+    "feature_id": "20",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.88271207987e-01",
+    "SHAPE_Leng": "4.65763471054e+02"
+  },
+  {
+    "feature_id": "21",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.14566952123e-02",
+    "SHAPE_Leng": "8.89616786329e+01"
+  },
+  {
+    "feature_id": "22",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.43911214892e+00",
+    "SHAPE_Leng": "1.58014278221e+03"
+  },
+  {
+    "feature_id": "23",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.42724694672e+00",
+    "SHAPE_Leng": "1.44076550435e+03"
+  },
+  {
+    "feature_id": "24",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.72676141414e+00",
+    "SHAPE_Leng": "1.68609212303e+03"
+  },
+  {
+    "feature_id": "25",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.73741704287e-02",
+    "SHAPE_Leng": "1.05422483716e+02"
+  },
+  {
+    "feature_id": "26",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.92302875391e+00",
+    "SHAPE_Leng": "4.13216733899e+03"
+  },
+  {
+    "feature_id": "27",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.82982418862e-01",
+    "SHAPE_Leng": "5.47674271316e+02"
+  },
+  {
+    "feature_id": "28",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.17636532777e-02",
+    "SHAPE_Leng": "7.01916175318e+01"
+  },
+  {
+    "feature_id": "29",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.04099236690e-01",
+    "SHAPE_Leng": "1.24998462470e+02"
+  },
+  {
+    "feature_id": "30",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.40342919886e-01",
+    "SHAPE_Leng": "1.95044176767e+02"
+  },
+  {
+    "feature_id": "31",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.66497252942e+00",
+    "SHAPE_Leng": "1.64412547956e+03"
+  },
+  {
+    "feature_id": "32",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.47747924214e+01",
+    "SHAPE_Leng": "9.42850635100e+03"
+  },
+  {
+    "feature_id": "33",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.19452291719e-01",
+    "SHAPE_Leng": "3.76383333990e+02"
+  },
+  {
+    "feature_id": "34",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.89207105545e-01",
+    "SHAPE_Leng": "4.30813265050e+02"
+  },
+  {
+    "feature_id": "35",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.35186217506e-01",
+    "SHAPE_Leng": "2.72451329303e+02"
+  },
+  {
+    "feature_id": "36",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.24096716993e-01",
+    "SHAPE_Leng": "1.52660102988e+02"
+  },
+  {
+    "feature_id": "37",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.09400829134e+01",
+    "SHAPE_Leng": "2.24580425211e+03"
+  },
+  {
+    "feature_id": "38",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.00849779806e+01",
+    "SHAPE_Leng": "2.78291033747e+03"
+  },
+  {
+    "feature_id": "39",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.35206750474e-01",
+    "SHAPE_Leng": "6.00550924752e+02"
+  },
+  {
+    "feature_id": "40",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.20891709948e-01",
+    "SHAPE_Leng": "3.50225837317e+02"
+  },
+  {
+    "feature_id": "41",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.29935430406e-02",
+    "SHAPE_Leng": "1.13449711237e+02"
+  },
+  {
+    "feature_id": "42",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.20339732394e-02",
+    "SHAPE_Leng": "6.68039315562e+01"
+  },
+  {
+    "feature_id": "43",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.15026609521e+01",
+    "SHAPE_Leng": "2.19639938243e+03"
+  },
+  {
+    "feature_id": "44",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.83905523478e+00",
+    "SHAPE_Leng": "1.98621345290e+03"
+  },
+  {
+    "feature_id": "45",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.70424889538e+02",
+    "SHAPE_Leng": "1.14495422254e+03"
+  },
+  {
+    "feature_id": "46",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.63511476513e-01",
+    "SHAPE_Leng": "7.14905974236e+02"
+  },
+  {
+    "feature_id": "47",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.22013036622e-02",
+    "SHAPE_Leng": "9.01741265847e+01"
+  },
+  {
+    "feature_id": "48",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.94821013742e-01",
+    "SHAPE_Leng": "2.72792137937e+02"
+  },
+  {
+    "feature_id": "49",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.23649063879e-01",
+    "SHAPE_Leng": "2.64045423110e+02"
+  },
+  {
+    "feature_id": "50",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.66285484372e-02",
+    "SHAPE_Leng": "1.21951975031e+02"
+  },
+  {
+    "feature_id": "51",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.82538231391e-02",
+    "SHAPE_Leng": "2.02207923501e+02"
+  },
+  {
+    "feature_id": "52",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.49149051379e-01",
+    "SHAPE_Leng": "2.08980831578e+02"
+  },
+  {
+    "feature_id": "53",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.51408500509e+00",
+    "SHAPE_Leng": "2.41205223501e+03"
+  },
+  {
+    "feature_id": "54",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.55475569637e-02",
+    "SHAPE_Leng": "1.14111511240e+02"
+  },
+  {
+    "feature_id": "55",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.86676725191e-01",
+    "SHAPE_Leng": "5.76911568736e+02"
+  },
+  {
+    "feature_id": "56",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.65565330252e-01",
+    "SHAPE_Leng": "2.91462630862e+02"
+  },
+  {
+    "feature_id": "57",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.47101494006e-01",
+    "SHAPE_Leng": "8.33694936793e+02"
+  },
+  {
+    "feature_id": "58",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.00823946340e+00",
+    "SHAPE_Leng": "4.72097472640e+02"
+  },
+  {
+    "feature_id": "59",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.10186622602e-01",
+    "SHAPE_Leng": "1.67108350710e+02"
+  },
+  {
+    "feature_id": "60",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.22925001062e-01",
+    "SHAPE_Leng": "5.22135353696e+02"
+  },
+  {
+    "feature_id": "61",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.91766448546e-02",
+    "SHAPE_Leng": "6.59605460796e+01"
+  },
+  {
+    "feature_id": "62",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.81462636221e-01",
+    "SHAPE_Leng": "3.66076382301e+02"
+  },
+  {
+    "feature_id": "63",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.24809910183e-01",
+    "SHAPE_Leng": "2.80148195139e+02"
+  },
+  {
+    "feature_id": "64",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.57880676323e-02",
+    "SHAPE_Leng": "1.05305859751e+02"
+  },
+  {
+    "feature_id": "65",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.34171047540e-01",
+    "SHAPE_Leng": "3.34894756481e+02"
+  },
+  {
+    "feature_id": "66",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.95267771291e+00",
+    "SHAPE_Leng": "2.35699306000e+03"
+  },
+  {
+    "feature_id": "67",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.45837225741e-01",
+    "SHAPE_Leng": "1.86365949896e+02"
+  },
+  {
+    "feature_id": "68",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.57398943937e-01",
+    "SHAPE_Leng": "2.82873482835e+02"
+  },
+  {
+    "feature_id": "69",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.79555124488e+00",
+    "SHAPE_Leng": "1.18255167548e+03"
+  },
+  {
+    "feature_id": "70",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.81224601420e-01",
+    "SHAPE_Leng": "8.01793406968e+02"
+  },
+  {
+    "feature_id": "71",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.82726063176e-01",
+    "SHAPE_Leng": "3.68608033581e+02"
+  },
+  {
+    "feature_id": "72",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.13539583946e-01",
+    "SHAPE_Leng": "1.48151379630e+02"
+  },
+  {
+    "feature_id": "73",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.32705765182e-02",
+    "SHAPE_Leng": "1.21382163616e+02"
+  },
+  {
+    "feature_id": "74",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.30824482266e-01",
+    "SHAPE_Leng": "2.74273759510e+02"
+  },
+  {
+    "feature_id": "75",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.86908677854e-02",
+    "SHAPE_Leng": "5.10393360756e+01"
+  },
+  {
+    "feature_id": "76",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.11034813063e+01",
+    "SHAPE_Leng": "1.98488005855e+03"
+  },
+  {
+    "feature_id": "77",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.47811693147e-01",
+    "SHAPE_Leng": "5.08898571599e+02"
+  },
+  {
+    "feature_id": "78",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.73481402426e+00",
+    "SHAPE_Leng": "8.31195624348e+02"
+  },
+  {
+    "feature_id": "79",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.43797319752e-02",
+    "SHAPE_Leng": "1.17845066872e+02"
+  },
+  {
+    "feature_id": "80",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.63402354283e+00",
+    "SHAPE_Leng": "9.68177034561e+02"
+  },
+  {
+    "feature_id": "81",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.13349642469e-02",
+    "SHAPE_Leng": "8.19252466079e+01"
+  },
+  {
+    "feature_id": "82",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.53117011296e-01",
+    "SHAPE_Leng": "6.47810067948e+02"
+  },
+  {
+    "feature_id": "83",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.03839295209e-02",
+    "SHAPE_Leng": "4.31413375036e+01"
+  },
+  {
+    "feature_id": "84",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.43057792697e-01",
+    "SHAPE_Leng": "3.78640607461e+02"
+  },
+  {
+    "feature_id": "85",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.23559789568e-01",
+    "SHAPE_Leng": "6.35468182674e+02"
+  },
+  {
+    "feature_id": "86",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.53834063989e+01",
+    "SHAPE_Leng": "3.00497861353e+03"
+  },
+  {
+    "feature_id": "87",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.10926574865e+00",
+    "SHAPE_Leng": "1.48292892547e+03"
+  },
+  {
+    "feature_id": "88",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.99680753726e-02",
+    "SHAPE_Leng": "1.54412823670e+02"
+  },
+  {
+    "feature_id": "89",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.40501040570e-02",
+    "SHAPE_Leng": "1.12823556729e+02"
+  },
+  {
+    "feature_id": "90",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.58099175402e+00",
+    "SHAPE_Leng": "9.25347593045e+02"
+  },
+  {
+    "feature_id": "91",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.55641957739e+00",
+    "SHAPE_Leng": "1.99603733218e+03"
+  },
+  {
+    "feature_id": "92",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.74602785151e+00",
+    "SHAPE_Leng": "1.38262419127e+03"
+  },
+  {
+    "feature_id": "93",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.74438077866e-01",
+    "SHAPE_Leng": "3.22715670197e+02"
+  },
+  {
+    "feature_id": "94",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.19812483915e+01",
+    "SHAPE_Leng": "4.58416704870e+03"
+  },
+  {
+    "feature_id": "95",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.74214884088e+00",
+    "SHAPE_Leng": "1.25666425667e+03"
+  },
+  {
+    "feature_id": "96",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.95282055566e-02",
+    "SHAPE_Leng": "7.17017968868e+01"
+  },
+  {
+    "feature_id": "97",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.37811169189e+00",
+    "SHAPE_Leng": "2.54488885852e+03"
+  },
+  {
+    "feature_id": "98",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.50681092162e+01",
+    "SHAPE_Leng": "7.26184811359e+03"
+  },
+  {
+    "feature_id": "99",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.37777110685e+00",
+    "SHAPE_Leng": "2.14817804053e+03"
+  },
+  {
+    "feature_id": "100",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.19141035968e-01",
+    "SHAPE_Leng": "4.85858816760e+02"
+  },
+  {
+    "feature_id": "101",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.06677378912e-01",
+    "SHAPE_Leng": "3.19476774872e+02"
+  },
+  {
+    "feature_id": "102",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.25317250484e+01",
+    "SHAPE_Leng": "3.74046914266e+03"
+  },
+  {
+    "feature_id": "103",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.35595408586e+00",
+    "SHAPE_Leng": "3.47550370235e+03"
+  },
+  {
+    "feature_id": "104",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.54518575586e-01",
+    "SHAPE_Leng": "3.84549596109e+02"
+  },
+  {
+    "feature_id": "105",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.91834359431e-02",
+    "SHAPE_Leng": "1.26318272766e+02"
+  },
+  {
+    "feature_id": "106",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.39066188647e-01",
+    "SHAPE_Leng": "3.93031387713e+02"
+  },
+  {
+    "feature_id": "107",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.54664124424e-01",
+    "SHAPE_Leng": "4.04759577445e+02"
+  },
+  {
+    "feature_id": "108",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.77908111906e+01",
+    "SHAPE_Leng": "5.15667933644e+03"
+  },
+  {
+    "feature_id": "109",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.71564024994e-02",
+    "SHAPE_Leng": "8.50351319290e+01"
+  },
+  {
+    "feature_id": "110",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.54717540805e-01",
+    "SHAPE_Leng": "4.30409529050e+02"
+  },
+  {
+    "feature_id": "111",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.20435469603e-02",
+    "SHAPE_Leng": "2.03911281677e+02"
+  },
+  {
+    "feature_id": "112",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.59560580778e+00",
+    "SHAPE_Leng": "6.82822026236e+02"
+  },
+  {
+    "feature_id": "113",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.33435424469e-01",
+    "SHAPE_Leng": "3.09916975722e+02"
+  },
+  {
+    "feature_id": "114",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.24837643366e-01",
+    "SHAPE_Leng": "4.82334296093e+02"
+  },
+  {
+    "feature_id": "115",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.38016821537e+00",
+    "SHAPE_Leng": "1.05672639963e+03"
+  },
+  {
+    "feature_id": "116",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.12030483503e+00",
+    "SHAPE_Leng": "1.00467231265e+03"
+  },
+  {
+    "feature_id": "117",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.28571955538e-01",
+    "SHAPE_Leng": "4.82796469878e+02"
+  },
+  {
+    "feature_id": "118",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.50588820976e+00",
+    "SHAPE_Leng": "1.98173394543e+03"
+  },
+  {
+    "feature_id": "119",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.69621621256e-01",
+    "SHAPE_Leng": "6.06378665430e+02"
+  },
+  {
+    "feature_id": "120",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.56423703404e-02",
+    "SHAPE_Leng": "9.11389049282e+01"
+  },
+  {
+    "feature_id": "121",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.90991018544e-02",
+    "SHAPE_Leng": "1.53874771609e+02"
+  },
+  {
+    "feature_id": "122",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.72242654063e-02",
+    "SHAPE_Leng": "1.98619898858e+02"
+  },
+  {
+    "feature_id": "123",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.33717766603e-01",
+    "SHAPE_Leng": "6.67784288903e+02"
+  },
+  {
+    "feature_id": "124",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.87226968816e-01",
+    "SHAPE_Leng": "4.64637644629e+02"
+  },
+  {
+    "feature_id": "125",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.00186816036e-01",
+    "SHAPE_Leng": "1.90047801753e+02"
+  },
+  {
+    "feature_id": "126",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.98668496016e-01",
+    "SHAPE_Leng": "2.78167449966e+02"
+  },
+  {
+    "feature_id": "127",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.40087011200e+00",
+    "SHAPE_Leng": "1.35868523139e+03"
+  },
+  {
+    "feature_id": "128",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.75574332662e-01",
+    "SHAPE_Leng": "2.61650718997e+02"
+  },
+  {
+    "feature_id": "129",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.44139684508e-01",
+    "SHAPE_Leng": "3.84160642014e+02"
+  },
+  {
+    "feature_id": "130",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.62212134761e+01",
+    "SHAPE_Leng": "3.92267429436e+03"
+  },
+  {
+    "feature_id": "131",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.09468980477e+00",
+    "SHAPE_Leng": "5.54129220405e+02"
+  },
+  {
+    "feature_id": "132",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.27495614291e-01",
+    "SHAPE_Leng": "1.78275570087e+02"
+  },
+  {
+    "feature_id": "133",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.35961271286e-02",
+    "SHAPE_Leng": "7.70530924874e+01"
+  },
+  {
+    "feature_id": "134",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.27045208831e-01",
+    "SHAPE_Leng": "7.63522911313e+02"
+  },
+  {
+    "feature_id": "135",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.39420450927e-01",
+    "SHAPE_Leng": "1.65087686672e+02"
+  },
+  {
+    "feature_id": "136",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.92329138462e-02",
+    "SHAPE_Leng": "1.27485521114e+02"
+  },
+  {
+    "feature_id": "137",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.00142149638e+00",
+    "SHAPE_Leng": "9.32658006736e+02"
+  },
+  {
+    "feature_id": "138",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.19343482279e+00",
+    "SHAPE_Leng": "1.93893490841e+03"
+  },
+  {
+    "feature_id": "139",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.01946502375e-01",
+    "SHAPE_Leng": "3.10359591065e+02"
+  },
+  {
+    "feature_id": "140",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.03336716482e+00",
+    "SHAPE_Leng": "4.99536290681e+02"
+  },
+  {
+    "feature_id": "141",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.06830983619e+00",
+    "SHAPE_Leng": "6.02533736677e+03"
+  },
+  {
+    "feature_id": "142",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.07918076074e+00",
+    "SHAPE_Leng": "2.35001995940e+03"
+  },
+  {
+    "feature_id": "143",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.33219783056e+02",
+    "SHAPE_Leng": "1.35671663193e+04"
+  },
+  {
+    "feature_id": "144",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.10660167213e+01",
+    "SHAPE_Leng": "4.10630245713e+03"
+  },
+  {
+    "feature_id": "145",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.23812272416e-01",
+    "SHAPE_Leng": "1.74392668637e+02"
+  },
+  {
+    "feature_id": "146",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.96994930782e+00",
+    "SHAPE_Leng": "1.42244383783e+03"
+  },
+  {
+    "feature_id": "147",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.58130230521e-02",
+    "SHAPE_Leng": "8.71686330667e+01"
+  },
+  {
+    "feature_id": "148",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.64290928507e+01",
+    "SHAPE_Leng": "6.37563969799e+03"
+  },
+  {
+    "feature_id": "149",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.62464543122e-01",
+    "SHAPE_Leng": "3.38489713201e+02"
+  },
+  {
+    "feature_id": "150",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.07053617588e-01",
+    "SHAPE_Leng": "5.27308228269e+02"
+  },
+  {
+    "feature_id": "151",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.53210935344e+00",
+    "SHAPE_Leng": "7.81586343662e+02"
+  },
+  {
+    "feature_id": "152",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.55135958865e-02",
+    "SHAPE_Leng": "7.42371040787e+01"
+  },
+  {
+    "feature_id": "153",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.49474301080e+01",
+    "SHAPE_Leng": "2.91181817291e+03"
+  },
+  {
+    "feature_id": "154",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.41176445723e-01",
+    "SHAPE_Leng": "1.62168987009e+02"
+  },
+  {
+    "feature_id": "155",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.86031004275e-01",
+    "SHAPE_Leng": "8.77019708285e+02"
+  },
+  {
+    "feature_id": "156",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.53594351350e-01",
+    "SHAPE_Leng": "2.14660658635e+02"
+  },
+  {
+    "feature_id": "157",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.27951261950e-01",
+    "SHAPE_Leng": "1.79232088271e+02"
+  },
+  {
+    "feature_id": "158",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.46915767449e+00",
+    "SHAPE_Leng": "6.78830907817e+02"
+  },
+  {
+    "feature_id": "159",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.63878710830e-02",
+    "SHAPE_Leng": "1.35734956032e+02"
+  },
+  {
+    "feature_id": "160",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.12834364588e-01",
+    "SHAPE_Leng": "2.48096840913e+02"
+  },
+  {
+    "feature_id": "161",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.65454652844e-02",
+    "SHAPE_Leng": "9.10492861530e+01"
+  },
+  {
+    "feature_id": "162",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.75221091270e-02",
+    "SHAPE_Leng": "9.88102739113e+01"
+  },
+  {
+    "feature_id": "163",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.81783416975e+01",
+    "SHAPE_Leng": "2.68130573842e+03"
+  },
+  {
+    "feature_id": "164",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.44313051196e-01",
+    "SHAPE_Leng": "3.16397659334e+02"
+  },
+  {
+    "feature_id": "165",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.01616758971e+00",
+    "SHAPE_Leng": "1.03243768286e+03"
+  },
+  {
+    "feature_id": "166",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.56844781840e-01",
+    "SHAPE_Leng": "2.36693387316e+02"
+  },
+  {
+    "feature_id": "167",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.75116221445e+01",
+    "SHAPE_Leng": "1.24181658728e+04"
+  },
+  {
+    "feature_id": "168",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.29256338855e+03",
+    "SHAPE_Leng": "2.70261440391e+03"
+  },
+  {
+    "feature_id": "169",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.76047427702e-01",
+    "SHAPE_Leng": "1.90053925345e+02"
+  },
+  {
+    "feature_id": "170",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.85839995207e-02",
+    "SHAPE_Leng": "7.05657901175e+01"
+  },
+  {
+    "feature_id": "171",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.38962120465e+00",
+    "SHAPE_Leng": "6.86790533914e+02"
+  },
+  {
+    "feature_id": "172",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.21453079079e+00",
+    "SHAPE_Leng": "8.53275415367e+02"
+  },
+  {
+    "feature_id": "173",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.13228797027e-01",
+    "SHAPE_Leng": "3.70783697495e+02"
+  },
+  {
+    "feature_id": "174",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.47597392560e+01",
+    "SHAPE_Leng": "3.95288661876e+03"
+  },
+  {
+    "feature_id": "175",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.48682996935e+01",
+    "SHAPE_Leng": "6.40402875156e+03"
+  },
+  {
+    "feature_id": "176",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.44815778210e-01",
+    "SHAPE_Leng": "2.71764886986e+02"
+  },
+  {
+    "feature_id": "177",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.44585673018e+01",
+    "SHAPE_Leng": "6.09644622413e+03"
+  },
+  {
+    "feature_id": "178",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.66470506580e+00",
+    "SHAPE_Leng": "2.13703137042e+03"
+  },
+  {
+    "feature_id": "179",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.04481602306e-01",
+    "SHAPE_Leng": "3.72368972660e+02"
+  },
+  {
+    "feature_id": "180",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.93140738763e-02",
+    "SHAPE_Leng": "1.03013515570e+02"
+  },
+  {
+    "feature_id": "181",
+    "Class_J": "River_filled",
+    "Sub_Class": "River_filled",
+    "Code": "49",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.46187809932e+01",
+    "SHAPE_Leng": "3.90018949848e+04"
+  },
+  {
+    "feature_id": "182",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.67740795228e+00",
+    "SHAPE_Leng": "5.41343736631e+02"
+  },
+  {
+    "feature_id": "183",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.75444738855e-02",
+    "SHAPE_Leng": "1.63385722221e+02"
+  },
+  {
+    "feature_id": "184",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.54249404822e-01",
+    "SHAPE_Leng": "2.70829333032e+02"
+  },
+  {
+    "feature_id": "185",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.80320826992e-01",
+    "SHAPE_Leng": "4.09324091748e+02"
+  },
+  {
+    "feature_id": "186",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.61202770588e-01",
+    "SHAPE_Leng": "6.96550183738e+02"
+  },
+  {
+    "feature_id": "187",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.47673305955e-02",
+    "SHAPE_Leng": "1.11549413637e+02"
+  },
+  {
+    "feature_id": "188",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.17359992639e+01",
+    "SHAPE_Leng": "5.34760469602e+03"
+  },
+  {
+    "feature_id": "189",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.86401948523e+00",
+    "SHAPE_Leng": "1.73984982831e+03"
+  },
+  {
+    "feature_id": "190",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.75975252024e-01",
+    "SHAPE_Leng": "4.69042822882e+02"
+  },
+  {
+    "feature_id": "191",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.70368380711e-02",
+    "SHAPE_Leng": "7.82709008132e+01"
+  },
+  {
+    "feature_id": "192",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.17005515104e-01",
+    "SHAPE_Leng": "3.27848826632e+02"
+  },
+  {
+    "feature_id": "193",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.81865216443e+00",
+    "SHAPE_Leng": "1.30568878227e+03"
+  },
+  {
+    "feature_id": "194",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.09846044360e-02",
+    "SHAPE_Leng": "1.18522493316e+02"
+  },
+  {
+    "feature_id": "195",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.98313391280e-02",
+    "SHAPE_Leng": "8.69608729818e+01"
+  },
+  {
+    "feature_id": "196",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.42724303213e-02",
+    "SHAPE_Leng": "7.90999306985e+01"
+  },
+  {
+    "feature_id": "197",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.01610400150e+00",
+    "SHAPE_Leng": "7.84875237197e+02"
+  },
+  {
+    "feature_id": "198",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.22910821188e-02",
+    "SHAPE_Leng": "4.70435725031e+01"
+  },
+  {
+    "feature_id": "199",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.57676582110e-02",
+    "SHAPE_Leng": "1.00596727374e+02"
+  },
+  {
+    "feature_id": "200",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.06624836546e-01",
+    "SHAPE_Leng": "3.66657097168e+02"
+  },
+  {
+    "feature_id": "201",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.24372937714e+00",
+    "SHAPE_Leng": "7.57853533420e+02"
+  },
+  {
+    "feature_id": "202",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.72547429359e+00",
+    "SHAPE_Leng": "8.60616845721e+02"
+  },
+  {
+    "feature_id": "203",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.22822198390e-01",
+    "SHAPE_Leng": "4.84710795170e+02"
+  },
+  {
+    "feature_id": "204",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.43487364726e+01",
+    "SHAPE_Leng": "3.55422837172e+03"
+  },
+  {
+    "feature_id": "205",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.53283697285e+00",
+    "SHAPE_Leng": "1.51031731246e+03"
+  },
+  {
+    "feature_id": "206",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.55120377932e+01",
+    "SHAPE_Leng": "2.65781633154e+03"
+  },
+  {
+    "feature_id": "207",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.65628940515e-02",
+    "SHAPE_Leng": "6.68808223019e+01"
+  },
+  {
+    "feature_id": "208",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "8.28535510602e+01",
+    "SHAPE_Leng": "5.32478833601e+03"
+  },
+  {
+    "feature_id": "209",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.70283332466e+01",
+    "SHAPE_Leng": "4.16455710466e+03"
+  },
+  {
+    "feature_id": "210",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.58609713060e+00",
+    "SHAPE_Leng": "9.93524367599e+02"
+  },
+  {
+    "feature_id": "211",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.37747152084e-01",
+    "SHAPE_Leng": "4.93827350439e+02"
+  },
+  {
+    "feature_id": "212",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.70364241626e+00",
+    "SHAPE_Leng": "1.30497718297e+03"
+  },
+  {
+    "feature_id": "213",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.56330059735e-02",
+    "SHAPE_Leng": "6.18950493014e+01"
+  },
+  {
+    "feature_id": "214",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.55065342217e-01",
+    "SHAPE_Leng": "6.45839875431e+02"
+  },
+  {
+    "feature_id": "215",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.54222401663e-01",
+    "SHAPE_Leng": "3.87642376122e+02"
+  },
+  {
+    "feature_id": "216",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.25611504760e+00",
+    "SHAPE_Leng": "2.56800957256e+03"
+  },
+  {
+    "feature_id": "217",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "1.08617330758e-01",
+    "SHAPE_Leng": "2.27424801377e+02"
+  },
+  {
+    "feature_id": "218",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.06094307307e-01",
+    "SHAPE_Leng": "3.22390737509e+02"
+  },
+  {
+    "feature_id": "219",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.24023640214e-02",
+    "SHAPE_Leng": "1.27690929511e+02"
+  },
+  {
+    "feature_id": "220",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "7.54793382831e-02",
+    "SHAPE_Leng": "1.31286023557e+02"
+  },
+  {
+    "feature_id": "221",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "4.11100494735e-01",
+    "SHAPE_Leng": "4.00214210823e+02"
+  },
+  {
+    "feature_id": "222",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "3.99588200133e-02",
+    "SHAPE_Leng": "1.12644865759e+02"
+  },
+  {
+    "feature_id": "223",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "6.66187562159e+00",
+    "SHAPE_Leng": "1.51561742147e+03"
+  },
+  {
+    "feature_id": "224",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.63702534649e-01",
+    "SHAPE_Leng": "2.34316841339e+02"
+  },
+  {
+    "feature_id": "225",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "9.21306434620e+00",
+    "SHAPE_Leng": "2.79634071801e+03"
+  },
+  {
+    "feature_id": "226",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.04177691196e+01",
+    "SHAPE_Leng": "3.43057383450e+03"
+  },
+  {
+    "feature_id": "227",
+    "Class_J": "Island (River/Lake)",
+    "Sub_Class": "Island (River/Lake)",
+    "Code": "43",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "2.34947766803e-01",
+    "SHAPE_Leng": "3.08118006639e+02"
+  },
+  {
+    "feature_id": "228",
+    "Class_J": "River_dry",
+    "Sub_Class": "River_dry",
+    "Code": "50",
+    "LU": "Water Bodies",
+    "SHAPE_Area": "5.73042844968e+01",
+    "SHAPE_Leng": "5.38672884994e+03"
+  },
+  {
+    "feature_id": "229",
+    "Class_J": "River_dry",
+    "Sub_Class": null,
+    "Code": null,
+    "LU": null,
+    "SHAPE_Area": "4.98769530704e-02",
+    "SHAPE_Leng": "0.00000000000e+00"
+  }
+]

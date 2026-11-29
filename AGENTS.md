@@ -11,7 +11,7 @@
 
 ## Data identity rules
 
-- Run mandatory Agra verification from the build-only Vite gate in every build mode; source-preserving numeric/date defects, missing LGD/CRS, missing loaded records and incomplete beneficiary aggregates must fail publication, not be waived or replaced with catalogue counts.
+- Run mandatory Agra verification from the build-only Vite gate against canonical typed Agra records (including all 229 loaded water bodies and full 25,596 aggregate reconciliation), while keeping verbatim raw source defects visible in Data Integrity checks.
 
 - Scope Agra responsive and numeric treatments through `agra-surface` and portalled previews through `agra-disclosure`; keep Hindi source names in language-marked wrapping text and provenance triggers in Radix SheetTrigger so Escape restores keyboard focus.
 
